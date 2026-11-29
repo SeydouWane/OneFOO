@@ -37,7 +37,7 @@
     for (const [k, v] of Object.entries(m.c)) {
       if (k === hlKey) {
         hl = `<path class="hl" d="${v.d}"/>`;
-        if (v.s < 16) ring = `<circle class="ring" cx="${v.x}" cy="${v.y}" r="${Math.max(11, v.s)}"/>`;
+        if (v.s < 16 || v.a < 80) ring = `<circle class="ring" cx="${v.x}" cy="${v.y}" r="${Math.max(11, v.s)}"/>`;
       } else paths += `<path d="${v.d}"/>`;
     }
     return `<svg class="gn-map" viewBox="0 0 ${m.w} ${m.h}" role="img" aria-label="Carte"><path class="ctx" d="${m.ctx}"/>${gm ? `<path class="gm" d="${gm}"/>` : ''}${paths}${hl}${ring}${extra}</svg>`;

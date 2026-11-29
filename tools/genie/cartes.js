@@ -86,11 +86,12 @@ function simplify(pts, tol) {
   return pts.filter((_, i) => keep[i]);
 }
 
-function makeMap({ lon0, lon1, lat0, lat1, width, tol, minRing }) {
+function makeMap({ lon0, lon1, lat0, lat1, width, tol, minRing, wrap }) {
   const k = Math.cos((((lat0 + lat1) / 2) * Math.PI) / 180);
   const sx = width / ((lon1 - lon0) * k);
   const height = Math.round((lat1 - lat0) * sx);
-  const proj = ([lon, lat]) => [(lon - lon0) * k * sx, (lat1 - lat) * sx];
+  // carte du monde : l'extrême-est de la Russie et les Fidji (au-delà de 180°) sont ramenés à droite
+  const proj = ([lon, lat]) => [((wrap != null && lon < wrap ? lon + 360 : lon) - lon0) * k * sx, (lat1 - lat) * sx];
   const inView = (pts) => pts.some(([x, y]) => x > -width * 0.05 && x < width * 1.05 && y > -height * 0.05 && y < height * 1.05);
   function toPath(polys) {
     let d = '';
@@ -179,7 +180,7 @@ const w110 = topoFeatures(read('countries-110m.json'));
 const world = build(
   w110.filter((f) => f.name !== 'Antarctica' && f.name !== 'Fr. S. Antarctic Lands'),
   (f) => (f.name === 'Ashmore and Cartier Is.' ? null : WORLD[f.id] || null),
-  { lon0: -170, lon1: 190, lat0: -57, lat1: 83.5, width: 720, tol: 0.5, minRing: 0.6 }
+  { lon0: -169, lon1: 191, lat0: -57, lat1: 83.5, width: 720, tol: 0.5, minRing: 0.6, wrap: -169 }
 ).out;
 
 // ------------------------------------------------------------------ Sénégal (régions) + villes
