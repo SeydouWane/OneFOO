@@ -1,0 +1,141 @@
+# Thème : Sciences & nature (corps humain, santé, animaux, espace, physique, chimie)
+1|Quelle planète est la plus proche du Soleil ?|Mercure|Vénus|Mars|La Terre
+1|Quelle planète est surnommée la « planète rouge » ?|Mars|Jupiter|Vénus|Saturne
+1|Quelle est la plus grande planète du système solaire ?|Jupiter|Saturne|Neptune|La Terre
+1|Quelle planète est célèbre pour ses grands anneaux ?|Saturne|Mars|Mercure|Vénus
+1|Combien de pattes a une araignée ?|8;huit|6|10|4
+1|Combien de pattes a un insecte ?|6;six|8|4|10
+1|Quel gaz de l'air respirons-nous pour vivre ?|L'oxygène;oxygène;oxygene;O2|L'azote|L'hélium|Le gaz carbonique
+1|À quelle température l'eau bout-elle au niveau de la mer ?|100 °C;100;100 degrés|50 °C|80 °C|200 °C
+1|Quel est le plus grand animal du monde ?|La baleine bleue;baleine bleue;rorqual bleu|L'éléphant d'Afrique|Le requin-baleine|La girafe
+1|Quel est l'animal terrestre le plus rapide ?|Le guépard;guépard;guepard|Le lion|L'antilope|Le cheval
+1|Quel organe pompe le sang dans tout le corps ?|Le cœur;coeur|Le foie|Les poumons|Le cerveau
+1|Quel est le satellite naturel de la Terre ?|La Lune;Lune|Mars|Le Soleil|Phobos
+1|Quelle partie de la plante absorbe l'eau du sol ?|Les racines;racine;racines|Les feuilles|Les fleurs|La tige
+1|Comment appelle-t-on un animal qui ne mange que des plantes ?|Un herbivore;herbivore|Un carnivore|Un omnivore|Un insectivore
+1|Quel est le plus grand oiseau du monde ?|L'autruche;autruche|L'aigle royal|Le condor|Le flamant rose
+1|Quelle couleur obtient-on en mélangeant du bleu et du jaune ?|Le vert;vert|Le violet|L'orange|Le marron
+1|Quels organes nous permettent de respirer ?|Les poumons;poumons;poumon|Le cœur|L'estomac|Les reins
+1|Quel mammifère est capable de voler ?|La chauve-souris;chauve-souris;chauve souris|Le hibou|Le manchot|L'écureuil
+1|Quelle maladie le moustique anophèle transmet-il ?|Le paludisme;paludisme;malaria|La rougeole|La grippe|La tuberculose
+1|Quelle est la température normale du corps humain, en degrés Celsius ?|37;37 °C|35|39|41
+1|Combien de sens l'être humain possède-t-il traditionnellement ?|5;cinq|4|6|7
+1|Quelle vitamine trouve-t-on en abondance dans les oranges et les citrons ?|La vitamine C;vitamine C;C|La vitamine D|La vitamine K|La vitamine B12
+1|Quel insecte fabrique le miel ?|L'abeille;abeille|La guêpe|La fourmi|La mouche
+1|Combien de bosses a un dromadaire ?|1;une|2|3|0
+1|À quel groupe d'animaux appartient la baleine ?|Les mammifères;mammifère;mammifères|Les poissons|Les reptiles|Les amphibiens
+1|Quelle force nous retient au sol ?|La gravité;gravité;gravitation;pesanteur;attraction terrestre|Le magnétisme|La force centrifuge|Le frottement
+2|Combien de planètes compte le système solaire ?|8;huit|9|7|10
+2|Quelle planète est la plus chaude du système solaire ?|Vénus;Venus|Mercure|Mars|Jupiter
+2|Quel est le plus grand organe du corps humain ?|La peau;peau|Le foie|Les poumons|L'intestin
+2|Quel gaz les plantes absorbent-elles pour fabriquer leur nourriture ?|Le dioxyde de carbone;CO2;gaz carbonique;dioxyde de carbone|L'oxygène|L'azote|L'hydrogène
+2|Comment s'appelle la fabrication de matière par les plantes grâce à la lumière ?|La photosynthèse;photosynthèse;photosynthese|La respiration|La digestion|La germination
+2|Quel est le gaz le plus abondant dans l'air ?|L'azote;azote;diazote|L'oxygène|Le gaz carbonique|L'argon
+2|Combien d'os compte le squelette d'un adulte ?|206|106|306|150
+2|Combien de dents compte un adulte, dents de sagesse comprises ?|32|28|36|24
+2|Quel est le symbole chimique de l'eau ?|H2O|CO2|O2|NaCl
+2|Quel savant a formulé la théorie de la relativité ?|Albert Einstein;Einstein|Isaac Newton|Galilée|Stephen Hawking
+2|Quel savant anglais a énoncé la loi de la gravitation universelle ?|Isaac Newton;Newton|Albert Einstein|Galilée|Copernic
+2|Quelle scientifique a reçu le prix Nobel de physique puis celui de chimie ?|Marie Curie;Curie|Rosalind Franklin|Ada Lovelace|Lise Meitner
+2|Qui a mis au point le premier vaccin contre la rage ?|Louis Pasteur;Pasteur|Alexander Fleming|Robert Koch|Edward Jenner
+2|Quel naturaliste a proposé la théorie de l'évolution par la sélection naturelle ?|Charles Darwin;Darwin|Lamarck|Mendel|Pasteur
+2|Quelle partie colorée de l'œil entoure la pupille ?|L'iris;iris|La rétine|La cornée|Le cristallin
+2|Quels organes filtrent le sang pour fabriquer l'urine ?|Les reins;reins;rein|Le foie|La vessie|Le pancréas
+2|Quelle maladie est liée à un manque d'insuline ?|Le diabète;diabète;diabete|L'hypertension|L'asthme|L'anémie
+2|Quel virus est responsable du sida ?|Le VIH;VIH;HIV|Le virus Ebola|Le virus de la grippe|Le coronavirus
+2|Comment appelle-t-on les animaux qui portent leurs petits dans une poche ?|Les marsupiaux;marsupiaux;marsupial|Les rongeurs|Les primates|Les reptiles
+2|Comment appelle-t-on la transformation de la chenille en papillon ?|La métamorphose;métamorphose;metamorphose|La mue|La pollinisation|L'hibernation
+2|Quel est le plus grand des singes ?|Le gorille;gorille|Le chimpanzé|L'orang-outan|Le babouin
+2|Quel animal change de couleur pour se camoufler ?|Le caméléon;caméléon;cameleon|Le crapaud|Le hérisson|Le serpent
+2|Comment s'appelle notre galaxie ?|La Voie lactée;Voie lactée;voie lactee|Andromède|Le Grand Nuage de Magellan|La galaxie du Triangle
+2|Quel gaz léger fait flotter les ballons de fête dans l'air ?|L'hélium;hélium;helium|Le néon|L'azote|Le dioxyde de carbone
+2|Quelle est la matière naturelle la plus dure ?|Le diamant;diamant|Le quartz|Le rubis|Le saphir
+2|Comment appelle-t-on la roche en fusion qui s'écoule d'un volcan ?|La lave;lave|Le basalte|La cendre|Le granite
+2|Comment appelle-t-on les animaux sans colonne vertébrale ?|Les invertébrés;invertébrés;invertebres;invertébré|Les vertébrés|Les mammifères|Les reptiles
+2|Quel est le plus grand félin du monde ?|Le tigre;tigre|Le lion|Le jaguar|Le léopard
+2|Comment s'appelle l'agence spatiale des États-Unis ?|La NASA;NASA|L'ESA|Roscosmos|La JAXA
+2|Quel organe des sens est associé aux papilles ?|La langue;langue|Le nez|L'oreille|L'œil
+3|Quelle est la formule chimique du sel de cuisine ?|NaCl|KCl|CaCO3|H2SO4
+3|Quel métal est liquide à température ambiante ?|Le mercure;mercure|Le plomb|L'aluminium|Le zinc
+3|Quelle particule de l'atome porte une charge électrique négative ?|L'électron;électron;electron|Le proton|Le neutron|Le photon
+3|Dans quelle unité mesure-t-on une force ?|Le newton;newton|Le joule|Le watt|Le pascal
+3|Dans quelle unité mesure-t-on l'énergie ?|Le joule;joule|Le newton|Le volt|L'ampère
+3|Quelle couche de l'atmosphère nous protège des rayons ultraviolets ?|La couche d'ozone;ozone;couche d'ozone|La troposphère|L'ionosphère|La couche de nuages
+3|Quelle est l'étoile la plus proche de la Terre ?|Le Soleil;Soleil|Proxima du Centaure|Sirius|L'étoile Polaire
+3|Quelle molécule porte l'information génétique de nos cellules ?|L'ADN;ADN|L'hémoglobine|La kératine|Le glucose
+3|Quelles cellules du sang transportent l'oxygène ?|Les globules rouges;globules rouges;hématies|Les globules blancs|Les plaquettes|Les neurones
+3|Quelles cellules du sang défendent l'organisme contre les microbes ?|Les globules blancs;globules blancs;leucocytes|Les globules rouges|Les plaquettes|Les hématies
+3|Quel est l'os le plus long du corps humain ?|Le fémur;fémur;femur|Le tibia|L'humérus|Le radius
+3|Quel organe fabrique la bile ?|Le foie;foie|Le pancréas|La rate|La thyroïde
+3|Quel organe produit l'insuline ?|Le pancréas;pancréas;pancreas|Le foie|L'estomac|La rate
+3|Combien de chromosomes compte une cellule humaine ordinaire ?|46|23|48|64
+3|Qui a découvert la pénicilline en 1928 ?|Alexander Fleming;Fleming|Louis Pasteur|Marie Curie|Robert Koch
+3|Quel moine a découvert les lois de l'hérédité en étudiant des petits pois ?|Gregor Mendel;Mendel|Charles Darwin|Lamarck|Louis Pasteur
+3|Comment s'appelle la science qui étudie les fossiles ?|La paléontologie;paléontologie;paleontologie|L'archéologie|La géologie|L'astrologie
+3|Quelle échelle mesure la magnitude des séismes ?|L'échelle de Richter;Richter;échelle de Richter|L'échelle de Beaufort|L'échelle de Mohs|L'échelle de Fujita
+3|Quelle couche de la Terre se trouve juste sous la croûte terrestre ?|Le manteau;manteau|Le noyau|La stratosphère|Le magma
+3|Quelle est la planète la plus éloignée du Soleil ?|Neptune|Uranus|Pluton|Saturne
+3|Quel astronome polonais a placé le Soleil au centre du système planétaire ?|Nicolas Copernic;Copernic|Galilée|Kepler|Ptolémée
+3|Comment appelle-t-on le passage de l'état gazeux à l'état liquide ?|La condensation;condensation;liquéfaction|La fusion|La solidification|La sublimation
+3|Quel instrument mesure la pression atmosphérique ?|Le baromètre;baromètre;barometre|Le thermomètre|L'anémomètre|L'hygromètre
+3|Quel phénomène se produit quand la Lune passe entre le Soleil et la Terre ?|Une éclipse de Soleil;éclipse de Soleil;éclipse solaire|Une éclipse de Lune|Une marée haute|Une aurore boréale
+3|Quel astre provoque principalement les marées ?|La Lune;Lune|Le Soleil|Mars|Jupiter
+3|Combien de cavités compte le cœur humain ?|4;quatre|2|3|6
+3|Quels vaisseaux ramènent le sang vers le cœur ?|Les veines;veine;veines|Les artères|Les nerfs|Les tendons
+3|Quel est le nom scientifique de l'espèce humaine actuelle ?|Homo sapiens;sapiens|Homo erectus|Homo habilis|Homo neanderthalensis
+3|Quel squelette d'australopithèque découvert en Éthiopie en 1974 a été surnommé ainsi ?|Lucy|Toumaï|Ardi|Selam
+3|Quelle maladie virale a frappé l'Afrique de l'Ouest de 2014 à 2016 ?|Ebola;fièvre Ebola;maladie à virus Ebola|Le choléra|La dengue|La fièvre jaune
+3|Quel serpent africain est l'un des plus rapides et des plus venimeux ?|Le mamba noir;mamba noir;mamba|Le python|La couleuvre|L'anaconda
+3|Combien de temps dure à peu près un cycle complet des phases de la Lune ?|29 jours;29;29,5 jours;environ 29 jours;30 jours|7 jours|365 jours|1 jour
+4|Quel est le métal le plus léger ?|Le lithium;lithium|L'aluminium|Le magnésium|Le sodium
+4|Quel est le numéro atomique de l'hydrogène ?|1;un|2|8|6
+4|Dans quelle unité mesure-t-on la résistance électrique ?|L'ohm;ohm|Le volt|L'ampère|Le watt
+4|Quel ingénieur écossais a donné son nom à l'unité de puissance ?|James Watt;Watt|André-Marie Ampère|Alessandro Volta|James Joule
+4|~Pourquoi le ciel nous paraît-il bleu le jour ?|La lumière bleue est davantage diffusée par l'air|Il reflète la couleur des océans|C'est la couleur de l'oxygène|La couche d'ozone est bleue
+4|Quel est le plus grand désert du monde, déserts froids compris ?|L'Antarctique;Antarctique|Le Sahara|Le Gobi|Le Kalahari
+4|~Combien de temps la lumière du Soleil met-elle pour arriver sur Terre ?|Environ 8 minutes|Environ 8 secondes|Environ 1 heure|Environ 1 jour
+4|Quel chimiste russe a classé les éléments dans un tableau périodique en 1869 ?|Dmitri Mendeleïev;Mendeleïev;Mendeleiev;Mendeleev|Antoine Lavoisier|Ernest Rutherford|Niels Bohr
+4|Quel chimiste a dit « Rien ne se perd, rien ne se crée, tout se transforme » ?|Antoine Lavoisier;Lavoisier|Louis Pasteur|Pierre Curie|Joseph Louis Gay-Lussac
+4|~Quelle forme a la molécule d'ADN décrite en 1953 ?|Une double hélice|Une simple chaîne droite|Un anneau|Une étoile
+4|Quel est le plus petit os du corps humain, situé dans l'oreille ?|L'étrier;étrier;etrier|Le marteau|L'enclume|Le coccyx
+4|Quelle maladie a été déclarée éradiquée dans le monde en 1980 ?|La variole;variole|La poliomyélite|Le paludisme|La rougeole
+4|Quel médecin anglais a mis au point le premier vaccin, contre la variole ?|Edward Jenner;Jenner|Louis Pasteur|Alexander Fleming|Robert Koch
+4|Quel oiseau qui ne vole pas vit en Antarctique ?|Le manchot;manchot;manchot empereur|Le pingouin|L'autruche|Le kiwi
+4|Quel est le plus grand reptile du monde ?|Le crocodile marin;crocodile marin;crocodile|L'anaconda|Le dragon de Komodo|La tortue luth
+4|Quel mammifère pond des œufs et possède un bec de canard ?|L'ornithorynque;ornithorynque|Le pangolin|Le tatou|La loutre
+4|Combien de cœurs possède une pieuvre ?|3;trois|1|2|8
+4|Depuis 2006, quelle catégorie d'astre est Pluton ?|Une planète naine;planète naine|Une planète géante|Un satellite de Neptune|Une comète
+4|Quelle loi relie la tension, la résistance et l'intensité électriques ?|La loi d'Ohm;Ohm;loi d'Ohm|La loi de Newton|La loi de Coulomb|La loi de Joule
+4|~Quelle est la célèbre formule d'Einstein reliant masse et énergie ?|E = mc²|E = mgh|F = ma|P = UI
+4|Quel est le pH de l'eau pure ?|7;sept|0|14|1
+4|Quel gaz est utilisé dans les enseignes lumineuses rouge-orangé ?|Le néon;néon;neon|L'hélium|L'argon|Le xénon
+4|Comment appelle-t-on le passage direct de l'état solide à l'état gazeux ?|La sublimation;sublimation|La fusion|La condensation|L'évaporation
+4|Quel instrument mesure la vitesse du vent ?|L'anémomètre;anémomètre;anemometre|Le baromètre|Le pluviomètre|Le sismographe
+4|Quel télescope spatial, lancé fin 2021, a pris la relève de Hubble ?|James Webb;télescope James Webb;JWST|Kepler|Chandra|Spitzer
+4|Quelle chienne a été le premier animal mis en orbite, en 1957 ?|Laïka;Laika|Belka|Félicette|Ham
+4|Quelle est la plus grosse artère du corps humain ?|L'aorte;aorte|La carotide|La veine cave|La fémorale
+4|Quelle planète possède le plus grand nombre de lunes connues ?|Saturne|Jupiter|Uranus|Neptune
+5|Quelle échelle classe les minéraux selon leur dureté ?|L'échelle de Mohs;Mohs;échelle de Mohs|L'échelle de Richter|L'échelle de Beaufort|L'échelle de Kelvin
+5|Quelle partie de l'encéphale coordonne les mouvements et l'équilibre ?|Le cervelet;cervelet|Le cortex préfrontal|L'hypothalamus|L'hippocampe
+5|Quel médecin allemand a découvert le bacille de la tuberculose en 1882 ?|Robert Koch;Koch|Louis Pasteur|Paul Ehrlich|Rudolf Virchow
+5|Quelle maladie est causée par un manque de vitamine C ?|Le scorbut;scorbut|Le rachitisme|Le béribéri|La pellagre
+5|Quelle maladie est causée par un manque de vitamine D chez l'enfant ?|Le rachitisme;rachitisme|Le scorbut|Le béribéri|Le goitre
+5|Quel acide est présent dans le suc gastrique de l'estomac ?|L'acide chlorhydrique;acide chlorhydrique|L'acide sulfurique|L'acide citrique|L'acide acétique
+5|Dans quel pays a été découvert Toumaï, l'un des plus anciens hominidés connus ?|Le Tchad;Tchad|L'Éthiopie|Le Kenya|La Tanzanie
+5|Quel est le plus long serpent du monde ?|Le python réticulé;python réticulé;python|L'anaconda|Le cobra royal|Le mamba noir
+5|Quel est le symbole chimique du potassium ?|K|P|Po|Pt
+5|Quel est le symbole chimique de l'argent ?|Ag|Ar|Au|Sn
+5|Quelle est la vitesse de la lumière dans le vide, environ ?|300 000 km/s;300000 km/s;300 000|30 000 km/s|3 000 km/s|3 000 000 km/s
+5|Quel physicien a découvert le noyau atomique en 1911 ?|Ernest Rutherford;Rutherford|Niels Bohr|J. J. Thomson|Max Planck
+5|Quel physicien allemand est le père de la théorie des quanta ?|Max Planck;Planck|Werner Heisenberg|Albert Einstein|Erwin Schrödinger
+5|Quelle protéine des globules rouges transporte l'oxygène ?|L'hémoglobine;hémoglobine;hemoglobine|La kératine|L'insuline|Le collagène
+5|Quelle glande du cou produit des hormones qui règlent le métabolisme ?|La thyroïde;thyroïde;thyroide|L'hypophyse|Les surrénales|Le thymus
+5|Comment s'appelle la mort programmée des cellules ?|L'apoptose;apoptose|La mitose|La méiose|La nécrose
+5|Comment appelle-t-on la division cellulaire qui produit les cellules sexuelles ?|La méiose;méiose;meiose|La mitose|La fécondation|L'apoptose
+5|Quel organite est la « centrale énergétique » de la cellule ?|La mitochondrie;mitochondrie;mitochondries|Le noyau|Le ribosome|L'appareil de Golgi
+5|Quel prix Nobel de médecine 2015 a découvert un traitement du paludisme à partir de l'armoise ?|Tu Youyou|Françoise Barré-Sinoussi|Katalin Karikó|Rita Levi-Montalcini
+5|Quelle molécule de l'armoise annuelle sert à soigner le paludisme ?|L'artémisinine;artémisinine;artemisinine|La quinine|La morphine|L'aspirine
+5|Quelle est la plus grande lune de Saturne ?|Titan|Encelade|Europe|Ganymède
+5|Quelle est la plus grande lune du système solaire ?|Ganymède;Ganymede|Titan|Callisto|Io
+5|Quel élément chimique a pour symbole W ?|Le tungstène;tungstène;tungstene;wolfram|Le xénon|Le vanadium|Le tellure
+5|Quelle unité mesure l'intensité du courant électrique ?|L'ampère;ampère;ampere|Le volt|L'ohm|Le watt

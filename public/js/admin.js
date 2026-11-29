@@ -2,7 +2,7 @@
 (() => {
   'use strict';
   const Countries = window.Countries;
-  const GAMES = { foo: 'FOO!', morpion: 'Morpion', aligne4: 'Aligne 4', awale: 'Awalé', dames: 'Dames' };
+  const GAMES = { foo: 'FOO!', morpion: 'Morpion', aligne4: 'Aligne 4', awale: 'Awalé', dames: 'Dames', genie: 'Génie en herbe' };
   const KINDS = Object.keys(GAMES);
   const TOKEN_KEY = 'onefoo.admin';
 

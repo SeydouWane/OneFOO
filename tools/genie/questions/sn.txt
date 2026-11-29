@@ -1,0 +1,210 @@
+# Thème : Sénégal
+# Format : niveau|question|bonne réponse;autres orthographes acceptées|faux 1|faux 2|faux 3|@image (facultatif)
+# « ~ » devant la question : uniquement en QCM (pas de réponse écrite)
+1|Quelle est la capitale du Sénégal ?|Dakar|Thiès|Saint-Louis|Kaolack
+1|~Quelles sont les couleurs du drapeau du Sénégal ?|Vert, jaune, rouge|Bleu, blanc, rouge|Vert, blanc, orange|Rouge, jaune, noir
+1|Quel animal figure sur les armoiries du Sénégal ?|Le lion;lion|L'éléphant|L'aigle|Le léopard
+1|Quel est le surnom de l'équipe nationale de football du Sénégal ?|Les Lions de la Téranga;Lions de la Teranga;Lions|Les Aigles|Les Éléphants|Les Étalons
+1|Quelle monnaie utilise-t-on au Sénégal ?|Le franc CFA;franc CFA;CFA|Le dirham|L'euro|Le naira
+1|Quelle est la langue nationale la plus parlée au Sénégal ?|Le wolof;wolof;ouolof|Le sérère|Le diola|Le soninké
+1|Quel plat national sénégalais associe riz et poisson ?|Le thiéboudienne;thieboudienne;thiebou dieune;ceebu jen;thieb;tiebou dieune;riz au poisson|Le yassa|Le mafé|Le couscous
+1|Quel grand arbre est un symbole du Sénégal ?|Le baobab;baobab|Le palmier|Le manguier|Le cocotier
+1|Quel fleuve marque la frontière nord du Sénégal ?|Le fleuve Sénégal;Sénégal|La Gambie|Le Niger|La Casamance
+1|Quel pays est presque entièrement entouré par le Sénégal ?|La Gambie;Gambie|La Guinée-Bissau|La Mauritanie|Le Mali
+1|En quelle année le Sénégal est-il devenu indépendant ?|1960|1958|1962|1945
+1|Qui fut le premier président du Sénégal ?|Léopold Sédar Senghor;Senghor;Léopold Senghor|Abdou Diouf|Abdoulaye Wade|Mamadou Dia
+1|Quelle île au large de Dakar est un lieu de mémoire de la traite négrière ?|L'île de Gorée;Gorée;Goree|L'île de Ngor|L'île à Morphil|L'île de Carabane
+1|Quel lac près de Dakar est célèbre pour son eau rose ?|Le lac Rose;lac Retba;Retba;Rose|Le lac de Guiers|Le lac Tanma|Le lac Tchad
+1|Quelle est la date de la fête nationale du Sénégal ?|Le 4 avril;4 avril|Le 14 juillet|Le 1er mai|Le 20 août
+1|Comment appelle-t-on la lutte traditionnelle sénégalaise ?|Le laamb;laamb;lamb;lutte avec frappe|Le sumo|La capoeira|Le judo
+1|Quel attaquant a marqué le tir au but de la victoire en finale de la CAN 2021 ?|Sadio Mané;Mané;Sadio Mane|Kalidou Koulibaly|Ismaïla Sarr|Idrissa Gana Gueye
+1|Quelle ville est la ville sainte des mourides ?|Touba|Tivaouane|Kaolack|Ziguinchor
+1|Quel océan borde le Sénégal ?|L'océan Atlantique;Atlantique|L'océan Indien|L'océan Pacifique|La mer Méditerranée
+1|Quelle boisson rouge est préparée avec des fleurs d'hibiscus ?|Le bissap;bissap|Le bouye|Le jus de gingembre|Le ditakh
+1|Comment appelle-t-on le jus préparé avec le fruit du baobab ?|Le bouye;bouye;jus de pain de singe|Le bissap|Le tamarin|Le corossol
+1|Quel mot wolof signifiant « hospitalité » sert de surnom au Sénégal ?|Téranga;Teranga;Terenga|Diarama|Nangadef|Jamm
+1|Comment dit-on « merci » en wolof ?|Jërëjëf;jerejef;djeredieuf;dieureudieuf;jeuredieuf|Nanga def|Ba beneen|Waaw
+1|~Que veut dire « Nanga def ? » en wolof ?|Comment vas-tu ?|Merci beaucoup|Au revoir|Bon appétit
+1|Quel chanteur sénégalais a interprété « 7 Seconds » avec Neneh Cherry ?|Youssou Ndour;Youssou N'Dour;Youssou|Baaba Maal|Ismaël Lô|Omar Pène
+1|Quelle région du Sénégal est la plus peuplée ?|Dakar|Thiès|Diourbel|Kaolack
+1|Quel instrument mandingue à 21 cordes est fabriqué avec une grande calebasse ?|La kora;kora|Le balafon|Le djembé|Le violon
+1|Quel plat sénégalais se prépare avec du poulet, des oignons et du citron ?|Le yassa;yassa;poulet yassa|Le mafé|Le thiéré|Le soupou kandia
+1|Quel plat se prépare avec une sauce à la pâte d'arachide ?|Le mafé;mafé;maafe;mafe|Le yassa|Le thiéboudienne|Le ndambé
+1|Quelle culture a longtemps été la principale exportation agricole du Sénégal ?|L'arachide;arachide;cacahuète;cacahuete|Le café|Le cacao|Le coton
+1|Qui est devenu président du Sénégal en avril 2024 ?|Bassirou Diomaye Faye;Diomaye Faye;Diomaye;Bassirou Diomaye|Ousmane Sonko|Amadou Ba|Idrissa Seck
+1|Quel président a dirigé le Sénégal de 2012 à 2024 ?|Macky Sall;Sall|Abdoulaye Wade|Abdou Diouf|Idrissa Seck
+1|Dans quelle partie de l'Afrique se trouve le Sénégal ?|L'Afrique de l'Ouest;Afrique de l'Ouest;Ouest|L'Afrique de l'Est|L'Afrique centrale|L'Afrique australe
+1|Comment appelle-t-on au Sénégal la fête de l'Aïd el-Kébir ?|La Tabaski;Tabaski|La Korité|Le Gamou|Le Magal
+1|Comment appelle-t-on au Sénégal la fête de fin du ramadan ?|La Korité;korite|La Tabaski|Le Gamou|Le Magal
+1|Quel grand pèlerinage annuel des mourides a lieu à Touba ?|Le Grand Magal;Magal;Grand Magal de Touba|Le Gamou|La Tabaski|Le pèlerinage de Popenguine
+1|Quel pays se trouve au nord du Sénégal ?|La Mauritanie;Mauritanie|Le Mali|La Guinée|Le Maroc
+1|Quel pays se trouve à l'est du Sénégal ?|Le Mali;Mali|La Mauritanie|La Gambie|Le Niger
+1|Comment s'appelle la grande tunique ample portée au Sénégal lors des fêtes ?|Le grand boubou;boubou;grand boubou|Le kimono|Le sari|Le kilt
+1|À quel pays appartient ce drapeau ?|Sénégal;Senegal|Mali|Guinée|Cameroun|@drapeau:SN
+1|Quelle région est en surbrillance sur la carte ?|Dakar|Thiès|Fatick|Louga|@carte:sn:dakar
+1|Quelle région du sud du Sénégal porte le nom d'un fleuve ?|La Casamance;Casamance|Le Saloum|Le Ferlo|Le Cayor
+1|Comment appelle-t-on le thé à la menthe servi en trois tournées ?|L'ataya;ataya;attaya;warga|Le kinkéliba|Le bissap|Le bouye
+2|Combien de régions administratives compte le Sénégal ?|14;quatorze|11|12|16
+2|Quelle ville fut la capitale de l'Afrique-Occidentale française jusqu'en 1902 ?|Saint-Louis;Saint Louis;Ndar|Dakar|Podor|Rufisque
+2|Quel président a succédé à Senghor en 1981 ?|Abdou Diouf;Diouf|Abdoulaye Wade|Macky Sall|Mamadou Dia
+2|Qui a présidé le Sénégal de 2000 à 2012 ?|Abdoulaye Wade;Wade;Gorgui|Abdou Diouf|Macky Sall|Moustapha Niasse
+2|Qui a fondé la confrérie mouride ?|Cheikh Ahmadou Bamba;Ahmadou Bamba;Amadou Bamba;Serigne Touba;Bamba|El Hadji Malick Sy|Seydina Limamou Laye|Cheikh Ibrahima Niass
+2|Quelle ville est le centre de la confrérie tidjane fondé par El Hadji Malick Sy ?|Tivaouane|Touba|Ndiassane|Yoff
+2|Qui a fondé la confrérie des Layènes ?|Seydina Limamou Laye;Limamou Laye;Seydina Limamou|Cheikh Ahmadou Bamba|El Hadji Malick Sy|Cheikh Ibra Fall
+2|Quel roi du Cayor s'est opposé au chemin de fer Dakar–Saint-Louis ?|Lat Dior;Lat Dior Diop;Lat Dior Ngoné Latyr Diop|Alboury Ndiaye|El Hadji Omar Tall|Maba Diakhou Bâ
+2|Quelle héroïne de Casamance a résisté à l'administration coloniale française ?|Aline Sitoé Diatta;Aline Sitoe Diatta;Aline Sitoé|Ndatté Yalla Mbodj|Yacine Boubou|Mariama Bâ
+2|Qui a écrit le roman « Une si longue lettre » ?|Mariama Bâ;Mariama Ba|Aminata Sow Fall|Ken Bugul|Fatou Diome
+2|Quel parc national du Sénégal oriental abrite lions, éléphants et chimpanzés ?|Le Niokolo-Koba;Niokolo Koba;Niokolo;parc du Niokolo-Koba|Le parc du Djoudj|Le delta du Saloum|La Langue de Barbarie
+2|Quel parc près de Saint-Louis est l'un des plus grands sanctuaires d'oiseaux au monde ?|Le Djoudj;Djoudj;parc des oiseaux du Djoudj|Le Niokolo-Koba|Le parc de Hann|La réserve de Bandia
+2|Quel est le point le plus à l'ouest de l'Afrique continentale ?|La pointe des Almadies;Almadies;pointe des Almadies|La pointe de Sangomar|Le cap Bon|Le cap de Bonne-Espérance
+2|Qui a écrit les paroles de l'hymne national sénégalais ?|Léopold Sédar Senghor;Senghor|Birago Diop|Cheikh Anta Diop|Cheikh Hamidou Kane
+2|~Par quels mots commence l'hymne national du Sénégal ?|« Pincez tous vos koras, frappez les balafons »|« Allons enfants de la patrie »|« Debout Congolais »|« Ô Sénégal, terre de nos aïeux »
+2|~Quelle est la devise du Sénégal ?|Un Peuple, Un But, Une Foi|Unité, Travail, Progrès|Liberté, Égalité, Fraternité|Paix, Travail, Patrie
+2|Quelle ville est la capitale régionale du Saloum, grand port arachidier ?|Kaolack|Fatick|Kaffrine|Diourbel
+2|Quel delta, classé au patrimoine mondial, se trouve au sud de la Petite-Côte ?|Le delta du Saloum;Saloum;Sine-Saloum;delta du Sine-Saloum|Le delta du fleuve Sénégal|Le delta du Niger|Le delta de l'Okavango
+2|Quel joueur sénégalais a reçu le Ballon d'or africain en 2019 et en 2022 ?|Sadio Mané;Mané;Sadio Mane|El Hadji Diouf|Kalidou Koulibaly|Édouard Mendy
+2|Quel pays le Sénégal a-t-il battu lors du match d'ouverture de la Coupe du monde 2002 ?|La France;France|Le Brésil|L'Uruguay|Le Danemark
+2|Quel pays le Sénégal a-t-il battu en finale de la CAN 2021 ?|L'Égypte;Egypte|Le Cameroun|L'Algérie|Le Nigeria
+2|Quel sélectionneur a conduit le Sénégal à la victoire à la CAN 2021 ?|Aliou Cissé;Cissé;Aliou Cisse|Bruno Metsu|Amara Traoré|Alain Giresse
+2|Quelle université de Dakar porte le nom d'un célèbre historien égyptologue ?|L'université Cheikh-Anta-Diop;Cheikh Anta Diop;UCAD;université Cheikh Anta Diop|L'université Gaston-Berger|L'université Assane-Seck|L'université Alioune-Diop
+2|Quel train relie Dakar à Diamniadio depuis fin 2021 ?|Le TER;TER;Train express régional|Le Dakar-Niger|Le BRT|Le Transgabonais
+2|Quel célèbre pont métallique relie l'île de Saint-Louis au continent ?|Le pont Faidherbe;Faidherbe;pont Faidherbe|Le pont Senghor|Le pont de la Sénégambie|Le pont Émile-Badiane
+2|Comment appelle-t-on les minibus bleu et jaune peints, emblèmes de Dakar ?|Les cars rapides;car rapide;cars rapides|Les Ndiaga Ndiaye|Les taxis-brousse|Les clandos
+2|Quelle épice donne son goût au café Touba ?|Le poivre de Guinée;djar;diarr;poivre de Guinée;poivre de selim|La cannelle|La vanille|Le clou de girofle
+2|Quel dessert sénégalais mêle semoule de mil et lait caillé ?|Le thiakry;thiakry;thiakri;degue;dégué|Le ngalakh|Le fataya|Le pastel
+2|Quel célèbre rallye automobile se terminait au lac Rose jusqu'en 2007 ?|Le Paris-Dakar;Paris Dakar;Dakar;rallye Dakar|Le Tour de France|Le rallye Monte-Carlo|Les 24 Heures du Mans
+2|Quel événement olympique Dakar a-t-il accueilli en 2026, une première en Afrique ?|Les Jeux olympiques de la jeunesse;JOJ;Jeux olympiques de la jeunesse;JOJ Dakar 2026|La Coupe du monde de football|Les Jeux olympiques d'été|Les Jeux paralympiques
+2|Comment s'appelle la résidence officielle du président à Dakar ?|Le Palais de la République;palais présidentiel;palais de la République|Le palais de l'Élysée|La Maison-Blanche|Le palais du Peuple
+2|Qui a été nommé Premier ministre en avril 2024 ?|Ousmane Sonko;Sonko|Amadou Ba|Aminata Touré|Idrissa Seck
+2|Quel chanteur américain d'origine sénégalaise porte le projet d'une « Akon City » ?|Akon|Wally Seck|Booba|Youssou Ndour
+2|Comment s'appellent les disciples de Cheikh Ibra Fall ?|Les Baye Fall;Baye Fall;Baye Fallo|Les Layènes|Les Niassènes|Les Tidjanes
+2|Quel style musical sénégalais, rythmé par le sabar, Youssou Ndour a-t-il popularisé ?|Le mbalax;mbalax;mbalakh|Le coupé-décalé|Le makossa|Le highlife
+2|~Que désigne le mot « toubab » ?|Une personne étrangère, souvent européenne|Un enfant|Un marché|Un chef religieux
+2|Quelle région est en surbrillance sur la carte ?|Saint-Louis;Saint Louis|Louga|Matam|Dakar|@carte:sn:saint-louis
+2|Quelle région est en surbrillance sur la carte ?|Ziguinchor|Kolda|Sédhiou|Fatick|@carte:sn:ziguinchor
+2|Quelle région est en surbrillance sur la carte ?|Thiès;Thies|Dakar|Diourbel|Louga|@carte:sn:thies
+2|Quelle région est en surbrillance sur la carte ?|Tambacounda|Kédougou|Matam|Kaffrine|@carte:sn:tambacounda
+2|Quelle ville se trouve en Casamance, au bord du fleuve du même nom ?|Ziguinchor|Kaolack|Louga|Matam
+3|Quel Sénégalais fut en 1914 le premier député africain noir élu à l'Assemblée française ?|Blaise Diagne;Diagne|Lamine Guèye|Galandou Diouf|Léopold Sédar Senghor
+3|Avec quel territoire le Sénégal a-t-il formé la Fédération du Mali en 1959 ?|Le Soudan français;Soudan;Soudan français;Mali|La Guinée|La Mauritanie|La Haute-Volta
+3|Quelle confédération le Sénégal a-t-il formée avec la Gambie de 1982 à 1989 ?|La Sénégambie;Sénégambie;Senegambie|L'Union du fleuve|La Fédération du Mali|L'Entente du Sahel
+3|Quel président a quitté volontairement le pouvoir le 31 décembre 1980 ?|Léopold Sédar Senghor;Senghor|Abdou Diouf|Mamadou Dia|Lamine Guèye
+3|Quel historien sénégalais a écrit « Nations nègres et culture » ?|Cheikh Anta Diop;Anta Diop|Amadou Hampâté Bâ|Joseph Ki-Zerbo|Abdoulaye Ly
+3|Quel écrivain a écrit « Les Contes d'Amadou Koumba » ?|Birago Diop;Birago|Cheikh Hamidou Kane|Ousmane Sembène|Abdoulaye Sadji
+3|Qui a écrit « L'Aventure ambiguë » ?|Cheikh Hamidou Kane;Hamidou Kane|Birago Diop|Camara Laye|Mongo Beti
+3|En quelle année Senghor est-il entré à l'Académie française ?|1983|1960|1974|1995
+3|Quel écrivain sénégalais a reçu le prix Goncourt en 2021 ?|Mohamed Mbougar Sarr;Mbougar Sarr;Mohamed Mbougar|David Diop|Boubacar Boris Diop|Felwine Sarr
+3|Quel cinéaste et écrivain est souvent appelé le « père du cinéma africain » ?|Ousmane Sembène;Sembène;Sembene|Djibril Diop Mambéty|Souleymane Cissé|Idrissa Ouédraogo
+3|Quel chanteur du Fouta, originaire de Podor, chante surtout en pulaar ?|Baaba Maal;Baba Maal|Youssou Ndour|Thione Seck|Omar Pène
+3|Quelle est la deuxième ville la plus peuplée du Sénégal ?|Touba|Thiès|Saint-Louis|Kaolack
+3|Quel lac est la principale réserve d'eau douce qui alimente Dakar ?|Le lac de Guiers;lac de Guiers;Guiers|Le lac Rose|Le lac Tanma|Le lac Tchad
+3|Quel joueur a marqué le but de la victoire contre la France en 2002 ?|Papa Bouba Diop;Bouba Diop;Pape Bouba Diop|El Hadji Diouf|Henri Camara|Khalilou Fadiga
+3|Jusqu'à quel tour le Sénégal est-il allé à la Coupe du monde 2002 ?|Les quarts de finale;quarts de finale;quart de finale;quarts|Les huitièmes de finale|Les demi-finales|La finale
+3|Dans quel pays s'est jouée la CAN 2021 remportée par le Sénégal ?|Au Cameroun;Cameroun|En Égypte|En Côte d'Ivoire|Au Maroc
+3|Quel attaquant sénégalais fut Ballon d'or africain en 2001 et 2002 ?|El Hadji Diouf;El Hadji Ousseynou Diouf;Diouf|Henri Camara|Mamadou Niang|Papiss Cissé
+3|Quel lutteur, longtemps invaincu, a été battu par Balla Gaye 2 en 2012 ?|Yékini;Yekini;Yakhya Diop|Tyson|Modou Lô|Bombardier
+3|Vers quel pays Cheikh Ahmadou Bamba fut-il exilé en 1895, départ commémoré par le Magal ?|Le Gabon;Gabon|La Mauritanie|Le Mali|La France
+3|Quelle ville est surnommée la « cité du rail » ?|Thiès;Thies|Tambacounda|Kaolack|Dakar
+3|Quel est le nom wolof de Saint-Louis ?|Ndar|Ndakaaru|Kaay|Mbacké
+3|Comment s'appelle la fine bande de sable entre l'océan et le fleuve à Saint-Louis ?|La Langue de Barbarie;Langue de Barbarie|La Petite-Côte|La pointe de Sangomar|La pointe des Almadies
+3|Quelle côte touristique, avec Saly et Mbour, s'étend au sud de Dakar ?|La Petite-Côte;Petite Côte;Petite-Côte|La Grande-Côte|La Langue de Barbarie|La Côte de l'Or
+3|Quelle île est formée de coquillages et reliée à Joal par un pont en bois ?|Fadiouth;Joal-Fadiouth|Gorée|Carabane|Ngor
+3|Quelle localité accueille chaque année le pèlerinage marial catholique de la Pentecôte ?|Popenguine|Joal|Ziguinchor|Thiès
+3|Quel dessert de mil à la pâte d'arachide et au pain de singe partage-t-on à Pâques ?|Le ngalakh;ngalakh;ngalax|Le thiakry|Le sombi|Le lakh
+3|Quel légume est la base du soupou kandia ?|Le gombo;gombo|L'aubergine|Le manioc|La patate douce
+3|De quoi est principalement fait le ndambé ?|De haricots;haricots;niébé;haricots niébé|De lentilles|De petits pois|De pommes de terre
+3|Comment appelle-t-on le couscous de mil sénégalais ?|Le thiéré;thiéré;thiere;cere|Le lakh|Le fonio|Le gari
+3|Depuis le référendum de 2016, quelle est la durée du mandat présidentiel ?|5 ans;cinq ans;5|7 ans|4 ans|6 ans
+3|~Environ combien d'habitants le recensement de 2023 a-t-il compté au Sénégal ?|18 millions|8 millions|30 millions|45 millions
+3|Quel aéroport international a ouvert en 2017 à Diass ?|L'aéroport Blaise-Diagne;Blaise Diagne;AIBD;aéroport international Blaise Diagne|L'aéroport Léopold-Sédar-Senghor|L'aéroport Cheikh-Anta-Diop|L'aéroport Lat-Dior
+3|Dans quelle ville se trouve l'université Gaston-Berger ?|Saint-Louis;Saint Louis|Thiès|Ziguinchor|Bambey
+3|Qui a fondé Médina Baye, à Kaolack ?|Cheikh Ibrahima Niass;Baye Niass;Ibrahima Niass;Niass|El Hadji Malick Sy|Cheikh Ahmadou Bamba|Seydina Limamou Laye
+3|Quel poème de Senghor commence par « Femme nue, femme noire » ?|Femme noire|Joal|Prière aux masques|Neige sur Paris
+3|Quelle région est en surbrillance sur la carte ?|Kédougou;Kedougou|Tambacounda|Kolda|Matam|@carte:sn:kedougou
+3|Quelle région est en surbrillance sur la carte ?|Matam|Louga|Tambacounda|Saint-Louis|@carte:sn:matam
+3|Quelle région est en surbrillance sur la carte ?|Louga|Saint-Louis|Matam|Thiès|@carte:sn:louga
+3|Quelle région est en surbrillance sur la carte ?|Diourbel|Thiès|Kaolack|Fatick|@carte:sn:diourbel
+3|Quelle région est en surbrillance sur la carte ?|Kaolack|Kaffrine|Fatick|Diourbel|@carte:sn:kaolack
+3|Quelle ville est indiquée par le point rouge ?|Touba|Diourbel|Louga|Kaolack|@ville:Touba
+4|Quel président du Conseil a été arrêté lors de la crise de décembre 1962 ?|Mamadou Dia;Dia|Lamine Guèye|Valdiodio Ndiaye|Abdou Diouf
+4|Qui fut la première femme Première ministre du Sénégal, en 2001 ?|Mame Madior Boye;Mame Madior|Aminata Touré|Aminata Mbengue Ndiaye|Awa Marie Coll-Seck
+4|~Laquelle de ces villes ne faisait PAS partie des « Quatre communes » coloniales ?|Kaolack|Gorée|Rufisque|Saint-Louis
+4|Quel roman d'Ousmane Sembène raconte la grève des cheminots de 1947-1948 ?|Les Bouts de bois de Dieu;Bouts de bois de Dieu|Xala|Le Mandat|Ô pays, mon beau peuple !
+4|Quelle romancière sénégalaise a écrit « La Grève des bàttu » ?|Aminata Sow Fall;Sow Fall|Mariama Bâ|Ken Bugul|Fatou Diome
+4|Quelle écrivaine a écrit « Le Ventre de l'Atlantique » ?|Fatou Diome;Diome|Mariama Bâ|Aminata Sow Fall|Nafissatou Dia Diouf
+4|Quel film d'Ousmane Sembène de 1966 est l'un des premiers longs métrages africains ?|La Noire de…;La Noire de;La noire de|Touki Bouki|Yeelen|Xala
+4|Quelle cinéaste a remporté le Grand Prix du Festival de Cannes 2019 avec « Atlantique » ?|Mati Diop;Mati|Safi Faye|Angèle Diabang|Khady Sylla
+4|Quel chanteur sénégalais a écrit la chanson « Tajabone » ?|Ismaël Lô;Ismael Lo|Youssou Ndour|Baaba Maal|Cheikh Lô
+4|Quel orchestre sénégalais, fondé en 1970, porte le nom d'un arbre ?|Orchestra Baobab;Baobab|Super Diamono|Xalam|Étoile de Dakar
+4|En quelle année Dakar a-t-il accueilli le premier Festival mondial des arts nègres ?|1966|1977|1960|2010
+4|Comment s'appelle la Biennale de l'art africain contemporain de Dakar ?|Dak'Art;Dakart;Dak Art|Fespaco|Masa|Festival Sabar
+4|Quelle ville accueille un célèbre festival international de jazz depuis 1993 ?|Saint-Louis;Saint Louis|Ziguinchor|Touba|Matam
+4|Quel pivot sénégalais de plus de 2,25 m a joué en NBA, notamment aux Boston Celtics ?|Tacko Fall;Tacko|Gorgui Dieng|DeSagana Diop|Mamadou Ndiaye
+4|Quel pays détient le record de titres à l'AfroBasket féminin ?|Le Sénégal;Sénégal|Le Nigeria|L'Angola|Le Mali
+4|Quel entraîneur français a mené le Sénégal en quart de finale du Mondial 2002 ?|Bruno Metsu;Metsu|Claude Le Roy|Hervé Renard|Alain Giresse
+4|Quel gardien sénégalais a été élu meilleur gardien FIFA en 2021 ?|Édouard Mendy;Mendy;Edouard Mendy|Tony Sylva|Alfred Gomis|Khadim Ndiaye
+4|Quel lutteur, de son vrai nom Mohamed Ndao, a lancé la génération « Boul Falé » ?|Tyson|Yékini|Manga 2|Mbaye Guèye
+4|Quelle salle omnisports de 15 000 places a ouvert à Diamniadio en 2018 ?|Dakar Arena;Dakar-Arena|Le stadium Marius-Ndiaye|L'Arène nationale|Le stade Iba-Mar-Diop
+4|Quel stade de Diamniadio a été inauguré en 2022 ?|Le stade Abdoulaye-Wade;stade Abdoulaye Wade;Abdoulaye Wade|Le stade Léopold-Sédar-Senghor|Le stade Demba-Diop|Le stade Lat-Dior
+4|Quel royaume Alboury Ndiaye dirigeait-il ?|Le Djolof;Djolof;Jolof|Le Cayor|Le Waalo|Le Baol
+4|Quel corps de soldats africains a été massacré au camp de Thiaroye en décembre 1944 ?|Les tirailleurs sénégalais;tirailleurs;tirailleurs sénégalais|Les spahis|La Légion étrangère|Les gardes rouges
+4|Quel gouverneur colonial a donné son nom au pont de Saint-Louis ?|Louis Faidherbe;Faidherbe|William Ponty|Joost van Vollenhoven|Félix Éboué
+4|Dans quelle région administrative se trouve Touba ?|Diourbel|Louga|Thiès|Kaolack
+4|Dans quelle région se trouve le point culminant du Sénégal ?|Kédougou;Kedougou|Tambacounda|Matam|Ziguinchor
+4|Quel barrage près de Saint-Louis empêche la remontée de l'eau salée dans le fleuve ?|Diama;barrage de Diama|Manantali|Akosombo|Kandadji
+4|~Que signifie le sigle OMVS ?|Organisation pour la mise en valeur du fleuve Sénégal|Office malien de la voie sahélienne|Organisation mondiale des villes du Sahel|Observatoire du milieu vivant sénégalais
+4|Quelle vaste zone semi-désertique du nord-est est une grande région d'élevage ?|Le Ferlo;Ferlo|Le Saloum|Le Cayor|La Casamance
+4|Quel pont inauguré en 2019 franchit le fleuve Gambie sur la route de la Casamance ?|Le pont de la Sénégambie;pont de la Senegambie;Sénégambie|Le pont Faidherbe|Le pont de Foundiougne|Le pont Émile-Badiane
+4|Quel champ pétrolier offshore a commencé à produire en 2024 ?|Sangomar|Jubilee|Kribi|Hassi Messaoud
+4|Quelle ressource minière est extraite à Taïba et dans la région de Matam ?|Les phosphates;phosphate;phosphates|L'or|L'uranium|Le cuivre
+4|Quelle île de Casamance fut un ancien comptoir français ?|Carabane;Karabane|Gorée|Ngor|Fadiouth
+4|Dans quel quartier de Dakar se trouve la mosquée de la Divinité ?|Ouakam|Yoff|Médina|Plateau
+4|Quel guide religieux est surnommé « Serigne Touba » ?|Cheikh Ahmadou Bamba;Ahmadou Bamba;Amadou Bamba;Bamba|El Hadji Malick Sy|Cheikh Ibra Fall|Seydina Limamou Laye
+4|Combien de députés compte l'Assemblée nationale du Sénégal ?|165|120|200|577
+4|Quelle arène de lutte a été inaugurée à Pikine en 2018 ?|L'Arène nationale;Arène nationale|Le stade Demba-Diop|Dakar Arena|Le stade Iba-Mar-Diop
+4|Quelle région est en surbrillance sur la carte ?|Fatick|Kaolack|Thiès|Diourbel|@carte:sn:fatick
+4|Quelle région est en surbrillance sur la carte ?|Kaffrine|Kaolack|Tambacounda|Louga|@carte:sn:kaffrine
+4|Quelle région est en surbrillance sur la carte ?|Kolda|Sédhiou|Tambacounda|Ziguinchor|@carte:sn:kolda
+4|Quelle région est en surbrillance sur la carte ?|Sédhiou;Sedhiou|Kolda|Ziguinchor|Fatick|@carte:sn:sedhiou
+4|Quelle ville est indiquée par le point rouge ?|Mbour|Rufisque|Joal-Fadiouth|Thiès|@ville:Mbour
+4|Quelle ville est indiquée par le point rouge ?|Podor|Matam|Richard-Toll|Saint-Louis|@ville:Podor
+4|Quelle ville est indiquée par le point rouge ?|Tivaouane|Thiès|Louga|Touba|@ville:Tivaouane
+4|Quelle ville est indiquée par le point rouge ?|Cap Skirring;Cap-Skirring|Ziguinchor|Sédhiou|Kolda|@ville:Cap Skirring
+4|Quelle localité au nord de Dakar est un grand centre de pêche artisanale ?|Kayar;Cayar|Linguère|Bambey|Kébémer
+5|En quelle année fut inaugurée la ligne de chemin de fer Dakar–Saint-Louis ?|1885|1865|1905|1920
+5|En quelle année la Fédération du Mali a-t-elle éclaté ?|1960|1959|1962|1963
+5|Quel gouverneur a créé le corps des tirailleurs sénégalais en 1857 ?|Louis Faidherbe;Faidherbe|William Ponty|Joseph Gallieni|Louis Archinard
+5|Quel était le titre du souverain du Cayor ?|Le Damel;Damel|Le Bourba|Le Brak|Le Teigne
+5|Quel était le titre du souverain du Waalo ?|Le Brak;Brak|Le Damel|Le Bourba|Le Bour
+5|Dans quelle localité Lat Dior est-il mort au combat en 1886 ?|Dékhelé;Dekhele;Dekheule;Dékheulé|Guéoul|Coki|Kébémer
+5|Quelle linguère du Waalo s'est opposée à Faidherbe au XIXe siècle ?|Ndatté Yalla Mbodj;Ndatté Yalla;Ndate Yalla|Aline Sitoé Diatta|Reine Pokou|Yennenga
+5|~Quel événement de 1820 voit les femmes de Nder, au Waalo, choisir la mort plutôt que la captivité ?|Le Talatay Nder|La bataille de Dékhelé|Le massacre de Thiaroye|La révolte de Bakel
+5|Quelle rivière forme le fleuve Sénégal en rejoignant le Bafing à Bafoulabé ?|Le Bakoye;Bakoye|La Falémé|Le Niger|La Bénoué
+5|Quel affluent du fleuve Sénégal marque une partie de la frontière avec le Mali ?|La Falémé;Faleme;Falémé|Le Ferlo|La Gambie|Le Bafing
+5|Dans quel massif guinéen le fleuve Gambie prend-il sa source ?|Le Fouta-Djalon;Fouta Djalon;Fouta-Djallon|L'Atlas|Le Hoggar|Le Tibesti
+5|Dans quelle région se trouve la mine d'or de Sabodala ?|Kédougou;Kedougou|Matam|Louga|Thiès
+5|~Quelle est approximativement la superficie du Sénégal ?|197 000 km²|50 000 km²|500 000 km²|1 200 000 km²
+5|Ndiassane est un haut lieu de quelle confrérie ?|La Qadiriyya;Qadiriyya;Qadiriya;Qadir;Khadria|La Tidjaniya|La Mouridiya|Les Layènes
+5|Dans quels quartiers de Dakar se trouvent les principaux sanctuaires layènes ?|Yoff et Cambérène;Yoff;Cambérène|Médina et Fass|Ouakam et Ngor|Pikine et Guédiawaye
+5|Quel album de Youssou Ndour a remporté un Grammy Award en 2005 ?|Egypt|Set|Joko|Immigrés
+5|Quel film de Djibril Diop Mambéty (1973) suit deux jeunes qui rêvent de Paris ?|Touki Bouki|Hyènes|Xala|Le Franc
+5|Quel film de Mati Diop a remporté l'Ours d'or à Berlin en 2024 ?|Dahomey|Atlantique|Mille Soleils|Touki Bouki
+5|Quel roman de David Diop a reçu l'International Booker Prize en 2021 ?|Frère d'âme;Frere d'ame|La Porte du voyage sans retour|Terre ceinte|Murambi
+5|Quel roman de Boubacar Boris Diop évoque le génocide des Tutsi au Rwanda ?|Murambi, le livre des ossements;Murambi|Le Temps de Tamango|Doomi Golo|Kaveena
+5|Quelle écrivaine, de son vrai nom Mariétou Mbaye, a écrit « Le Baobab fou » ?|Ken Bugul;Ken Bugul|Mariama Bâ|Aminata Sow Fall|Fatou Diome
+5|Quel écrivain a écrit le roman « Maïmouna » ?|Abdoulaye Sadji;Sadji|Ousmane Socé|Birago Diop|Cheikh Aliou Ndao
+5|Quel rappeur, cofondateur de Positive Black Soul, est une figure du hip-hop sénégalais ?|Didier Awadi;Awadi|Akon|Nix|Matador
+5|Quel chanteur est la voix emblématique du groupe Super Diamono ?|Omar Pène;Omar Pene;Pène|Thione Seck|Youssou Ndour|Ismaël Lô
+5|Quelle cathédrale se dresse au Plateau, à Dakar ?|La cathédrale du Souvenir africain;cathédrale du Souvenir africain;Souvenir africain|La cathédrale Saint-Paul|La basilique Notre-Dame-de-la-Paix|La cathédrale Saint-Louis
+5|Quelle ville est indiquée par le point rouge ?|Bakel|Matam|Kédougou|Tambacounda|@ville:Bakel
+5|Quelle ville est indiquée par le point rouge ?|Linguère;Linguere|Louga|Touba|Matam|@ville:Linguère
+5|Quelle ville est indiquée par le point rouge ?|Richard-Toll;Richard Toll|Podor|Saint-Louis|Louga|@ville:Richard-Toll
+5|Quelle ville est indiquée par le point rouge ?|Joal-Fadiouth;Joal;Joal Fadiouth|Mbour|Fatick|Kaolack|@ville:Joal-Fadiouth
+5|Quel est le nom wolof de Dakar ?|Ndakaaru;Ndakarou;Ndakaru|Ndar|Kaay|Jolof
+5|Dans quelle ville se trouve le siège de la Banque centrale des États de l'Afrique de l'Ouest (BCEAO) ?|Dakar|Abidjan|Ouagadougou|Lomé
+5|Quel ancien maire de Dakar a été président de l'Assemblée nationale de 1960 à 1968 ?|Lamine Guèye;Lamine Gueye|Mamadou Dia|Blaise Diagne|Valdiodio Ndiaye
+5|Quel cinéaste sénégalais a réalisé « Camp de Thiaroye » avec Thierno Faty Sow (1988) ?|Ousmane Sembène;Sembène|Djibril Diop Mambéty|Moussa Touré|Joseph Gaï Ramaka
+5|Quel film de Moussa Touré (2012) suit une pirogue de migrants vers l'Europe ?|La Pirogue|Atlantique|TGV|Toubab Bi
+5|Quel guide religieux tidjane s'est installé à Tivaouane au début du XXe siècle ?|El Hadji Malick Sy;Malick Sy;Maodo|Cheikh Ahmadou Bamba|Cheikh Ibrahima Niass|Seydina Limamou Laye
+5|Quel ancien Premier ministre a été le premier chef de gouvernement de Macky Sall en 2012 ?|Abdoul Mbaye|Aminata Touré|Mahammed Boun Abdallah Dionne|Amadou Ba
+5|Comment s'appelle la longue île du fleuve Sénégal située près de Podor ?|L'île à Morphil;Morphil;île à Morphil|L'île de Gorée|L'île de Carabane|L'île de Ngor

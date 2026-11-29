@@ -10,10 +10,12 @@
     aligne4: window.Aligne4Rooms,
     awale: window.AwaleRooms,
     dames: window.DamesRooms,
+    genie: window.GenieRooms,
   };
   // Modules d'affichage des jeux à 2 (public/js/<jeu>/ui.js)
   const GAME_UI = window.OneFOOGames || {};
-  const GAME_NAMES = { foo: 'FOO!' };
+  const GENIE = window.OneFOOGenie; // Génie en herbe : affichage à part (équipes, questions)
+  const GAME_NAMES = { foo: 'FOO!', genie: GENIE.name };
   for (const k of Object.keys(GAME_UI)) GAME_NAMES[k] = GAME_UI[k].name;
 
   // ================================================================ utilitaires
@@ -230,8 +232,26 @@
       if (same.length) return { voice: same[idx % same.length], match: true, want };
       return { voice: good[idx % good.length], match: false, want };
     },
+    /** Le présentateur lit la question (voix neutre, la meilleure disponible). */
+    busyUntil: 0,
+    read(text) {
+      if (!this.ok || muted || !text) return;
+      try {
+        const u = new SpeechSynthesisUtterance(this.spoken(text));
+        const voice = this.voices[0];
+        if (voice) {
+          u.voice = voice;
+          u.lang = voice.lang;
+        } else u.lang = 'fr-FR';
+        u.rate = voice && /natural|neural|online/i.test(voice.name) ? 1.02 : 0.98;
+        speechSynthesis.cancel();
+        speechSynthesis.speak(u);
+        this.busyUntil = Date.now() + 900 + text.length * 70;
+      } catch {}
+    },
     say(text, botName, idx) {
       if (!this.ok || muted) return;
+      if (Date.now() < this.busyUntil) return; // on ne coupe pas la lecture d'une question
       try {
         const u = new SpeechSynthesisUtterance(this.spoken(text));
         const { voice, match, want } = this.pick(botName, idx);
@@ -403,7 +423,8 @@
     } finally {
       net.inflight = false;
     }
-    if (code === net.code) schedulePoll(document.hidden ? 5000 : voice.negotiating() ? 400 : POLL_MS);
+    const quiz = state.room && state.room.kind === 'genie' && state.room.status === 'playing'; // questions minutées : plus réactif
+    if (code === net.code) schedulePoll(document.hidden ? 5000 : voice.negotiating() ? 400 : quiz ? 800 : POLL_MS);
   }
   document.addEventListener('visibilitychange', () => !document.hidden && net.code && schedulePoll(0));
 
@@ -707,6 +728,7 @@
       // les voix des amis ne dépendent pas du bouton 🔊 (qui coupe le jeu et le système)
       peer.audio.muted = false;
       peer.audio.play().catch(() => this.unlockLater());
+      this.applyGate();
       const ctx = audioCtx();
       if (ctx && !peer.an) {
         try {
@@ -756,6 +778,21 @@
     /** Les voix reçues, quel que soit le mode : [idJoueur, { audio, an }]. */
     listeners() {
       return this.mode === 'sfu' && this.sfu ? this.sfu.remotes : this.peers;
+    },
+    /**
+     * Génie en herbe : pendant une question (et le choix du thème, la mise), on n'entend que son équipe.
+     * L'autre équipe est coupée sur ce téléphone ; tout le monde s'entend de nouveau entre les questions.
+     */
+    audible(pid) {
+      const r = state.room;
+      const g = r && r.kind === 'genie' && r.game;
+      if (!g || !g.privateAudio) return true;
+      const mine = g.players.find((p) => p.id === playerId);
+      const other = g.players.find((p) => p.id === pid);
+      return !!mine && !!other && mine.side === other.side;
+    },
+    applyGate() {
+      for (const [id, p] of this.listeners()) if (p.audio) p.audio.muted = !this.audible(id);
     },
     closeAll() {
       for (const id of [...this.peers.keys()]) this.close(id);
@@ -924,7 +961,7 @@
       this.meterTimer = setInterval(() => {
         for (const [id, p] of this.listeners()) {
           const el = oppEls.get(id);
-          if (el) el.classList.toggle('talking', !!p.an && rms(p.an) > 0.035);
+          if (el) el.classList.toggle('talking', !!p.an && rms(p.an) > 0.035 && this.audible(id));
         }
         $('#micBtn').classList.toggle('talking', !!this.localAn && rms(this.localAn) > 0.035);
         if (!this.active && !this.micOn) {
@@ -969,13 +1006,15 @@
     R() {
       return ROOMS[(this.room && this.room.kind) || 'foo'];
     },
-    start(kind, level) {
+    start(kind, level, opts) {
       this.stop();
       const R = ROOMS[kind] || ROOMS.foo;
       const now = Date.now();
       const code = 'SOLO-' + now.toString(36);
-      const room = R.newSoloRoom(code, { id: LOCAL_ID, name: me.name, avatar: me.avatar }, now, level);
+      const room = R.newSoloRoom(code, { id: LOCAL_ID, name: me.name, avatar: me.avatar }, now, level, opts);
       R.startGame(room, now);
+      // Génie en herbe : on retient les questions posées pour ne pas les reposer trop vite
+      if (kind === 'genie') store.set('onefoo.genie.seen', [...store.get('onefoo.genie.seen', []), ...room.game.usedIds()].slice(-900));
       R.advance(room, now);
       this.room = room;
       this.commit();
@@ -1092,8 +1131,10 @@
     }
     if (!fresh) showEmotes(room);
     showSays(room);
-    if (room.mode === 'friends') voice.sync(room);
-    else if (voice.active || voice.micOn) voice.shutdown();
+    if (room.mode === 'friends') {
+      voice.sync(room);
+      voice.applyGate();
+    } else if (voice.active || voice.micOn) voice.shutdown();
     renderMic();
   }
 
@@ -1170,10 +1211,11 @@
   $('#tileAligne4').addEventListener('click', () => openGame('aligne4'));
   $('#tileAwale').addEventListener('click', () => openGame('awale'));
   $('#tileDames').addEventListener('click', () => openGame('dames'));
+  $('#tileGenie').addEventListener('click', () => openGame('genie'));
 
   // ================================================================ compte OneFOO (facultatif) et classements
   const Countries = window.Countries;
-  const GAME_KINDS = ['foo', 'morpion', 'aligne4', 'awale', 'dames'];
+  const GAME_KINDS = ['foo', 'morpion', 'aligne4', 'awale', 'dames', 'genie'];
   const countryLabel = (c) => `${Countries.flag(c.code)} ${c.name}`;
   const plural = (n, word) => `${n} ${word}${n > 1 ? 's' : ''}`;
   const userLine = (u) => `${plural(u.points || 0, 'point')} · ${plural(u.games || 0, 'partie')}`;
@@ -1444,6 +1486,7 @@
   // ================================================================ hub du jeu choisi
   /** Description du prochain défi contre le système pour ce jeu et ce niveau. */
   function challengeText(kind, lv) {
+    if (kind === 'genie') return GENIE.challenge(lv);
     if (GAME_UI[kind]) return GAME_UI[kind].challenge(lv);
     const n = opponentsFor(lv);
     return `${n} adversaire${n > 1 ? 's' : ''} IA`;
@@ -1466,6 +1509,16 @@
     $('#stWins').textContent = stats.wins;
     $('#stLosses').textContent = stats.losses + (stats.draws ? ` (+${stats.draws} nuls)` : '');
     $('#stBest').textContent = stats.best;
+    // Génie en herbe : thème, entraînement seul
+    const isGenie = kind === 'genie';
+    $('#genieHub').classList.toggle('hidden', !isGenie);
+    $('#soloBtn').textContent = isGenie ? '🤖 Défier l’équipe du système' : '🤖 Jouer contre le système';
+    $('#createBtn').textContent = isGenie ? '👥 Partie entre amis (équipes)' : '👥 Créer une partie entre amis';
+    if (isGenie) {
+      GENIE.hub(genieCtx, $('#genieHub'), lv);
+      GENIE.preload();
+      if (window.GenieBank) window.GenieBank.ensure().catch(() => {});
+    }
   }
 
   function openGame(kind) {
@@ -1475,7 +1528,7 @@
     show('hub');
   }
   function openRules(kind) {
-    const ui = GAME_UI[kind];
+    const ui = kind === 'genie' ? GENIE : GAME_UI[kind];
     if (!ui) return openModal('rulesModal');
     $('#rulesGameTitle').textContent = `Règles : ${ui.name}`;
     // les règles sont des textes fixes écrits dans les modules des jeux
@@ -1508,8 +1561,26 @@
     kind = typeof kind === 'string' ? kind : state.kind;
     state.kind = kind;
     leaveFriendsRoom();
+    if (kind === 'genie') return startGenie({ theme: genieCtx.prefs().theme || 'all' });
     solo.start(kind, statsFor(kind).level);
   }
+
+  // ----- Génie en herbe : les questions se chargent avant de lancer la partie
+  async function startGenie(opts) {
+    if (!requireName()) return;
+    state.kind = 'genie';
+    leaveFriendsRoom();
+    await guarded(async () => {
+      try {
+        await window.GenieBank.ensure();
+      } catch {
+        return toast('Impossible de charger les questions. Vérifiez la connexion.', 'bad');
+      }
+      GENIE.preload();
+      solo.start('genie', statsFor('genie').level, Object.assign({ recent: store.get('onefoo.genie.seen', []) }, opts));
+    });
+  }
+  const startPractice = (qLevel, theme) => startGenie({ practice: true, qLevel, theme: theme || 'all' });
   async function joinRoom(code) {
     code = String(code || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
     if (code.length < 4) {
@@ -1564,7 +1635,8 @@
   }
   const inviteLink = (code) => `${shareOrigin}/r/${code}`;
   const inviteText = (code) => {
-    const ui = GAME_UI[(state.room && state.room.kind) || 'foo'];
+    const kind = (state.room && state.room.kind) || 'foo';
+    const ui = kind === 'genie' ? GENIE : GAME_UI[kind];
     return `${ui ? ui.invite : 'Viens jouer à FOO! avec moi sur OneFOO 🎴'} Code : ${code}`;
   };
 
@@ -1621,6 +1693,21 @@
     start.disabled = room.players.length < 2;
     start.textContent = room.players.length < 2 ? 'En attente d’un ami ou d’un bot…' : `Lancer la partie (${room.players.length} joueurs)`;
     $('#addBotBtn').disabled = room.players.length >= room.maxPlayers;
+    // Génie en herbe : réglages et équipes à part
+    const genie = room.kind === 'genie';
+    $('#genieLobby').classList.toggle('hidden', !genie);
+    $('#lobbyPlayers').classList.toggle('hidden', genie);
+    $('#lobbyPlayersTitle').classList.toggle('hidden', genie);
+    $('#addBotBtn').classList.toggle('hidden', genie);
+    if (genie) {
+      GENIE.lobby(genieCtx, $('#genieLobby'), room, isHost);
+      start.disabled = false;
+      start.textContent = room.players.length < 2 && room.options && room.options.teams !== false ? 'Ajoutez un ami ou un bot dans l’autre équipe' : `Lancer la partie (${room.players.length} joueur${room.players.length > 1 ? 's' : ''})`;
+      $('#lobbyTitle').textContent = 'Salon · Génie en herbe';
+      $('#lobbyHint').textContent = 'Envoyez le code ou le lien à vos amis. Jusqu’à 8 joueurs, en deux équipes ou chacun pour soi. Activez le micro : pendant les questions, seule votre équipe vous entend.';
+      $('#gameOptions').classList.add('hidden');
+      return;
+    }
 
     // Spécificités du jeu
     const ui = GAME_UI[room.kind];
@@ -1751,6 +1838,7 @@
     const g = room.game;
     if (!g) return;
     $('.game').dataset.kind = room.kind || 'foo';
+    if (room.kind === 'genie') return renderGenie(room, g);
     resetForNewGame(g);
     if (GAME_UI[room.kind]) return renderDuel(room, g, GAME_UI[room.kind]);
     renderFoo(room, g);
@@ -1935,6 +2023,127 @@
       setTimeout(() => {
         if (state.room && state.room.game && state.room.game.id === g.id && state.room.status === 'ended') openModal('resultModal');
       }, 1300);
+    }
+    renderResultActions(room, iWon);
+  }
+
+  // ================================================================ GÉNIE EN HERBE (équipes, questions)
+  const genieCtx = {
+    h,
+    $,
+    toast,
+    sfx,
+    vibrate,
+    shake,
+    me: () => playerId,
+    now: () => Date.now() + state.clockOffset,
+    send: (action, data) => send(action, data),
+    read: (text) => tts.read(text),
+    flag: (code) => Countries.flag(code),
+    chip: (pid, el) => oppEls.set(pid, el),
+    clearChips: () => oppEls.clear(),
+    voiceOn: () => voice.micOn || voice.active,
+    prefs: () => Object.assign({ theme: 'all', level: 1 }, store.get('onefoo.genie.prefs', {})),
+    savePrefs: (p) => store.set('onefoo.genie.prefs', Object.assign(genieCtx.prefs(), p)),
+    startPractice: (lv, theme) => startPractice(lv, theme),
+  };
+
+  function renderGenie(room, g) {
+    if (state.lastGameId !== g.id) {
+      state.lastGameId = g.id;
+      if (state.resultShownFor !== g.id) closeModal('resultModal');
+    }
+    const T = window.GenieEngine.THEME[g.opts.theme];
+    const what = `${g.opts.level ? 'niveau ' + g.opts.level : 'progressif'} · ${T ? T.name : 'tous thèmes'}`;
+    $('#gameInfo').replaceChildren(
+      ...(room.mode === 'solo'
+        ? room.practice
+          ? [h('b', { text: 'Entraînement' }), h('br'), what]
+          : [h('b', { text: `Le système · niveau ${room.level}` }), h('br'), what]
+        : [h('b', { text: `Salon ${room.code}` }), h('br'), what])
+    );
+    GENIE.render(genieCtx, $('#genieBoard'), room, g);
+    if (g.status === 'ended') showGenieResult(room, g);
+  }
+
+  function showGenieResult(room, g) {
+    const mine = g.sides.find((s) => s.mine);
+    const outcome = g.sides.length === 1 ? 'solo' : g.isDraw && g.drawSides.includes(g.mySide) ? 'draw' : g.winnerSide && g.winnerSide === g.mySide ? 'win' : 'loss';
+    const iWon = outcome === 'win';
+    if (state.resultShownFor !== g.id) {
+      state.resultShownFor = g.id;
+      const winner = g.sides.find((s) => s.id === g.winnerSide);
+      const good = mine ? `${mine.good} bonne${mine.good > 1 ? 's' : ''} réponse${mine.good > 1 ? 's' : ''}` : '';
+      $('#levelUp').classList.add('hidden');
+      if (room.mode === 'solo' && room.practice) {
+        const best = store.get('onefoo.genie.best', {});
+        const k = String(g.opts.level);
+        const prev = best[k] || 0;
+        if (mine.score > prev) {
+          best[k] = mine.score;
+          store.set('onefoo.genie.best', best);
+        }
+        $('#resultIcon').textContent = mine.score > prev ? '🏅' : '🎯';
+        $('#resultTitle').textContent = `${mine.score} point${mine.score > 1 ? 's' : ''}`;
+        $('#resultText').textContent = `${good} sur ${mine.asked}. ${mine.score > prev ? (prev ? `Nouveau record au niveau ${k} !` : `Premier record au niveau ${k} !`) : `Votre record au niveau ${k} : ${prev} points.`}`;
+      } else if (room.mode === 'solo') {
+        const stats = statsFor('genie');
+        let before = null;
+        if (!stats.counted.includes(g.id)) {
+          stats.counted = [...stats.counted.slice(-30), g.id];
+          if (iWon) {
+            before = stats.level;
+            stats.level = Math.min(99, stats.level + 1);
+            stats.wins++;
+            stats.best = Math.max(stats.best, stats.level);
+          } else if (outcome === 'draw') stats.draws = (stats.draws || 0) + 1;
+          else stats.losses++;
+          saveStats('genie');
+          account.report('genie', g.id, outcome, 1);
+        }
+        const lv = stats.level;
+        $('#levelUp').classList.toggle('hidden', before === null);
+        if (iWon) {
+          $('#resultIcon').textContent = '🏆';
+          $('#resultTitle').textContent = 'Victoire, génie !';
+          $('#resultText').textContent = before !== null ? `${good}. Le système monte au niveau ${lv} · ${levelTitle(lv)}.${GENIE.levelUpExtra(before, lv)}` : `${good}.`;
+          if (before !== null) {
+            $('#lvOld').textContent = before;
+            $('#lvNew').textContent = lv;
+          }
+        } else if (outcome === 'draw') {
+          $('#resultIcon').textContent = '🤝';
+          $('#resultTitle').textContent = 'Égalité';
+          $('#resultText').textContent = `${good}. Le système reste au niveau ${lv} : battez-le pour le faire monter !`;
+        } else {
+          $('#resultIcon').textContent = '🤖';
+          $('#resultTitle').textContent = 'Le système a gagné';
+          $('#resultText').textContent = `${good}. Le système reste au niveau ${lv}. Révisez et retentez votre chance !`;
+        }
+      } else {
+        const teams = !room.options || room.options.teams !== false;
+        $('#resultIcon').textContent = outcome === 'draw' ? '🤝' : iWon ? '🏆' : winner ? winner.icon : '🎲';
+        $('#resultTitle').textContent = outcome === 'draw' ? 'Égalité !' : iWon ? (teams ? 'Votre équipe gagne !' : 'Vous gagnez !') : `${winner ? winner.name : '?'} gagne`;
+        $('#resultText').textContent = `${good}. ${iWon ? 'Bravo, génies ! Revanche ?' : 'La revanche vous attend !'}`;
+      }
+      $('#ranking').replaceChildren(
+        ...g.ranking.map((id, i) => {
+          const s = g.sides.find((x) => x.id === id);
+          return h(
+            'li',
+            { class: id === g.winnerSide ? 'win' : '' },
+            h('span', { class: 'r-medal', text: medal(i + 1) }),
+            h('span', { text: s.icon }),
+            h('span', { class: 'r-name', text: s.mine ? `${s.name} (vous)` : s.name }),
+            h('span', { class: 'r-info', text: `${s.score} pts · ${s.good}/${s.asked}` })
+          );
+        })
+      );
+      sfx(iWon || outcome === 'solo' ? 'win' : outcome === 'draw' ? 'turn' : 'lose');
+      if (iWon) vibrate([80, 60, 120]);
+      setTimeout(() => {
+        if (state.room && state.room.game && state.room.game.id === g.id && state.room.status === 'ended') openModal('resultModal');
+      }, 1800);
     }
     renderResultActions(room, iWon);
   }
@@ -2504,8 +2713,9 @@
     const box = $('#resultActions');
     if (room.mode === 'solo') {
       const kind = room.kind || 'foo';
+      const again = room.practice ? () => startPractice(room.options.level, room.options.theme) : () => startSolo(kind);
       box.replaceChildren(
-        h('button', { class: 'btn primary big', onclick: () => startSolo(kind), text: iWon ? `Affronter le niveau ${statsFor(kind).level} ➜` : 'Rejouer' }),
+        h('button', { class: 'btn primary big', onclick: again, text: iWon && !room.practice ? `Affronter le niveau ${statsFor(kind).level} ➜` : 'Rejouer' }),
         h('button', { class: 'btn secondary', onclick: leaveToHub, text: 'Menu' })
       );
     } else {

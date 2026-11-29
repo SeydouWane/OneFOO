@@ -66,6 +66,14 @@
 
         <h2 class="section-title">Jeux</h2>
         <div class="games">
+          <button class="game-tile featured genie-tile" id="tileGenie">
+            <div class="tile-art gn-art" aria-hidden="true"><span>🧠</span><i>?</i><b>🇸🇳</b></div>
+            <div class="tile-body">
+              <div class="tile-name">Génie en herbe</div>
+              <div class="tile-sub">Quiz · 2 000 questions · en équipe, seul ou contre le système</div>
+              <div class="tile-cta">Nouveau ➜</div>
+            </div>
+          </button>
           <button class="game-tile featured" id="tileFoo">
             <div class="tile-art" aria-hidden="true">
               <div class="mini c-red">7</div><div class="mini c-yellow">+2</div><div class="mini c-blue">⇄</div><div class="mini c-wild"><i></i></div>
@@ -129,6 +137,7 @@
 
         <button class="btn primary big" id="soloBtn">🤖 Jouer contre le système</button>
         <button class="btn secondary big" id="createBtn">👥 Créer une partie entre amis</button>
+        <div class="panel gn-hub hidden" id="genieHub"></div>
 
         <div class="join panel">
           <label for="codeInput">Rejoindre avec un code</label>
@@ -182,7 +191,8 @@
           <div class="seg" id="optSeg"></div>
         </div>
 
-        <h2 class="section-title">Joueurs <span id="lobbyCount"></span></h2>
+        <div class="gn-lobby hidden" id="genieLobby"></div>
+        <h2 class="section-title" id="lobbyPlayersTitle">Joueurs <span id="lobbyCount"></span></h2>
         <ul class="player-list" id="lobbyPlayers"></ul>
 
         <button class="btn secondary mic-wide" id="lobbyMicBtn">🎙️ Activer le micro pour parler aux amis</button>
@@ -207,6 +217,7 @@
           <button class="icon-btn" id="emoteBtn" aria-label="Réactions">😀</button>
         </header>
         <div class="speech" id="speech" aria-live="polite"><b id="speechWho"></b><span id="speechText"></span><i class="tail" id="speechTail"></i></div>
+        <div class="genie" id="genieBoard"></div>
 
         <div class="opponents" id="opponents"></div>
 
@@ -387,6 +398,10 @@
   <script src="/js/dames/engine.js"></script>
   <script src="/js/dames/rooms.js"></script>
   <script src="/js/dames/ui.js"></script>
+  <script src="/js/genie/engine.js"></script>
+  <script src="/js/genie/bank.js"></script>
+  <script src="/js/genie/rooms.js"></script>
+  <script src="/js/genie/ui.js"></script>
   <script src="/js/app.js"></script>
 </body>
 </html>

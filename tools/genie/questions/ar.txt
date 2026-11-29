@@ -1,0 +1,121 @@
+# Thème : Arts, musique & cinéma
+1|Qui a peint « La Joconde » ?|Léonard de Vinci;Léonard;de Vinci;Leonard de Vinci|Michel-Ange|Pablo Picasso|Vincent van Gogh
+1|Dans quel musée parisien est exposée « La Joconde » ?|Le Louvre;Louvre;musée du Louvre|Le musée d'Orsay|Le centre Pompidou|Le Grand Palais
+1|Combien de cordes compte une guitare classique ?|6;six|4|5|12
+1|Quel instrument possède des touches noires et blanches ?|Le piano;piano|La guitare|Le violon|La flûte
+1|Quel chanteur américain est surnommé le « roi de la pop » ?|Michael Jackson;Jackson;MJ|Elvis Presley|Prince|Justin Bieber
+1|Quel chanteur américain est surnommé « le King » du rock'n'roll ?|Elvis Presley;Elvis;Presley|Michael Jackson|Chuck Berry|Little Richard
+1|Quel chanteur jamaïcain est la légende du reggae, auteur de « No Woman, No Cry » ?|Bob Marley;Marley|Peter Tosh|Jimmy Cliff|Alpha Blondy
+1|Quel groupe de Liverpool a chanté « Yesterday » et « Let It Be » ?|Les Beatles;Beatles;The Beatles|Les Rolling Stones|Queen|Oasis
+1|Quel film de Disney de 1994 raconte l'histoire du lionceau Simba ?|Le Roi lion;Roi lion;The Lion King|Le Livre de la jungle|Bambi|Madagascar
+1|Quelle souris est le personnage le plus célèbre de Walt Disney ?|Mickey;Mickey Mouse|Jerry|Speedy Gonzales|Stuart Little
+1|Quel film de 1997 avec Leonardo DiCaprio raconte le naufrage d'un paquebot ?|Titanic|Avatar|Inception|Gladiator
+1|Quel super-héros de Marvel est le roi du Wakanda ?|Black Panther;Panthère noire|Spider-Man|Iron Man|Superman
+1|Quel super-héros a été piqué par une araignée ?|Spider-Man;Spiderman;l'homme-araignée|Batman|Superman|Hulk
+1|Quel tambour africain en forme de calice se joue à mains nues ?|Le djembé;djembé;djembe|Le balafon|La kora|Le xylophone
+1|Quel instrument africain ressemble à un xylophone à calebasses ?|Le balafon;balafon|Le djembé|La kora|Le tama
+1|Quel festival de cinéma a lieu chaque année en mai sur la Côte d'Azur ?|Le Festival de Cannes;Cannes;festival de Cannes|La Mostra de Venise|La Berlinale|Le FESPACO
+1|Quelle statuette récompense les films à Hollywood ?|L'Oscar;Oscar;Oscars|La Palme d'or|Le César|L'Ours d'or
+1|Comment s'appelle la petite sirène de Disney ?|Ariel|Elsa|Belle|Jasmine
+1|Dans quel pays se trouve l'industrie du cinéma surnommée « Bollywood » ?|L'Inde;Inde|Le Nigeria|Le Pakistan|Les États-Unis
+1|Quel instrument à cordes se joue avec un archet et se cale sous le menton ?|Le violon;violon|Le violoncelle|La contrebasse|La guitare
+1|Combien de musiciens compte un quatuor ?|4;quatre|3|5|8
+1|Quel est le matricule de l'agent secret James Bond ?|007|001|700|008
+1|Quel personnage de dessin animé est une éponge jaune qui vit sous la mer ?|Bob l'éponge;Bob l'eponge;SpongeBob|Patrick|Nemo|Flipper
+1|Quel monument de fer a été construit à Paris pour l'Exposition universelle de 1889 ?|La tour Eiffel;tour Eiffel;Eiffel|L'Arc de triomphe|Le Sacré-Cœur|Notre-Dame
+1|Quelle est la première note de la gamme ?|Do;ut|Ré|Mi|La
+2|Quel artiste espagnol a peint « Guernica » ?|Pablo Picasso;Picasso|Salvador Dalí|Joan Miró|Francisco Goya
+2|Quel peintre néerlandais s'est coupé une partie de l'oreille ?|Vincent van Gogh;Van Gogh|Rembrandt|Vermeer|Piet Mondrian
+2|Quelle récompense suprême est remise au Festival de Cannes ?|La Palme d'or;Palme d'or|L'Oscar|L'Ours d'or|Le Lion d'or
+2|Comment surnomme-t-on l'industrie du cinéma nigérian ?|Nollywood|Bollywood|Hollywood|Riverwood
+2|Quel grand compositeur allemand, devenu sourd, a écrit neuf symphonies ?|Ludwig van Beethoven;Beethoven|Mozart|Bach|Brahms
+2|Quel compositeur autrichien, enfant prodige, a écrit « La Flûte enchantée » ?|Wolfgang Amadeus Mozart;Mozart|Beethoven|Haydn|Schubert
+2|Comment appelle-t-on une pièce de théâtre entièrement chantée avec orchestre ?|Un opéra;opéra;opera|Une symphonie|Un ballet|Une sonate
+2|Quelle danse argentine est inscrite au patrimoine immatériel de l'UNESCO ?|Le tango;tango|La salsa|La samba|Le flamenco
+2|Quelle musique et danse est le symbole de l'Andalousie ?|Le flamenco;flamenco|Le tango|La salsa|La valse
+2|Quel style musical est né en Jamaïque dans les années 1960 ?|Le reggae;reggae;ska|Le jazz|Le blues|La salsa
+2|Quel style musical est né à La Nouvelle-Orléans au début du XXe siècle ?|Le jazz;jazz|Le reggae|Le rap|La country
+2|Quelle chanteuse américaine est surnommée « Queen B » ?|Beyoncé;Beyonce|Rihanna|Madonna|Lady Gaga
+2|Quel groupe britannique a chanté « Bohemian Rhapsody » ?|Queen|The Beatles|Pink Floyd|The Rolling Stones
+2|Quel artiste italien a peint le plafond de la chapelle Sixtine ?|Michel-Ange;Michelangelo;Michel Ange|Raphaël|Léonard de Vinci|Botticelli
+2|Quel réalisateur américain a réalisé « Jurassic Park » et « E.T. » ?|Steven Spielberg;Spielberg|George Lucas|James Cameron|Martin Scorsese
+2|Qui a créé la saga « Star Wars » ?|George Lucas;Lucas|Steven Spielberg|James Cameron|Ridley Scott
+2|Quel acteur incarne Jack Sparrow dans « Pirates des Caraïbes » ?|Johnny Depp;Depp|Orlando Bloom|Brad Pitt|Tom Cruise
+2|Quel acteur français d'origine sénégalaise a joué dans « Intouchables » et « Lupin » ?|Omar Sy;Sy|Jamel Debbouze|Ahmed Sylla|Issa Doumbia
+2|Quel film d'animation de 1998 raconte l'histoire d'un tout petit garçon africain très courageux ?|Kirikou et la Sorcière;Kirikou|Le Roi lion|Madagascar|Zarafa
+2|Comment appelle-t-on les chanteurs-conteurs gardiens de la tradition orale en Afrique de l'Ouest ?|Les griots;griot;griots;guewel;djeli|Les marabouts|Les forgerons|Les chasseurs
+2|Quel monument indien de marbre blanc est un mausolée célèbre ?|Le Taj Mahal;Taj Mahal|Le Temple d'or|Angkor Vat|La Cité interdite
+2|Combien de lignes compte une portée musicale ?|5;cinq|4|6|7
+2|Quel carnaval brésilien est célèbre pour ses écoles de samba ?|Le carnaval de Rio;Rio;carnaval de Rio de Janeiro|Le carnaval de Venise|Le carnaval de Nice|Le carnaval de Dunkerque
+3|Quel petit tambour d'aisselle est appelé « tambour parlant » au Sénégal ?|Le tama;tama|Le sabar|Le djembé|Le bougarabou
+3|Quel chanteur nigérian a gagné un Grammy en 2021 avec l'album « Twice as Tall » ?|Burna Boy|Wizkid|Davido|Tems
+3|Quel compositeur italien a écrit « Les Quatre Saisons » ?|Antonio Vivaldi;Vivaldi|Giuseppe Verdi|Giacomo Puccini|Gioachino Rossini
+3|Quel trompettiste de jazz était surnommé « Satchmo » ?|Louis Armstrong;Armstrong|Miles Davis|Dizzy Gillespie|Duke Ellington
+3|Quel saxophoniste camerounais a chanté « Soul Makossa » ?|Manu Dibango;Dibango|Francis Bebey|Richard Bona|Petit-Pays
+3|Quel duo malien a chanté « Dimanche à Bamako » ?|Amadou et Mariam;Amadou & Mariam|Touré Kunda|Magic System|Les Nubians
+3|Quelle chanteuse a sorti l'album « 21 » et la chanson « Hello » ?|Adele|Rihanna|Taylor Swift|Beyoncé
+3|Quel rappeur américain a interprété « Lose Yourself » ?|Eminem|50 Cent|Jay-Z|Kanye West
+3|Qui était le chanteur du groupe Queen ?|Freddie Mercury;Mercury|Mick Jagger|David Bowie|Elton John
+3|Quelle chanteuse française a chanté « La Vie en rose » ?|Édith Piaf;Piaf;Edith Piaf|Dalida|Barbara|Juliette Gréco
+3|Quel peintre a donné son nom à l'impressionnisme avec « Impression, soleil levant » ?|Claude Monet;Monet|Édouard Manet|Auguste Renoir|Paul Cézanne
+3|Quel sculpteur français a créé « Le Penseur » ?|Auguste Rodin;Rodin|Camille Claudel|Auguste Bartholdi|Aristide Maillol
+3|Quel peintre espagnol est célèbre pour ses montres molles ?|Salvador Dalí;Dalí;Dali|Pablo Picasso|Joan Miró|Diego Velázquez
+3|Quel peintre norvégien a peint « Le Cri » ?|Edvard Munch;Munch|Gustav Klimt|Egon Schiele|Paul Klee
+3|Quelle peintre mexicaine est célèbre pour ses autoportraits ?|Frida Kahlo;Frida;Kahlo|Diego Rivera|Tamara de Lempicka|Georgia O'Keeffe
+3|Quel réalisateur a réalisé « Titanic » et « Avatar » ?|James Cameron;Cameron|Steven Spielberg|Christopher Nolan|Peter Jackson
+3|Comment s'appelle la clé placée en début de portée pour les notes aiguës ?|La clé de sol;clé de sol;clef de sol|La clé de fa|La clé d'ut|La clé de la
+3|Quelle musique congolaise est inscrite depuis 2021 au patrimoine immatériel de l'UNESCO ?|La rumba congolaise;rumba;rumba congolaise|Le ndombolo|Le makossa|Le coupé-décalé
+3|Quel groupe ivoirien a chanté « Premier Gaou » ?|Magic System|Kassav'|Toofan|Sauti Sol
+3|Quel chanteur ivoirien, star du reggae, a chanté « Jérusalem » ?|Alpha Blondy;Blondy|Tiken Jah Fakoly|Ismaël Isaac|Serge Kassy
+3|Quel peintre post-impressionniste a peint « La Nuit étoilée » ?|Vincent van Gogh;Van Gogh|Paul Gauguin|Claude Monet|Georges Seurat
+3|Quelle comédie musicale de Disney (2013) a popularisé la chanson « Libérée, délivrée » ?|La Reine des neiges;Reine des neiges;Frozen|Raiponce|Vaiana|Encanto
+3|Quel instrument emblématique des griots mandingues compte 21 cordes ?|La kora;kora|Le xalam|La guitare|Le ngoni
+4|Quel compositeur allemand a écrit les « Concertos brandebourgeois » ?|Jean-Sébastien Bach;Bach;Johann Sebastian Bach|Haendel|Telemann|Beethoven
+4|Quelle chanteuse malienne est surnommée « l'oiseau chanteur du Wassoulou » ?|Oumou Sangaré;Oumou Sangare;Sangaré|Rokia Traoré|Fatoumata Diawara|Nahawa Doumbia
+4|Quel guitariste malien de Niafunké est surnommé le « bluesman du désert » ?|Ali Farka Touré;Ali Farka Toure;Farka Touré|Toumani Diabaté|Boubacar Traoré|Salif Keïta
+4|Quel sculpteur a conçu la statue de la Liberté de New York ?|Auguste Bartholdi;Bartholdi;Frédéric Auguste Bartholdi|Auguste Rodin|Camille Claudel|Michel-Ange
+4|Quel peintre italien a peint « La Naissance de Vénus » ?|Sandro Botticelli;Botticelli|Raphaël|Titien|Le Caravage
+4|Quel peintre néerlandais a peint « La Jeune Fille à la perle » ?|Johannes Vermeer;Vermeer|Rembrandt|Vincent van Gogh|Frans Hals
+4|Quel artiste américain du pop art a reproduit des boîtes de soupe Campbell ?|Andy Warhol;Warhol|Roy Lichtenstein|Keith Haring|Jean-Michel Basquiat
+4|Comment appelle-t-on la peinture populaire sénégalaise réalisée au dos d'une plaque de verre ?|Le souwère;souwère;souwere;sous-verre|Le batik|Le bogolan|Le kente
+4|Quel tissu malien est teint avec de la boue fermentée ?|Le bogolan;bogolan|Le kente|Le wax|Le batik
+4|Quel tissu tissé aux couleurs vives est emblématique du Ghana ?|Le kente;kente;kenté|Le bogolan|Le wax|Le bazin
+4|Quel sculpteur sénégalais est célèbre pour ses grandes statues de lutteurs nouba et de guerriers masaï ?|Ousmane Sow;Sow|Soly Cissé|Ndary Lo|Iba Ndiaye
+4|Qui a réalisé « Kirikou et la Sorcière » ?|Michel Ocelot;Ocelot|Hayao Miyazaki|Walt Disney|Luc Besson
+4|Quel maître japonais de l'animation a réalisé « Le Voyage de Chihiro » ?|Hayao Miyazaki;Miyazaki|Isao Takahata|Katsuhiro Otomo|Makoto Shinkai
+4|Comment s'appelle le grand prix du FESPACO ?|L'Étalon d'or de Yennenga;Étalon de Yennenga;Étalon d'or;Etalon de Yennenga;Yennenga|La Palme d'or|L'Ours d'or|Le Tanit d'or
+4|Quel architecte catalan a conçu la Sagrada Família de Barcelone ?|Antoni Gaudí;Gaudí;Gaudi|Le Corbusier|Frank Gehry|Ricardo Bofill
+4|Combien de touches compte un piano standard ?|88|76|64|100
+4|Quelle note dure deux fois plus longtemps qu'une noire ?|La blanche;blanche|La croche|La ronde|La double croche
+4|Quel chanteur belge a chanté « Ne me quitte pas » ?|Jacques Brel;Brel|Charles Aznavour|Georges Brassens|Serge Gainsbourg
+4|Quel musicien congolais, surnommé « le Grand Maître », a fondé l'OK Jazz ?|Franco;Franco Luambo;Luambo Makiadi|Papa Wemba|Koffi Olomidé|Tabu Ley Rochereau
+4|Quel film de Disney-Pixar (2003) raconte la recherche d'un petit poisson-clown ?|Le Monde de Nemo;Nemo;Le Monde de Némo;Finding Nemo|Shark Tales|La Petite Sirène|Les Indestructibles
+4|Quel réalisateur britannique a réalisé « Inception » et « Oppenheimer » ?|Christopher Nolan;Nolan|Ridley Scott|Sam Mendes|Guy Ritchie
+4|Quel mouvement artistique, mené par André Breton, explore le rêve et l'inconscient ?|Le surréalisme;surréalisme;surrealisme|Le cubisme|Le fauvisme|Le romantisme
+4|Quel mouvement artistique ont fondé Picasso et Braque au début du XXe siècle ?|Le cubisme;cubisme|Le surréalisme|L'impressionnisme|Le pointillisme
+4|Quelle chanteuse de jazz américaine était surnommée « Lady Day » ?|Billie Holiday;Holiday|Ella Fitzgerald|Nina Simone|Aretha Franklin
+4|Quelle chanteuse américaine est surnommée la « reine de la soul » ?|Aretha Franklin;Aretha;Franklin|Whitney Houston|Diana Ross|Tina Turner
+5|Quel peintre néerlandais a peint « La Ronde de nuit » ?|Rembrandt|Johannes Vermeer|Pierre Paul Rubens|Jan van Eyck
+5|Quel joueur de kora malien a enregistré « In the Heart of the Moon » avec Ali Farka Touré ?|Toumani Diabaté;Toumani Diabate;Toumani|Sidiki Diabaté|Ballaké Sissoko|Mory Kanté
+5|Quel groupe touareg du Mali a remporté un Grammy Award en 2012 ?|Tinariwen|Amadou et Mariam|Songhoy Blues|Touré Kunda
+5|Quel groupe sénégalais des frères Touré a triomphé en France dans les années 1980 ?|Touré Kunda;Toure Kunda|Daara J|Xalam|Orchestra Baobab
+5|Quel groupe de rap sénégalais a sorti l'album « Boomerang » en 2003 ?|Daara J;Daara J Family|Positive Black Soul|Pee Froiss|Wa BMG 44
+5|Quel festival se tient chaque année à Essaouira, au Maroc, autour de la musique gnaoua ?|Le festival Gnaoua;Gnaoua;festival Gnaoua et musiques du monde|Mawazine|Timitar|Le festival de Fès des musiques sacrées
+5|Quelle école de peinture est née à Dakar autour de Senghor dans les années 1960 ?|L'école de Dakar;école de Dakar|L'école de Paris|L'école de Poto-Poto|L'école de Kinshasa
+5|Quel architecte sino-américain a conçu la pyramide de verre du Louvre ?|Ieoh Ming Pei;Pei;I. M. Pei;IM Pei|Le Corbusier|Frank Gehry|Jean Nouvel
+5|Quel réalisateur malien a réalisé « Yeelen », prix du jury à Cannes en 1987 ?|Souleymane Cissé;Cissé;Souleymane Cisse|Cheick Oumar Sissoko|Abderrahmane Sissako|Idrissa Ouédraogo
+5|Quel réalisateur mauritanien a réalisé « Timbuktu » (2014), sept fois récompensé aux César ?|Abderrahmane Sissako;Sissako|Souleymane Cissé|Mahamat-Saleh Haroun|Med Hondo
+5|Quel chanteur congolais était surnommé « le roi de la sape » ?|Papa Wemba;Wemba|Koffi Olomidé|Werrason|Fally Ipupa
+5|Quel chanteur ivoirien de reggae a chanté « Plus rien ne m'étonne » ?|Tiken Jah Fakoly;Tiken Jah|Alpha Blondy|Ismaël Isaac|Serge Kassy
+5|Quel compositeur russe a écrit la musique du ballet « Le Lac des cygnes » ?|Piotr Ilitch Tchaïkovski;Tchaïkovski;Tchaikovski;Tchaikovsky|Igor Stravinsky|Sergueï Prokofiev|Modeste Moussorgski
+5|Quel compositeur français a écrit le « Boléro » (1928) ?|Maurice Ravel;Ravel|Claude Debussy|Erik Satie|Camille Saint-Saëns
+5|Quel compositeur polonais, pianiste virtuose, a écrit de nombreuses mazurkas ?|Frédéric Chopin;Chopin|Franz Liszt|Robert Schumann|Felix Mendelssohn
+5|Quel compositeur italien a écrit l'opéra « La Traviata » ?|Giuseppe Verdi;Verdi|Giacomo Puccini|Gioachino Rossini|Vincenzo Bellini
+5|Quel peintre français a vécu à Tahiti et peint des Polynésiennes ?|Paul Gauguin;Gauguin|Henri Matisse|Paul Cézanne|Henri Rousseau
+5|Quel peintre fauve a réalisé les papiers découpés « Jazz » ?|Henri Matisse;Matisse|André Derain|Raoul Dufy|Georges Braque
+5|Quel artiste new-yorkais d'origine haïtienne s'est fait connaître par ses graffitis signés SAMO ?|Jean-Michel Basquiat;Basquiat|Keith Haring|Andy Warhol|Banksy
+5|Quel premier film parlant (1927) a marqué la fin du cinéma muet ?|Le Chanteur de jazz;Chanteur de jazz;The Jazz Singer|Metropolis|Les Temps modernes|Nosferatu
+5|Quels frères ont organisé la première projection publique payante de cinéma en 1895 ?|Les frères Lumière;Lumière;frères Lumière|Les frères Pathé|Les frères Warner|Les frères Wright
+5|Quel acteur et réalisateur britannique a créé le personnage de Charlot ?|Charlie Chaplin;Chaplin|Buster Keaton|Harold Lloyd|Stan Laurel
+5|Quelle chanteuse sud-africaine a rendu célèbre « Pata Pata » ?|Miriam Makeba;Makeba|Brenda Fassie|Yvonne Chaka Chaka|Lira
+5|Quel film sénégalais de 1992 de Djibril Diop Mambéty adapte une pièce de Dürrenmatt ?|Hyènes|Touki Bouki|Le Franc|La Petite Vendeuse de Soleil

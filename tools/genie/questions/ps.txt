@@ -1,0 +1,414 @@
+# Thème : Psychotechnique — généré par tools/genie/psycho.js (ne pas modifier à la main : relancer le script)
+1|~Pied est à chaussure ce que main est à… ?|Gant|Bras|Doigt|Bague
+1|~Oiseau est à nid ce que abeille est à… ?|Ruche|Miel|Fleur|Arbre
+1|~Chaud est à froid ce que jour est à… ?|Nuit|Soleil|Matin|Midi
+1|~Quel est l’intrus : mangue, papaye, carotte, banane ?|Carotte|Mangue|Papaye|Banane
+1|~Quel est l’intrus : rouge, bleu, chaise, vert ?|Chaise|Rouge|Bleu|Vert
+1|~Quel est l’intrus : lundi, mars, mercredi, vendredi ?|Mars|Lundi|Mercredi|Vendredi
+1|~Quel est l’intrus : kora, djembé, marteau, balafon ?|Marteau|Kora|Djembé|Balafon
+1|~Lait est à vache ce que miel est à… ?|Abeille|Fleur|Ruche|Sucre
+1|~Grand est à petit ce que lourd est à… ?|Léger|Gros|Fort|Lent
+1|Sur un dé classique, quelle face est opposée au 6 ?|1;un|2|3|5
+1|Sur un dé classique, quelle face est opposée au 2 ?|5;cinq|3|4|6
+1|Dior a 5 ans. Ibou a 4 ans de plus que Dior. Quel âge a Ibou ?|9|1|5|10
+1|~Quel nombre est l'intrus : 12, 38, 37, 26 ?|37|12|26|38
+1|Combien de pattes ont, au total, 3 poules et 5 chiens ?|26|28|24|32
+1|Quel nombre continue la suite : 28, 32, 36, 40, 44, … ?|48|52|47|49
+1|Khady a 12 ans. Dior a 2 ans de plus que Khady. Quel âge a Dior ?|14|10|12|15
+1|Quelle forme continue la suite : losange, étoile, triangle, losange, étoile, triangle, … ?|Losange|Triangle|Rond|Étoile
+1|Quelle lettre vient juste après H dans l'alphabet ?|I|H|J|G
+1|Thierno a 8 ans. Yacine a 3 ans de plus que Thierno. Quel âge a Yacine ?|11|5|8|12
+1|Khady a 11 ans. Yacine a 6 ans de plus que Khady. Quel âge a Yacine ?|17|5|11|18
+1|Quelle lettre vient juste après D dans l'alphabet ?|E|D|F|C
+1|Quel nombre continue la suite : 2, 7, 12, 17, 22, … ?|27|32|26|28
+1|Lamine a 7 ans. Ibou a 2 ans de plus que Lamine. Quel âge a Ibou ?|9|5|7|10
+1|Combien de pattes ont, au total, 1 moutons et 1 araignées ?|12|14|10|8
+1|Quelle forme continue la suite : losange, triangle, losange, triangle, … ?|Losange|Carré|Cœur|Triangle
+1|Quelle lettre vient juste après L dans l'alphabet ?|M|L|N|K
+1|~Quel nombre est l'intrus : 36, 21, 12, 2 ?|21|12|36|2
+1|Quel nombre continue la suite : 13, 16, 19, 22, 25, … ?|28|31|27|29
+1|Quelle forme continue la suite : cœur, étoile, cœur, étoile, … ?|Cœur|Rond|Étoile|Triangle
+1|Quelle forme continue la suite : carré, cœur, rond, carré, cœur, rond, … ?|Carré|Rond|Cœur|Losange
+1|Oumar a 8 ans. Lamine a 3 ans de plus que Oumar. Quel âge a Lamine ?|11|5|8|12
+1|~Quel nombre est l'intrus : 31, 36, 30, 40 ?|31|40|36|30
+1|Yacine a 9 ans. Khady a 6 ans de plus que Yacine. Quel âge a Khady ?|15|3|9|16
+1|Combien de pattes ont, au total, 4 fourmis et 1 chiens ?|28|30|26|20
+1|~Quel nombre est l'intrus : 23, 14, 34, 30 ?|23|14|30|34
+1|Combien de pattes ont, au total, 2 chiens et 1 moutons ?|12|14|10|13
+1|Pape a 6 ans. Awa a 2 ans de plus que Pape. Quel âge a Awa ?|8|4|6|9
+1|Quel nombre continue la suite : 21, 24, 27, 30, 33, … ?|36|39|35|37
+1|Quel nombre continue la suite : 23, 28, 33, 38, 43, … ?|48|53|47|49
+1|Quel nombre continue la suite : 3, 8, 13, 18, 23, … ?|28|33|27|29
+1|Quel nombre manque : 2 × ? = 6|3|4|2|5
+1|Quel nombre manque : 15 + ? = 19|4|5|3|19
+1|Combien de pattes ont, au total, 1 chiens et 1 fourmis ?|10|12|8|11
+1|Quelle lettre vient juste après E dans l'alphabet ?|F|E|G|D
+1|Quel nombre continue la suite : 20, 24, 28, 32, 36, … ?|40|44|39|41
+1|Quel nombre manque : 6 × ? = 36|6|7|5|30
+1|~Quel nombre est l'intrus : 9, 30, 26, 34 ?|9|30|34|26
+1|Moussa a 12 ans. Yacine a 3 ans de plus que Moussa. Quel âge a Yacine ?|15|9|12|16
+1|Quel nombre manque : 10 + ? = 25|15|16|14|25
+1|~Quel nombre est l'intrus : 9, 36, 20, 24 ?|9|20|24|36
+1|~Quel nombre est l'intrus : 4, 6, 38, 33 ?|33|6|38|4
+1|~Quel nombre est l'intrus : 34, 18, 12, 25 ?|25|34|12|18
+1|Quel nombre manque : 2 × ? = 10|5|6|4|8
+1|Samba a 11 ans. Binta a 2 ans de plus que Samba. Quel âge a Binta ?|13|9|11|14
+1|Quelle lettre vient juste avant U dans l'alphabet ?|T|U|S|V
+1|Quelle lettre vient juste après P dans l'alphabet ?|Q|P|R|O
+1|Quelle forme continue la suite : cœur, carré, cœur, carré, … ?|Cœur|Étoile|Losange|Carré
+1|Moussa a 11 ans. Ibou a 5 ans de plus que Moussa. Quel âge a Ibou ?|16|6|11|17
+1|~Quel nombre est l'intrus : 32, 12, 20, 23 ?|23|20|32|12
+1|Quelle forme continue la suite : étoile, carré, rond, étoile, carré, rond, … ?|Étoile|Rond|Losange|Carré
+1|Quelle lettre vient juste avant I dans l'alphabet ?|H|I|G|J
+1|Combien de pattes ont, au total, 3 fourmis et 2 chiens ?|26|28|24|20
+1|Quelle forme continue la suite : rond, losange, rond, losange, … ?|Rond|Étoile|Triangle|Losange
+1|Combien de pattes ont, au total, 3 poules et 4 moutons ?|22|24|20|28
+1|~Quel nombre est l'intrus : 12, 27, 28, 34 ?|27|12|28|34
+1|Quelle lettre vient juste après B dans l'alphabet ?|C|B|D|A
+1|Combien de pattes ont, au total, 5 araignées et 5 chiens ?|60|62|58|40
+1|~Quel nombre est l'intrus : 2, 32, 36, 11 ?|11|36|32|2
+1|Combien de pattes ont, au total, 1 chats et 3 moutons ?|16|18|14|20
+1|Quel nombre manque : 3 + ? = 15|12|13|11|15
+1|~Quel nombre est l'intrus : 40, 13, 8, 2 ?|13|2|40|8
+1|Quelle forme continue la suite : triangle, losange, triangle, losange, … ?|Triangle|Losange|Étoile|Carré
+1|Combien de pattes ont, au total, 4 chiens et 1 chats ?|20|22|18|24
+1|Ndèye a 7 ans. Pape a 2 ans de plus que Ndèye. Quel âge a Pape ?|9|5|7|10
+1|Quel nombre manque : 8 × ? = 16|2|3|1|8
+1|Quel nombre continue la suite : 8, 11, 14, 17, 20, … ?|23|26|22|24
+1|Quelle forme continue la suite : rond, cœur, rond, cœur, … ?|Rond|Losange|Cœur|Carré
+1|Thierno a 10 ans. Fatou a 5 ans de plus que Thierno. Quel âge a Fatou ?|15|5|10|16
+1|Quel nombre manque : 6 × ? = 48|8|9|7|42
+1|Quelle forme continue la suite : cœur, étoile, rond, cœur, étoile, rond, … ?|Cœur|Carré|Rond|Étoile
+1|~Quel nombre est l'intrus : 20, 27, 6, 22 ?|27|22|6|20
+1|Quelle lettre vient juste après Q dans l'alphabet ?|R|Q|S|P
+1|Quel nombre continue la suite : 1, 4, 7, 10, 13, … ?|16|19|15|17
+1|Quel nombre continue la suite : 15, 19, 23, 27, 31, … ?|35|39|34|36
+1|Quelle lettre vient juste après I dans l'alphabet ?|J|I|K|H
+1|Quel nombre continue la suite : 8, 10, 12, 14, 16, … ?|18|20|17|19
+1|~Quel nombre est l'intrus : 22, 18, 36, 25 ?|25|36|22|18
+1|Fatou a 11 ans. Pape a 5 ans de plus que Fatou. Quel âge a Pape ?|16|6|11|17
+1|Combien de pattes ont, au total, 1 moutons et 1 fourmis ?|10|12|8|11
+1|Quelle forme continue la suite : carré, losange, carré, losange, … ?|Carré|Rond|Triangle|Losange
+2|~Dakar est au Sénégal ce que Bamako est au… ?|Mali|Niger|Burkina Faso|Ghana
+2|~Œil est à voir ce que oreille est à… ?|Entendre|Parler|Sentir|Toucher
+2|~Plume est à oiseau ce que écaille est à… ?|Poisson|Chat|Mouton|Oiseau
+2|~Lion est à rugir ce que chien est à… ?|Aboyer|Miauler|Bêler|Hennir
+2|~Poule est à poussin ce que vache est à… ?|Veau|Agneau|Poulain|Chevreau
+2|~Médecin est à hôpital ce que professeur est à… ?|École|Marché|Mosquée|Stade
+2|~Quel est l’intrus : triangle, carré, cercle, cube ?|Cube|Triangle|Carré|Cercle
+2|~Quel est l’intrus : fer, cuivre, bois, or ?|Bois|Fer|Cuivre|Or
+2|~Quel est l’intrus : Nil, Niger, Sahara, Congo ?|Sahara|Nil|Niger|Congo
+2|~Quel est l’intrus : Dakar, Thiès, Bamako, Kaolack ?|Bamako|Dakar|Thiès|Kaolack
+2|~Quel est l’intrus : aigle, autruche, pigeon, chauve-souris ?|Chauve-souris|Aigle|Autruche|Pigeon
+2|Le frère de mon père est mon… ?|Oncle;mon oncle|Cousin|Neveu|Grand-père
+2|La mère de ma mère est ma… ?|Grand-mère;grand mère;mamie|Tante|Cousine|Belle-mère
+2|Combien de mois de l’année ont exactement 30 jours ?|4;quatre|5|6|7
+2|Quelle est la 14e lettre de l'alphabet ?|N|O|M|P
+2|On plante un piquet tous les 2 m le long d'une clôture droite de 16 m, y compris aux deux bouts. Combien de piquets faut-il ?|9|8|10|7
+2|Combien de pattes ont, au total, 1 araignées et 4 fourmis et 4 moutons ?|48|50|46|36
+2|Quel nombre continue la suite : 117, 110, 103, 96, 89, … ?|82|75|81|83
+2|Quel nombre continue la suite : 5, 10, 20, 40, 80, … ?|160|120|162|155
+2|Yacine a 15 ans. Rokhaya a 5 ans de moins. Quel âge aura Rokhaya dans 4 ans ?|14|24|10|19
+2|Quel nombre continue la suite : 16, 25, 36, 49, … ?|64|62|65|70
+2|Quelle est la 17e lettre de l'alphabet ?|Q|R|P|S
+2|Quelle est la 8e lettre de l'alphabet ?|H|I|G|J
+2|Quel angle, en degrés, forment les aiguilles d'une montre à 3 h ?|90;90 °|105|270|75
+2|~Quel nombre est l'intrus : 5, 20, 24, 35 ?|24|20|5|35
+2|Binta a 13 ans. Rokhaya a 4 ans de moins. Quel âge aura Rokhaya dans 5 ans ?|14|22|9|18
+2|Quel nombre continue la suite : 9, 16, 25, 36, … ?|49|47|50|54
+2|Combien de pattes ont, au total, 5 araignées et 1 chiens et 4 poules ?|52|54|50|40
+2|Quel nombre manque : ? ÷ 8 = 13|104|21|112|96
+2|Quel nombre manque : ? ÷ 4 = 10|40|14|44|36
+2|Quel nombre manque : ? ÷ 6 = 8|48|14|54|42
+2|~Quel nombre est l'intrus : 5, 70, 57, 40 ?|57|70|40|5
+2|Lamine a 16 ans. Dior a 5 ans de moins. Quel âge aura Dior dans 5 ans ?|16|26|11|21
+2|Combien de pattes ont, au total, 4 chiens et 2 canards et 2 chats ?|28|30|26|32
+2|~Quel nombre est l'intrus : 40, 58, 60, 70 ?|58|40|70|60
+2|Quelle forme continue la suite : losange, triangle, carré, étoile, losange, triangle, carré, étoile, losange, … ?|Triangle|Étoile|Carré|Losange
+2|Quel nombre manque dans la suite : 28, 36, 44, ?, 60 ?|52|53|51|60
+2|Quel angle, en degrés, forment les aiguilles d'une montre à 10 h ?|60;60 °|75|300|45
+2|Quelle lettre continue la suite : D, F, H, J, L, … ?|N|O|M|P
+2|Combien de coups de ciseaux faut-il pour couper une corde en 6 morceaux ?|5|6|7|4
+2|Quel nombre manque dans la suite : 10, ?, 20, 25, 30 ?|15|16|14|20
+2|Combien de pattes ont, au total, 3 araignées et 4 canards et 2 poules ?|36|38|34|40
+2|Combien de pattes ont, au total, 3 fourmis et 4 araignées et 1 poules ?|52|54|50|32
+2|~Quel nombre est l'intrus : 54, 50, 35, 25 ?|54|35|50|25
+2|Combien de pattes ont, au total, 4 fourmis et 2 poules et 2 canards ?|32|34|30|35
+2|Quel nombre continue la suite : 11, 26, 41, 56, 71, … ?|86|101|85|87
+2|Quel nombre continue la suite : 2, 4, 8, 16, 32, … ?|64|48|66|62
+2|~Quel nombre est l'intrus : 70, 66, 35, 15 ?|66|70|35|15
+2|Quelle forme continue la suite : carré, étoile, rond, losange, carré, étoile, rond, losange, carré, … ?|Étoile|Carré|Rond|Losange
+2|Il est 19 h 30. Quelle heure sera-t-il dans 35 minutes ?|20 h 05;20h05;20:05;20 h 5|21 h 05|19 h 55|20 h 45
+2|Quel nombre manque dans la suite : 1, ?, 11, 16, 21 ?|6|7|5|11
+2|Quel nombre manque dans la suite : 19, ?, 31, 37, 43 ?|25|26|24|31
+2|Quel nombre continue la suite : 1, 4, 9, 16, … ?|25|23|26|28
+2|Il est 10 h 05. Quelle heure sera-t-il dans 20 minutes ?|10 h 25;10h25;10:25;10 h 25|11 h 25|10 h 15|11 h 05
+2|Si nous sommes vendredi, quel jour serons-nous dans 17 jours ?|Lundi|Mardi|Dimanche|Mercredi
+2|Quel nombre manque dans la suite : 39, 44, ?, 54, 59 ?|49|50|48|54
+2|Awa a 11 ans. Fatou a 3 ans de moins. Quel âge aura Fatou dans 5 ans ?|13|19|8|16
+2|Quelle est la 9e lettre de l'alphabet ?|I|J|H|K
+2|Quel nombre continue la suite : 1, 2, 4, 8, 16, … ?|32|24|34|31
+2|Quelle forme continue la suite : carré, rond, étoile, losange, carré, rond, étoile, losange, carré, … ?|Rond|Losange|Carré|Étoile
+2|Khady a 13 ans. Thierno a 5 ans de moins. Quel âge aura Thierno dans 6 ans ?|14|24|8|19
+2|Si nous sommes dimanche, quel jour serons-nous dans 18 jours ?|Jeudi|Vendredi|Mercredi|Samedi
+2|Quelle est la 5e lettre de l'alphabet ?|E|F|D|G
+2|~Quel nombre est l'intrus : 5, 30, 20, 32 ?|32|5|20|30
+2|~Quel nombre est l'intrus : 50, 10, 35, 48 ?|48|10|35|50
+2|Il est 6 h 55. Quelle heure sera-t-il dans 45 minutes ?|7 h 40;7h40;7:40;7 h 40|8 h 40|7 h 30|8 h 20
+2|Il est 18 h 35. Quelle heure sera-t-il dans 45 minutes ?|19 h 20;19h20;19:20;19 h 20|20 h 20|19 h 10|20 h 00
+2|Quelle est la 10e lettre de l'alphabet ?|J|K|I|L
+2|Fatou a 17 ans. Oumar a 2 ans de moins. Quel âge aura Oumar dans 8 ans ?|23|27|15|25
+2|Vous regardez vers l'ouest. Vous tournez à droite. Vers où regardez-vous maintenant ?|Le nord;nord|L'est|Le sud|L'ouest
+2|Quelle lettre continue la suite : M, O, Q, S, U, … ?|W|X|V|Y
+2|Quel nombre manque : ? ÷ 6 = 6|36|12|42|30
+2|Vous regardez vers le sud. Vous tournez à droite. Vers où regardez-vous maintenant ?|L'ouest;ouest|Le nord|L'est|Le sud
+2|Si nous sommes jeudi, quel jour serons-nous dans 19 jours ?|Mardi|Mercredi|Lundi|Jeudi
+2|Si nous sommes samedi, quel jour serons-nous dans 8 jours ?|Dimanche|Lundi|Samedi|Mardi
+2|Vous regardez vers le sud. Vous tournez à gauche. Vers où regardez-vous maintenant ?|L'est;est|Le sud|L'ouest|Le nord
+2|Vous regardez vers l'est. Vous tournez à droite. Vers où regardez-vous maintenant ?|Le sud;sud|L'ouest|Le nord|L'est
+3|~Pinceau est au peintre ce que bistouri est au… ?|Chirurgien|Boucher|Menuisier|Couturier
+3|~Livre est à bibliothèque ce que tableau est à… ?|Musée|Peintre|Mur|Cadre
+3|~Arbre est à forêt ce que soldat est à… ?|Armée|Fusil|Général|Guerre
+3|~Pilote est à avion ce que capitaine est à… ?|Navire|Équipe|Port|Mer
+3|~Cheval est à hennir ce que mouton est à… ?|Bêler|Meugler|Braire|Barrir
+3|~Quel est l’intrus : lion, tigre, guépard, crocodile ?|Crocodile|Lion|Tigre|Guépard
+3|~Quel est l’intrus : Mercure, Mars, Lune, Jupiter ?|Lune|Mercure|Mars|Jupiter
+3|~Quel est l’intrus : baleine, dauphin, requin, phoque ?|Requin|Baleine|Dauphin|Phoque
+3|~Quel est l’intrus : violon, guitare, kora, flûte ?|Flûte|Violon|Guitare|Kora
+3|La fille de ma sœur est ma… ?|Nièce;ma nièce|Cousine|Tante|Petite-fille
+3|Le fils de mon oncle est mon… ?|Cousin;mon cousin|Neveu|Frère|Oncle
+3|Le mari de ma sœur est mon… ?|Beau-frère;beau frère|Cousin|Oncle|Gendre
+3|Combien de lundis un mois peut-il compter au maximum ?|5;cinq|4|6|3
+3|Combien de chaussettes faut-il prendre au hasard, dans le noir, dans un tiroir de chaussettes blanches et noires, pour être sûr d’avoir une paire de la même couleur ?|3;trois|2|4|5
+3|Si 3 chats attrapent 3 souris en 3 minutes, combien de chats faut-il pour attraper 100 souris en 100 minutes ?|3;trois|100|33|10
+3|~Tous les mammifères respirent de l’air. Les baleines sont des mammifères. Que peut-on conclure ?|Les baleines respirent de l’air|Les baleines sont des poissons|Tous ceux qui respirent de l’air sont des baleines|On ne peut rien conclure
+3|Oumar a plus de billes que Thierno. Thierno a plus de billes que Lamine. Rokhaya a plus de billes que Oumar. Qui a le moins de billes ?|Lamine|Rokhaya|Oumar|Thierno
+3|Combien de chiffres faut-il écrire pour numéroter les pages d'un livre de 1 à 49 ?|89|49|98|80
+3|Khady a plus de billes que Awa. Ndèye a plus de billes que Khady. Ndèye a moins de billes que Ibou. Qui a le plus de billes ?|Ibou|Awa|Ndèye|Khady
+3|Quel nombre manque : ? ÷ 4 = 8|32|12|36|28
+3|Quel nombre continue la suite : 1, 3, 9, 27, … ?|81|45|84|80
+3|Quel nombre manque dans la suite : 18, ?, 48, 63, 78 ?|33|34|32|48
+3|Si 2 donne 4, 4 donne 8 et 5 donne 10, que donne 9 ?|18|14|27|19
+3|Ibou a moins de billes que Pape. Awa a plus de billes que Pape. Oumar a plus de billes que Awa. Qui a le plus de billes ?|Oumar|Ibou|Awa|Pape
+3|Un car roule à 50 km/h pendant 5 heures. Quelle distance parcourt-il, en kilomètres ?|250;250 km|55|300|200
+3|Quel nombre manque : ? ÷ 3 = 7|21|10|24|18
+3|Dans une cour, il y a des poules et des moutons : 22 têtes et 74 pattes en tout. Combien y a-t-il de moutons ?|15|7|18,5|17
+3|Si 3 donne 8, 6 donne 11 et 9 donne 14, que donne 7 ?|12|14|21|15
+3|Dans une cour, il y a des poules et des moutons : 9 têtes et 32 pattes en tout. Combien y a-t-il de moutons ?|7|2|8|9
+3|Combien font 25 % de 380 ?|95|15|190|120
+3|La suite « étoile, carré, carré, étoile, carré, carré, … » se répète toujours de la même façon. Quelle est la 21e forme ?|Carré|Étoile|Losange|Rond
+3|Combien de chiffres faut-il écrire pour numéroter les pages d'un livre de 1 à 55 ?|101|55|110|111
+3|Dans une cour, il y a des poules et des moutons : 11 têtes et 28 pattes en tout. Combien y a-t-il de moutons ?|3|8|7|5
+3|~Quel nombre est l'intrus : 49, 9, 25, 80 ?|80|25|49|9
+3|Quel nombre continue la suite : 4, 12, 36, 108, … ?|324|180|327|320
+3|~Quel nombre est l'intrus : 64, 27, 16, 25 ?|27|64|25|16
+3|Samba a moins de billes que Thierno. Samba a plus de billes que Ibou. Binta a plus de billes que Thierno. Qui a le moins de billes ?|Ibou|Binta|Thierno|Samba
+3|La suite « carré, triangle, triangle, carré, triangle, triangle, … » se répète toujours de la même façon. Quelle est la 17e forme ?|Triangle|Cœur|Losange|Carré
+3|Quelle lettre se trouve 3 rangs après I dans l'alphabet ?|L|M|K|J
+3|Dans un code secret, BAOBAB s'écrit CBPCBC. Comment s'écrit LUNE ?|MVOF|NWPG|KTMD|FOVM
+3|Si le 4 du mois est un vendredi, quel jour sera le 26 du même mois ?|Samedi|Dimanche|Vendredi|Lundi
+3|Si le 3 du mois est un mardi, quel jour sera le 18 du même mois ?|Mercredi|Jeudi|Mardi|Vendredi
+3|On plante un piquet tous les 2 m le long d'une clôture droite de 8 m, y compris aux deux bouts. Combien de piquets faut-il ?|5|4|6|3
+3|Quel nombre continue la suite : 2, 4, 8, 16, … ?|32|24|34|30
+3|Quel nombre manque dans la suite : 1, 11, ?, 31, 41 ?|21|22|20|31
+3|Un car roule à 70 km/h pendant 5 heures. Quelle distance parcourt-il, en kilomètres ?|350;350 km|75|420|280
+3|Vous regardez vers le sud. Vous tournez à gauche, puis à gauche. Vers où regardez-vous maintenant ?|Le nord;nord|L'est|Le sud|L'ouest
+3|Vous regardez vers le nord. Vous tournez à droite, puis à gauche. Vers où regardez-vous maintenant ?|Le nord;nord|L'est|Le sud|L'ouest
+3|5 litres de lait coûtent 1 500 F. Combien coûtent 7 litres de lait, en francs ?|2 100;2100;2 100 F|1 800|2 400|2 700
+3|Combien de chiffres faut-il écrire pour numéroter les pages d'un livre de 1 à 106 ?|210|106|212|219
+3|4 kg de mangues coûtent 2 000 F. Combien coûtent 5 kg de mangues, en francs ?|2 500;2500;2 500 F|3 000|2 000|3 500
+3|Il est 11 h 55. Quelle heure sera-t-il dans 4 h 25 ?|16 h 20;16h20;16:20;16 h 20|17 h 20|16 h 10|17 h 00
+3|La mère de Fatou a 3 fois l'âge de Fatou, qui a 10 ans. Quel âge aura sa mère dans 3 ans ?|33|39|30|36
+3|Si 2 donne 4, 3 donne 6 et 5 donne 10, que donne 8 ?|16|13|24|17
+3|Si le 4 du mois est un lundi, quel jour sera le 21 du même mois ?|Jeudi|Vendredi|Mercredi|Samedi
+3|Quel nombre manque : ? ÷ 7 = 15|105|22|112|98
+3|~Quel nombre est l'intrus : 49, 100, 72, 64 ?|72|64|100|49
+3|Combien font 50 % de 460 ?|230|9|460|280
+3|Quelle lettre continue la suite : C, F, I, L, O, … ?|R|S|Q|T
+4|~Quel est l’intrus : carré, rectangle, losange, triangle ?|Triangle|Carré|Rectangle|Losange
+4|~Quel est l’intrus : sérère, wolof, diola, swahili ?|Swahili|Sérère|Wolof|Diola
+4|~Quel est l’intrus : Gorée, Saint-Louis, Ngor, Carabane ?|Saint-Louis|Gorée|Ngor|Carabane
+4|~Heure est à minute ce que minute est à… ?|Seconde|Jour|Semaine|Heure
+4|~Écrivain est à roman ce que compositeur est à… ?|Symphonie|Tableau|Statue|Poème
+4|~Tous les « bliks » sont des « bloks » et certains « bloks » sont verts. Que peut-on conclure ?|On ne peut pas savoir si des bliks sont verts|Tous les bliks sont verts|Aucun blik n’est vert|Tous les bloks sont des bliks
+4|~Tous les élèves de la classe parlent wolof. Modou est dans la classe. Que peut-on conclure ?|Modou parle wolof|Modou ne parle que wolof|Modou est sénégalais|On ne peut rien conclure
+4|La mère de mon mari est ma… ?|Belle-mère;belle mère|Grand-mère|Tante|Belle-sœur
+4|Le père de mon cousin, qui n’est pas le frère de ma mère, est… ?|Mon oncle;oncle|Mon grand-père|Mon père|Mon neveu
+4|Combien de fois par jour les aiguilles d’une montre forment-elles un angle droit ? (indice : plus de 24)|44;quarante-quatre|24|48|22
+4|Combien de carrés de toutes tailles compte un quadrillage de 2 cases sur 2 ?|5;cinq|4|6|8
+4|9 personnes se serrent toutes la main une fois. Combien de poignées de main y a-t-il ?|36|72|81|9
+4|~Quel nombre est l'intrus : 23, 31, 47, 39 ?|39|31|47|23
+4|Il est 9 h. Quelle heure sera-t-il dans 144 heures ?|9 h;9h;9;9 h 00|10 h|8 h|21 h
+4|7 personnes se serrent toutes la main une fois. Combien de poignées de main y a-t-il ?|21|42|49|7
+4|Quelle lettre continue la suite : L, N, O, Q, R, … ?|T|U|S|V
+4|Quel angle, en degrés, forment les aiguilles d'une montre à 9 h 30 ?|105;105 °|90|120|255
+4|~Quel nombre est l'intrus : 47, 43, 31, 39 ?|39|47|43|31
+4|Si nous sommes samedi, quel jour était-on il y a 122 jours ?|Mercredi|Jeudi|Mardi|Vendredi
+4|Quel nombre continue la suite : 1, 8, 27, 64, … ?|125|101|126|123
+4|Quel nombre continue la suite : 17, 26, 37, 50, … ?|65|63|66|72
+4|Il est 6 h. Quelle heure sera-t-il dans 93 heures ?|3 h;3h;3;3 h 00|4 h|2 h|15 h
+4|Un prix de 1 000 F augmente de 10 %, puis baisse de 10 %. Quel est le nouveau prix, en francs ?|990;990 F|1 000|1 100|900
+4|Dans 9 ans, Thierno aura le double de l'âge qu'il avait il y a 9 ans. Quel âge a Thierno aujourd'hui ?|27|18|36|30
+4|Quel angle, en degrés, forment les aiguilles d'une montre à 5 h 30 ?|15;15 °|30|345|0
+4|Quel nombre continue la suite : 3, 12, 24, 33, 66, 75, … ?|150|84|151|165
+4|Dans un code secret, POISSON s'écrit SRLVVRQ. Comment s'écrit CIEL ?|FLHO|DJFM|EKGN|BHDK
+4|Dans un code secret, SABAR s'écrit VDEDU. Comment s'écrit FOOT ?|IRRW|GPPU|HQQV|ENNS
+4|Quel nombre continue la suite : 8, 27, 64, 125, … ?|216|186|217|214
+4|Quel nombre continue la suite : 1, 2, 3, 5, 8, 13, … ?|21|18|22|20
+4|Quel angle, en degrés, forment les aiguilles d'une montre à 3 h 30 ?|75;75 °|90|285|60
+4|Dans une cour, il y a des poules et des moutons : 22 têtes et 78 pattes en tout. Combien y a-t-il de moutons ?|17|5|19,5|19
+4|~Quel nombre est l'intrus : 13, 37, 39, 43 ?|39|43|13|37
+4|Quel nombre manque : 5 × ? + 5 = 60|11|12|13|10
+4|Dans 3 ans, Pape aura le double de l'âge qu'il avait il y a 3 ans. Quel âge a Pape aujourd'hui ?|9|6|12|10
+4|~Quel nombre est l'intrus : 39, 23, 17, 47 ?|39|23|47|17
+4|Cheikh a marqué moins de buts que Thierno. Dior a marqué plus de buts que Thierno. Oumar a marqué plus de buts que Dior. Qui est le deuxième meilleur buteur ?|Dior|Thierno|Oumar|Cheikh
+4|Un car parcourt 175 km à 70 km/h. Combien de temps dure le trajet ?|2 h 30;2h30;2 h 30 min;150 minutes|2 h 50|3 h|2 h
+4|Quel nombre manque : 4 × ? + 9 = 37|7|8|10|6
+4|~Quel nombre est l'intrus : 27, 43, 37, 41 ?|27|43|37|41
+4|Il est midi. Quelle heure sera-t-il dans 113 heures ?|5 h;5h;5;5 h 00|6 h|4 h|17 h
+4|Si nous sommes vendredi, quel jour était-on il y a 141 jours ?|Jeudi|Vendredi|Mercredi|Samedi
+4|Si 4 donne 16, 5 donne 25 et 7 donne 49, que donne 6 ?|36|17|26|9
+4|Si 3 donne 8, 4 donne 11 et 6 donne 17, que donne 7 ?|20|49|30|11
+4|Vous regardez vers le nord. Vous tournez à droite, puis d’un demi-tour, puis d’un demi-tour. Vers où regardez-vous maintenant ?|L'est;est|Le sud|L'ouest|Le nord
+4|Vous regardez vers l'est. Vous tournez à gauche, puis à gauche, puis à gauche. Vers où regardez-vous maintenant ?|Le sud;sud|L'ouest|Le nord|L'est
+4|8 ouvriers construisent un mur en 6 jours. Combien de jours faudrait-il à 2 ouvriers, au même rythme ?|24|1,5|0|25
+4|Quelle lettre se trouve exactement au milieu entre G et Q ?|L|M|K|N
+4|Un car parcourt 90 km à 60 km/h. Combien de temps dure le trajet ?|1 h 30;1h30;1 h 30 min;90 minutes|1 h 50|2 h|1 h
+4|6 ouvriers construisent un mur en 10 jours. Combien de jours faudrait-il à 12 ouvriers, au même rythme ?|5|20|16|6
+4|Autour d'un rond-point de 130 m de tour, on plante un arbre tous les 10 m. Combien d'arbres faut-il ?|13|14|12|15
+4|Dans une cour, il y a des poules et des moutons : 20 têtes et 44 pattes en tout. Combien y a-t-il de moutons ?|2|18|11|4
+4|Quel nombre continue la suite : 5, 6, 8, 12, 20, … ?|36|28|37|34
+4|Quelle lettre continue la suite : P, N, L, J, H, … ?|F|G|E|D
+4|Un nénuphar double de surface chaque jour et couvre tout l'étang en 45 jours. En combien de jours couvre-t-il la moitié de l'étang ?|44|23|43|46
+4|Dans un code secret, FOOT s'écrit IRRW. Comment s'écrit BISSAP ?|ELVVDS|CJTTBQ|DKUUCR|SDVVLE
+4|Un prix de 1 000 F augmente de 50 %, puis baisse de 50 %. Quel est le nouveau prix, en francs ?|750;750 F|1 000|1 500|500
+4|Quelle lettre continue la suite : M, K, I, G, E, … ?|C|D|B|A
+4|Quel nombre continue la suite : 6, 13, 26, 33, 66, 73, … ?|146|80|147|161
+4|3 ouvriers construisent un mur en 24 jours. Combien de jours faudrait-il à 8 ouvriers, au même rythme ?|9|64|29|10
+4|4 ouvriers construisent un mur en 18 jours. Combien de jours faudrait-il à 8 ouvriers, au même rythme ?|9|36|22|10
+4|Si 2 donne 10, 5 donne 22 et 7 donne 30, que donne 6 ?|26|36|17|9
+4|10 ouvriers construisent un mur en 4 jours. Combien de jours faudrait-il à 8 ouvriers, au même rythme ?|5|3,2|2|6
+4|Quel nombre manque : 2 × ? + 2 = 30|14|15|16|13
+4|Quel nombre continue la suite : 13, 14, 16, 20, 28, … ?|44|36|45|42
+4|Quel nombre manque : 3 × ? + 3 = 42|13|14|15|12
+4|Quel angle, en degrés, forment les aiguilles d'une montre à 8 h 30 ?|75;75 °|60|90|285
+4|Quelle lettre se trouve exactement au milieu entre F et N ?|J|K|I|L
+4|Si 2 donne 4, 4 donne 16 et 5 donne 25, que donne 9 ?|81|26|38|15
+4|Dans 8 ans, Pape aura le double de l'âge qu'il avait il y a 8 ans. Quel âge a Pape aujourd'hui ?|24|16|32|26
+4|Quel nombre manque : 2 × ? + 12 = 20|4|5|11|3
+4|Quel nombre continue la suite : 4, 8, 16, 20, 40, 44, … ?|88|48|89|97
+4|Si 3 donne 3, 4 donne 5 et 9 donne 15, que donne 6 ?|9|36|17|26
+4|Vous marchez 7 km vers le nord, puis 6 km vers le sud. À combien de kilomètres du point de départ êtes-vous ?|1;1 km|13|7|6
+4|Dans une cour, il y a des poules et des moutons : 26 têtes et 78 pattes en tout. Combien y a-t-il de moutons ?|13|19,5|15|14
+4|Autour d'un rond-point de 112 m de tour, on plante un arbre tous les 8 m. Combien d'arbres faut-il ?|14|15|13|16
+4|Quel nombre manque : 3 × ? + 8 = 47|13|14|17|12
+4|Si 3 donne 9, 4 donne 16 et 8 donne 64, que donne 6 ?|36|17|26|9
+4|Combien de chiffres faut-il écrire pour numéroter les pages d'un livre de 1 à 46 ?|83|46|92|91
+5|Combien de carrés de toutes tailles compte un quadrillage de 3 cases sur 3 ?|14;quatorze|9|10|13
+5|Combien de fois par jour les aiguilles des heures et des minutes se superposent-elles ?|22;vingt-deux|24|12|23
+5|La sœur de la mère de mon père est ma… ?|Grand-tante;grand tante|Tante|Cousine|Arrière-grand-mère
+5|« Je n’ai ni frère ni sœur, mais le père de cet homme est le fils de mon père. » Qui est cet homme ?|Mon fils;fils|Moi-même|Mon père|Mon neveu
+5|~Certains élèves sont sportifs. Tous les sportifs se lèvent tôt. Que peut-on affirmer ?|Certains élèves se lèvent tôt|Tous les élèves se lèvent tôt|Aucun élève ne se lève tôt|Tous ceux qui se lèvent tôt sont sportifs
+5|~Si « tous les A sont B » et « aucun B n’est C », alors… ?|Aucun A n’est C|Tous les C sont A|Certains A sont C|Tous les B sont A
+5|~Quel est l’intrus : 2, 3, 5, 9, 11 ?|9|2|3|11
+5|~Quel est l’intrus : octogone, hexagone, pentagone, cylindre ?|Cylindre|Octogone|Hexagone|Pentagone
+5|Un escargot monte un poteau de 12 m : 4 m le jour, il glisse de 3 m la nuit. En combien de jours atteint-il le sommet ?|9;neuf;9 jours|12|8|10
+5|Combien d’allumettes faut-il pour former 3 carrés côte à côte, en ligne ?|10;dix|12|9|8
+5|Quel nombre continue la suite : 13, 14, 17, 26, 53, … ?|134|80|135|132
+5|Moussa a moins de billes que Awa. Pape a moins de billes que Dior. Awa a moins de billes que Rokhaya. Pape a plus de billes que Rokhaya. Qui arrive en deuxième position pour le nombre de billes, du plus au moins ?|Pape|Rokhaya|Moussa|Dior
+5|Quelle lettre continue la suite : A, B, D, G, K, … ?|P|Q|O|R
+5|Quel nombre continue la suite : 7, 9, 16, 25, 41, 66, … ?|107|91|108|106
+5|~Quel nombre est l'intrus : 41, 56, 91, 63 ?|41|56|63|91
+5|Chaque nombre est la somme des trois précédents. Quel nombre suit : 1, 3, 3, 7, 13, 23, … ?|43|36|44|40
+5|Quel nombre continue la suite : 1, 4, 10, 22, 46, … ?|94|92|96|70
+5|Dans un code secret, CHAT s'écrit HCTA. Comment s'écrit MANGUE ?|AMGNEU|NBOHVF|OCPIWG|UENGMA
+5|Dans un code secret, LUNE s'écrit ULEN. Comment s'écrit FOOT ?|OFTO|GPPU|HQQV|ENNS
+5|Un robinet remplit une cuve en 20 heures, un autre en 30 heures. Ensemble, en combien d'heures la remplissent-ils ?|12;12 h|25|10|50
+5|Dans un code secret, BAOBAB s'écrit ABBOBA. Comment s'écrit MANGUE ?|AMGNEU|NBOHVF|OCPIWG|UENGMA
+5|Chaque nombre est la somme des trois précédents. Quel nombre suit : 3, 7, 1, 11, 19, 31, … ?|61|50|62|58
+5|Un robinet remplit une cuve en 3 heures, un autre en 6 heures. Ensemble, en combien d'heures la remplissent-ils ?|2;2 h|4,5|3|9
+5|Quel angle, en degrés, forment les aiguilles d'une montre à 5 h 15 ?|67,5;67.5;67,5 °|60|82,5|292,5
+5|Un tournoi à élimination directe réunit 128 joueurs. Combien de matchs faut-il jouer pour désigner le vainqueur ?|127|64|128|7
+5|Quel nombre continue la suite : 10, 11, 14, 23, 50, … ?|131|77|132|129
+5|Quel nombre, multiplié par lui-même, donne 484 ?|22|23|21|24
+5|Lamine a marqué moins de buts que Fatou. Fatou a marqué moins de buts que Yacine. Samba a marqué moins de buts que Lamine. Samba a marqué plus de buts que Awa. Qui est le troisième meilleur buteur ?|Lamine|Samba|Awa|Yacine
+5|Quel nombre continue la suite : 2, 5, 11, 23, 47, … ?|95|94|97|71
+5|Quel nombre continue la suite : 0, 3, 8, 15, … ?|24|22|25|26
+5|Quel nombre continue la suite : 8, 41, 11, 38, 14, 35, … ?|17|32|18|19
+5|Lamine court plus vite que Binta. Pape court moins vite que Binta. Fatou court moins vite que Oumar. Pape court plus vite que Oumar. Qui est le deuxième plus rapide ?|Binta|Pape|Lamine|Fatou
+5|Quel nombre continue la suite : 3, 7, 15, 31, 63, … ?|127|126|129|95
+5|Dans un code secret, CHAT s'écrit HCTA. Comment s'écrit MARCHE ?|AMCREH|NBSDIF|OCTEJG|HERCMA
+5|Quel nombre continue la suite : 26, 37, 50, 65, … ?|82|80|83|90
+5|Un cycliste fait l'aller à 80 km/h et le retour, sur la même route, à 120 km/h. Quelle est sa vitesse moyenne sur l'aller-retour, en km/h ?|96;96 km/h|100|98|40
+5|Vous marchez 3 km vers le nord, puis 4 km vers l'est. À quelle distance à vol d'oiseau êtes-vous du départ, en km ?|5;5 km|7|1|6
+5|Une bouteille et son bouchon coûtent ensemble 210 F. La bouteille coûte 160 F de plus que le bouchon. Combien coûte le bouchon, en francs ?|25;25 F|50|30|28
+5|Après une hausse de 20 %, un article coûte 2 040 F. Combien coûtait-il avant la hausse, en francs ?|1 700;1700;1 700 F|1 632|2 020|1 800
+5|Quel angle, en degrés, forment les aiguilles d'une montre à 3 h 45 ?|157,5;157.5;157,5 °|180|172,5|202,5
+5|Un père a 5 fois l'âge de son fils. Dans 36 ans, il n'aura plus que le double de son âge. Quel âge a le fils aujourd'hui ?|12|60|48|36
+5|Quel nombre continue la suite : 6, 40, 10, 36, 14, 32, … ?|18|28|19|20
+5|Après une hausse de 25 %, un article coûte 1 750 F. Combien coûtait-il avant la hausse, en francs ?|1 400;1400;1 400 F|1 312,5|1 725|1 500
+5|Khady a marqué moins de buts que Yacine. Ibou a marqué moins de buts que Moussa. Rokhaya a marqué plus de buts que Moussa. Yacine a marqué moins de buts que Ibou. Qui est le troisième meilleur buteur ?|Ibou|Rokhaya|Yacine|Moussa
+5|Un robinet remplit une cuve en 10 heures, un autre en 15 heures. Ensemble, en combien d'heures la remplissent-ils ?|6;6 h|12,5|5|25
+5|Rokhaya habite plus loin de l'école que Ndèye. Binta habite plus près de l'école que Thierno. Rokhaya habite plus près de l'école que Oumar. Oumar habite plus près de l'école que Binta. Qui habite le deuxième plus loin de l'école ?|Binta|Rokhaya|Oumar|Ndèye
+5|Combien de fois le chiffre 6 apparaît-il quand on écrit tous les nombres de 1 à 30 ?|3|2|4|5
+5|Quel angle, en degrés, forment les aiguilles d'une montre à 9 h 15 ?|172,5;172.5;172,5 °|180|187,5|157,5
+5|Chaque nombre est la somme des trois précédents. Quel nombre suit : 9, 6, 2, 17, 25, 44, … ?|86|69|87|83
+5|Quel nombre continue la suite : 9, 23, 10, 19, 11, 15, … ?|12|11|13|14
+5|Quel nombre continue la suite : 3, 9, 12, 21, 33, 54, … ?|87|75|88|86
+5|Si 5 donne 30, 6 donne 42 et 8 donne 72, que donne 9 ?|90|82|729|72
+5|~Quel nombre est l'intrus : 84, 63, 70, 25 ?|25|84|70|63
+5|~Quel nombre est l'intrus : 63, 29, 49, 28 ?|29|49|63|28
+5|Quel nombre continue la suite : 2, 27, 4, 20, 6, 13, … ?|8|6|9|7
+5|Quelle lettre continue la suite : Y, X, V, S, O, … ?|J|K|I|H
+5|Quel nombre continue la suite : 5, 6, 9, 18, 45, … ?|126|72|127|124
+5|Quel nombre continue la suite : 2, 6, 4, 12, 10, 30, … ?|28|90|29|50
+5|Si 3 donne 10, 4 donne 17 et 8 donne 65, que donne 9 ?|82|729|90|72
+5|Un robinet remplit une cuve en 12 heures, un autre en 6 heures. Ensemble, en combien d'heures la remplissent-ils ?|4;4 h|9|6|18
+5|Dans un code secret, LOUGA s'écrit MQXKF. Comment s'écrit BISSAP ?|CKVWFV|CJTTBQ|DKUUCR|VFWVKC
+5|~Quel nombre est l'intrus : 63, 99, 56, 70 ?|99|70|56|63
+5|4 personnes se serrent toutes la main une fois. Combien de poignées de main y a-t-il ?|6|12|16|4
+5|Yacine habite plus près de l'école que Samba. Pape habite plus près de l'école que Lamine. Pape habite plus loin de l'école que Moussa. Lamine habite plus près de l'école que Yacine. Qui habite le deuxième plus loin de l'école ?|Yacine|Moussa|Samba|Pape
+5|Un cycliste fait l'aller à 30 km/h et le retour, sur la même route, à 60 km/h. Quelle est sa vitesse moyenne sur l'aller-retour, en km/h ?|40;40 km/h|45|42|30
+5|Après une hausse de 25 %, un article coûte 2 000 F. Combien coûtait-il avant la hausse, en francs ?|1 600;1600;1 600 F|1 500|1 975|1 700
+5|Quel angle, en degrés, forment les aiguilles d'une montre à 5 h 45 ?|97,5;97.5;97,5 °|120|112,5|262,5
+5|Si 4 donne 17, 5 donne 26 et 7 donne 50, que donne 6 ?|37|216|42|30
+5|Yacine a plus de billes que Fatou. Lamine a moins de billes que Rokhaya. Lamine a plus de billes que Thierno. Yacine a moins de billes que Thierno. Qui arrive en deuxième position pour le nombre de billes, du plus au moins ?|Lamine|Thierno|Fatou|Yacine
+5|Quel nombre continue la suite : 5, 15, 11, 33, 29, 87, … ?|83|261|84|145
+5|~Quel nombre est l'intrus : 28, 31, 21, 56 ?|31|56|21|28
+5|Quel nombre continue la suite : 1, 3, 1, 3, 1, 3, … ?|1|9|2|5
+5|Un père a 5 fois l'âge de son fils. Dans 27 ans, il n'aura plus que le double de son âge. Quel âge a le fils aujourd'hui ?|9|45|36|27
+5|Quel nombre continue la suite : 8, 7, 15, 22, 37, 59, … ?|96|81|97|95
+5|12 personnes se serrent toutes la main une fois. Combien de poignées de main y a-t-il ?|66|132|144|12
+5|Quel nombre, multiplié par lui-même, donne 400 ?|20|21|19|22
+5|Si 3 donne 27, 4 donne 64 et 9 donne 729, que donne 5 ?|125|26|30|20
+5|Dans un code secret, TAMA s'écrit ATAM. Comment s'écrit BISSAP ?|IBSSPA|CJTTBQ|DKUUCR|APSSBI
+5|Quel angle, en degrés, forment les aiguilles d'une montre à 10 h 45 ?|52,5;52.5;52,5 °|30|67,5|307,5
+5|Après une hausse de 50 %, un article coûte 600 F. Combien coûtait-il avant la hausse, en francs ?|400;400 F|300|550|500
+5|Quel nombre continue la suite : 5, 15, 12, 36, 33, 99, … ?|96|297|97|165
+5|Quel nombre x vérifie : 5 × x − 5 = 2 × x + 13 ?|6|7|5|8
+5|Quel nombre continue la suite : 30, 42, 56, 72, … ?|90|88|91|99
+5|Quel angle, en degrés, forment les aiguilles d'une montre à 9 h 45 ?|22,5;22.5;22,5 °|0|37,5|337,5
+5|Quel nombre continue la suite : 2, 6, 3, 9, 6, 18, … ?|15|54|16|30
+5|Quelle lettre continue la suite : W, V, T, Q, M, … ?|H|I|G|F
+5|Si le 1er août est un samedi, quel jour sera le 1er septembre ?|Mardi|Mercredi|Lundi|Jeudi
+5|Si 2 donne 2, 4 donne 12 et 5 donne 20, que donne 8 ?|56|65|512|72
+5|Combien de fois le chiffre 1 apparaît-il quand on écrit tous les nombres de 1 à 62 ?|17|16|18|6
+5|Vous marchez 9 km vers le nord, puis 12 km vers l'est. À quelle distance à vol d'oiseau êtes-vous du départ, en km ?|15;15 km|21|3|16
+5|Dans un code secret, SAVANE s'écrit TCYESK. Comment s'écrit FOOT ?|GQRX|GPPU|HQQV|ENNS
+5|~Quel nombre est l'intrus : 24, 42, 84, 35 ?|24|84|42|35
+5|Une bouteille et son bouchon coûtent ensemble 170 F. La bouteille coûte 110 F de plus que le bouchon. Combien coûte le bouchon, en francs ?|30;30 F|60|35|33
+5|Quel nombre continue la suite : 1, 8, 9, 17, 26, 43, … ?|69|60|70|68
+5|Dans une cour, il y a des poules et des moutons : 12 têtes et 28 pattes en tout. Combien y a-t-il de moutons ?|2|10|7|4
+5|Quel nombre continue la suite : 16, 17, 20, 29, 56, … ?|137|83|138|135
+5|Un robinet remplit une cuve en 9 heures, un autre en 18 heures. Ensemble, en combien d'heures la remplissent-ils ?|6;6 h|13,5|9|27
+5|6 personnes se serrent toutes la main une fois. Combien de poignées de main y a-t-il ?|15|30|36|6
+5|Vous marchez 12 km vers le nord, puis 16 km vers l'est. À quelle distance à vol d'oiseau êtes-vous du départ, en km ?|20;20 km|28|4|21
+5|Combien de fois le chiffre 3 apparaît-il quand on écrit tous les nombres de 1 à 77 ?|18|17|19|7
+5|Vous marchez 7 km vers le nord, puis 24 km vers l'est. À quelle distance à vol d'oiseau êtes-vous du départ, en km ?|25;25 km|31|17|26
+5|Quel nombre x vérifie : 6 × x − 2 = 4 × x + 26 ?|14|15|13|16
+5|Dans un code secret, FOOT s'écrit OFTO. Comment s'écrit MANGUE ?|AMGNEU|NBOHVF|OCPIWG|UENGMA
+5|Dans un code secret, BAOBAB s'écrit CCRFFH. Comment s'écrit SABAR ?|TCEEW|TBCBS|UCDCT|WEECT
+5|Un robinet remplit une cuve en 4 heures, un autre en 12 heures. Ensemble, en combien d'heures la remplissent-ils ?|3;3 h|8|16|4
+5|Pour monter du rez-de-chaussée au 4e étage, on gravit 76 marches. Combien de marches faut-il gravir pour monter du rez-de-chaussée au 9e étage ?|171|152|190|188
+5|Après une hausse de 25 %, un article coûte 875 F. Combien coûtait-il avant la hausse, en francs ?|700;700 F|656,25|850|800
+5|Combien de chiffres faut-il écrire pour numéroter les pages d'un livre de 1 à 42 ?|75|42|84|83

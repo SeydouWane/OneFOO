@@ -1,0 +1,121 @@
+# Thème : Sport
+1|Combien de joueurs une équipe de football aligne-t-elle sur le terrain ?|11;onze|9|10|12
+1|Quel sport pratique Lionel Messi ?|Le football;football;foot|Le basket-ball|Le tennis|Le rugby
+1|Combien de joueurs par équipe y a-t-il sur un terrain de basket-ball ?|5;cinq|6|7|11
+1|Tous les combien d'années ont lieu les Jeux olympiques d'été ?|4 ans;4;quatre ans|2 ans|5 ans|6 ans
+1|Combien d'anneaux figurent sur le drapeau olympique ?|5;cinq|4|6|7
+1|Quel pays a remporté la Coupe du monde de football 2022 au Qatar ?|L'Argentine;Argentine|La France|Le Brésil|Le Maroc
+1|Quel capitaine argentin a soulevé la Coupe du monde 2022 ?|Lionel Messi;Messi|Diego Maradona|Cristiano Ronaldo|Kylian Mbappé
+1|Dans quel sport utilise-t-on une raquette et un volant ?|Le badminton;badminton|Le tennis|Le squash|Le ping-pong
+1|Quel sport se joue avec un ballon ovale et des poteaux en H ?|Le rugby;rugby|Le football|Le volley-ball|Le handball
+1|Quel footballeur portugais est surnommé « CR7 » ?|Cristiano Ronaldo;Ronaldo;CR7|Luis Figo|Pepe|Bruno Fernandes
+1|Quel sprinteur jamaïcain détient le record du monde du 100 m ?|Usain Bolt;Bolt|Asafa Powell|Yohan Blake|Carl Lewis
+1|Dans quel sport doit-on envoyer une petite balle dans un trou en un minimum de coups ?|Le golf;golf|Le cricket|Le hockey|Le polo
+1|Combien de minutes dure un match de football, hors prolongations ?|90;90 minutes;90 min|60|80|120
+1|Quel sport pratiquait la championne Serena Williams ?|Le tennis;tennis|Le golf|Le basket-ball|L'athlétisme
+1|Dans quel sport réalise-t-on des « dunks » ?|Le basket-ball;basket;basket-ball;basketball|Le volley-ball|Le handball|Le tennis
+1|Quel sport de combat japonais se pratique en kimono sur un tatami ?|Le judo;judo|La boxe anglaise|L'escrime|La lutte gréco-romaine
+1|Quelle grande course cycliste a lieu chaque été en France ?|Le Tour de France;Tour de France|Le Giro|La Vuelta|Paris-Roubaix
+1|Combien de points vaut un panier tiré derrière la ligne à 3 points ?|3;trois|2|1|4
+1|Quel carton expulse un joueur du terrain au football ?|Le carton rouge;rouge;carton rouge|Le carton jaune|Le carton vert|Le carton blanc
+1|Quelle compétition oppose les meilleurs clubs de football d'Europe ?|La Ligue des champions;Ligue des champions;Champions League|La Copa América|La Coupe du monde|La CAN
+1|Quel pays a organisé la Coupe du monde de football 2022 ?|Le Qatar;Qatar|L'Arabie saoudite|Les Émirats arabes unis|La Russie
+1|Comment surnomme-t-on l'équipe de France de football ?|Les Bleus;Bleus|Les Coqs|Les Diables rouges|Les Oranje
+1|Combien de mètres fait un tour de piste d'athlétisme standard ?|400;400 m|200|300|500
+1|Quel sport combine natation, cyclisme et course à pied ?|Le triathlon;triathlon|Le pentathlon|Le décathlon|L'heptathlon
+2|Quel pays a remporté la Coupe du monde de football 2018 ?|La France;France|La Croatie|La Belgique|L'Angleterre
+2|Quel attaquant français a marqué un triplé en finale de la Coupe du monde 2022 ?|Kylian Mbappé;Mbappé;Mbappe|Olivier Giroud|Antoine Griezmann|Karim Benzema
+2|Combien de joueurs une équipe de volley-ball aligne-t-elle sur le terrain ?|6;six|5|7|9
+2|Combien de joueurs une équipe de rugby à XV aligne-t-elle ?|15;quinze|13|11|18
+2|Dans quel pays sont nés les Jeux olympiques antiques ?|La Grèce;Grèce;Grece|L'Italie|L'Égypte|La Turquie
+2|Qui a fait renaître les Jeux olympiques modernes en 1896 ?|Pierre de Coubertin;Coubertin|Jules Rimet|Juan Antonio Samaranch|Thomas Bach
+2|Quelle ville a accueilli les Jeux olympiques d'été 2024 ?|Paris|Los Angeles|Tokyo|Londres
+2|Quelle ville accueillera les Jeux olympiques d'été 2028 ?|Los Angeles|Brisbane|Paris|Madrid
+2|Quel tournoi de tennis du Grand Chelem se joue sur gazon à Londres ?|Wimbledon|Roland-Garros|L'US Open|L'Open d'Australie
+2|Sur quelle surface se joue le tournoi de Roland-Garros ?|La terre battue;terre battue|Le gazon|La surface dure|La moquette
+2|Quel joueur espagnol a remporté Roland-Garros quatorze fois ?|Rafael Nadal;Nadal|Carlos Alcaraz|Novak Djokovic|Roger Federer
+2|Quel basketteur américain est surnommé « King James » ?|LeBron James;LeBron|Michael Jordan|Kobe Bryant|Stephen Curry
+2|Quel basketteur des Chicago Bulls a remporté six titres NBA dans les années 1990 ?|Michael Jordan;Jordan|Magic Johnson|Kobe Bryant|Shaquille O'Neal
+2|Dans quelle discipline excelle l'Américaine Simone Biles ?|La gymnastique;gymnastique;gymnastique artistique|La natation|L'athlétisme|Le patinage artistique
+2|Quel nageur américain détient le record de médailles d'or olympiques ?|Michael Phelps;Phelps|Mark Spitz|Ryan Lochte|Caeleb Dressel
+2|Quelle distance court-on lors d'un marathon ?|42,195 km;42,195;42 km;42.195|21,1 km|10 km|50 km
+2|Quel footballeur a remporté le plus de Ballons d'or ?|Lionel Messi;Messi|Cristiano Ronaldo|Michel Platini|Johan Cruyff
+2|Quel club de football joue au stade Santiago-Bernabéu ?|Le Real Madrid;Real Madrid;Real|Le FC Barcelone|L'Atlético de Madrid|Le FC Séville
+2|Quel art martial coréen privilégie les coups de pied ?|Le taekwondo;taekwondo|Le judo|Le kung-fu|L'aïkido
+2|Avec le Canada et le Mexique, quel pays organise la Coupe du monde 2026 ?|Les États-Unis;États-Unis;USA|Le Brésil|L'Espagne|L'Argentine
+2|Avec l'Espagne et le Portugal, quel pays africain organise la Coupe du monde 2030 ?|Le Maroc;Maroc|L'Algérie|L'Égypte|La Tunisie
+2|Quel pays a accueilli et remporté la Coupe du monde de football 1998 ?|La France;France|L'Italie|L'Allemagne|Le Brésil
+2|Quelle ville a accueilli en 2021 les Jeux olympiques d'été reportés d'un an ?|Tokyo|Pékin|Rio de Janeiro|Séoul
+2|Combien de joueurs une équipe de handball aligne-t-elle sur le terrain ?|7;sept|6|5|11
+3|Quel pays a remporté la première Coupe du monde de football, en 1930 ?|L'Uruguay;Uruguay|Le Brésil|L'Argentine|L'Italie
+3|Quel joueur brésilien a remporté trois Coupes du monde ?|Pelé;Pele|Ronaldo|Zico|Ronaldinho
+3|Quel Argentin a marqué de la main le but surnommé « la main de Dieu » en 1986 ?|Diego Maradona;Maradona|Lionel Messi|Gabriel Batistuta|Mario Kempes
+3|Quel joueur français a donné un coup de tête à Materazzi en finale du Mondial 2006 ?|Zinédine Zidane;Zidane;Zizou|Thierry Henry|Patrick Vieira|Franck Ribéry
+3|Quel boxeur, né Cassius Clay, voulait « voler comme un papillon, piquer comme une abeille » ?|Mohamed Ali;Muhammad Ali;Ali;Cassius Clay|Mike Tyson|George Foreman|Joe Frazier
+3|Combien de tournois forment le Grand Chelem de tennis ?|4;quatre|3|5|6
+3|Quel pays a remporté la Coupe du monde de rugby 2023 ?|L'Afrique du Sud;Afrique du Sud|La Nouvelle-Zélande|La France|L'Angleterre
+3|Comment s'appelle l'équipe de rugby de Nouvelle-Zélande ?|Les All Blacks;All Blacks|Les Springboks|Les Wallabies|Les Pumas
+3|Quel est le surnom de l'équipe de rugby d'Afrique du Sud ?|Les Springboks;Springboks|Les All Blacks|Les Wallabies|Les Pumas
+3|Quel sport très populaire en Inde se joue avec une batte et un guichet ?|Le cricket;cricket|Le baseball|Le hockey sur gazon|Le polo
+3|Quel nageur français a remporté quatre titres olympiques individuels à Paris 2024 ?|Léon Marchand;Marchand|Florent Manaudou|Maxime Grousset|Yannick Agnel
+3|Quel club anglais, surnommé « les Reds », joue à Anfield ?|Liverpool;Liverpool FC|Manchester United|Arsenal|Chelsea
+3|Avec quel club Sadio Mané a-t-il gagné la Ligue des champions en 2019 ?|Liverpool;Liverpool FC|Southampton|Chelsea|Manchester City
+3|Quel club a remporté la Ligue des champions 2025 ?|Le Paris Saint-Germain;PSG;Paris Saint-Germain;Paris SG|L'Inter Milan|Arsenal|Le Real Madrid
+3|Combien d'épreuves compte un décathlon ?|10;dix|7|5|12
+3|De quel pays le sumo est-il le sport national ?|Le Japon;Japon|La Chine|La Mongolie|La Corée du Sud
+3|Quel pilote allemand a été sept fois champion du monde de Formule 1 ?|Michael Schumacher;Schumacher|Sebastian Vettel|Nico Rosberg|Niki Lauda
+3|Quel pilote britannique a été sept fois champion du monde de Formule 1 ?|Lewis Hamilton;Hamilton|Jenson Button|Nigel Mansell|Damon Hill
+3|Comment surnomme-t-on l'équipe nationale de football du Brésil ?|La Seleção;Selecao;Seleçao|L'Albiceleste|La Roja|La Squadra Azzurra
+3|Quel tennisman suisse a remporté huit fois Wimbledon ?|Roger Federer;Federer|Stan Wawrinka|Novak Djokovic|Pete Sampras
+3|Combien de trous compte un parcours de golf complet ?|18;dix-huit|9|12|24
+3|Quel pays a remporté l'Euro de football 2024 ?|L'Espagne;Espagne|L'Angleterre|La France|L'Allemagne
+3|Quelle ville a accueilli les premiers Jeux olympiques modernes, en 1896 ?|Athènes;Athenes|Paris|Londres|Rome
+3|Quelle est la longueur d'un bassin olympique ?|50 m;50;50 mètres|25 m|100 m|33 m
+3|Quel sport est surnommé « la petite reine » ?|Le cyclisme;cyclisme;vélo|L'équitation|La natation|Le tennis
+3|Quelle équipe de basket-ball américaine fait des démonstrations spectaculaires dans le monde entier ?|Les Harlem Globetrotters;Harlem Globetrotters;Globetrotters|Les Chicago Bulls|Les Lakers|Les Celtics
+4|En quelle année le Brésil a-t-il remporté sa première Coupe du monde ?|1958|1950|1962|1970
+4|Quel gardien soviétique est le seul gardien de but Ballon d'or, en 1963 ?|Lev Yachine;Yachine;Lev Yashin;Yashin|Dino Zoff|Gordon Banks|Peter Schmeichel
+4|Quel Néerlandais est la figure du « football total » des années 1970 ?|Johan Cruyff;Cruyff;Cruijff|Marco van Basten|Ruud Gullit|Dennis Bergkamp
+4|Quel athlète américain a remporté quatre médailles d'or aux Jeux de Berlin en 1936 ?|Jesse Owens;Owens|Carl Lewis|Jim Thorpe|Michael Johnson
+4|Quelle gymnaste roumaine a obtenu la première note parfaite de 10 aux Jeux de 1976 ?|Nadia Comăneci;Nadia Comaneci;Comaneci|Olga Korbut|Simone Biles|Larissa Latynina
+4|Quel est le nom du combat Ali-Foreman de 1974 à Kinshasa ?|Rumble in the Jungle;The Rumble in the Jungle|Thrilla in Manila|Le combat du siècle|Le Grand Combat de Las Vegas
+4|Combien de joueurs une équipe de baseball aligne-t-elle en défense ?|9;neuf|11|7|10
+4|Quel était le nom du trophée de la Coupe du monde de football jusqu'en 1970 ?|Le trophée Jules-Rimet;Jules Rimet;coupe Jules-Rimet;Jules-Rimet|La coupe Webb-Ellis|Le trophée Henri-Delaunay|La coupe Davis
+4|Quelle compétition de tennis oppose des équipes nationales masculines ?|La coupe Davis;coupe Davis;Davis|La Fed Cup|La Ryder Cup|La Hopman Cup
+4|Quel club français a remporté la Ligue des champions en 1993 ?|L'Olympique de Marseille;Marseille;OM|Le Paris Saint-Germain|L'Olympique lyonnais|L'AS Monaco
+4|Quel pays a remporté la Copa América 2024 ?|L'Argentine;Argentine|La Colombie|L'Uruguay|Le Brésil
+4|Quel pays a participé à toutes les phases finales de Coupe du monde de football ?|Le Brésil;Brésil;Bresil|L'Allemagne|L'Argentine|L'Italie
+4|Comment surnomme-t-on l'équipe d'Argentine de football ?|L'Albiceleste;Albiceleste|La Seleção|La Roja|La Celeste
+4|Quel coureur marocain détient le record du monde du 1 500 m depuis 1998 ?|Hicham El Guerrouj;El Guerrouj|Saïd Aouita|Soufiane El Bakkali|Noureddine Morceli
+4|En quel temps Usain Bolt a-t-il couru le 100 m en 2009 ?|9 s 58;9,58;9.58;9 secondes 58|9 s 69|9 s 79|10 s 02
+4|Combien de périodes compte un match de hockey sur glace ?|3;trois|2|4|5
+4|Combien de temps dure un round de boxe professionnelle ?|3 minutes;3;3 min|2 minutes|5 minutes|1 minute
+4|Quel professeur canadien a inventé le basket-ball en 1891 ?|James Naismith;Naismith|William Morgan|Walter Camp|Abner Doubleday
+4|Dans quel quartier de New York se joue l'US Open de tennis ?|Flushing Meadows;Flushing;Queens|Manhattan|Brooklyn|Harlem
+4|Quelle nage est la plus rapide ?|Le crawl;crawl;nage libre|La brasse|Le dos crawlé|Le papillon
+4|Quelle course à la voile en solitaire fait le tour du monde sans escale ?|Le Vendée Globe;Vendée Globe;Vendee Globe|La Route du Rhum|La Transat Jacques-Vabre|La Solitaire du Figaro
+4|Combien de minutes dure un match de NBA, hors prolongation ?|48;48 minutes|40|60|90
+4|Quel joueur de tennis serbe détient le record de semaines au rang de numéro 1 mondial ?|Novak Djokovic;Djokovic|Roger Federer|Rafael Nadal|Pete Sampras
+5|Combien de titres du Grand Chelem en simple Margaret Court a-t-elle remportés, un record ?|24|23|22|18
+5|Quelle est la hauteur réglementaire d'un panier de basket-ball ?|3,05 m;3.05 m;3,05;305 cm|2,80 m|3,50 m|2,50 m
+5|Quel trophée récompense le vainqueur de la Coupe du monde de rugby ?|La coupe Webb-Ellis;Webb Ellis;coupe Webb Ellis;Webb-Ellis|Le trophée Jules-Rimet|La coupe Davis|Le bouclier de Brennus
+5|Quel trophée est remis au champion de France de rugby ?|Le bouclier de Brennus;Brennus;bouclier de Brennus|La coupe Webb-Ellis|La coupe Davis|Le trophée Jules-Rimet
+5|Quelle compétition de golf oppose l'Europe aux États-Unis ?|La Ryder Cup;Ryder Cup;Ryder|La coupe Davis|Le Masters|L'Open britannique
+5|En quelle année des femmes ont-elles participé pour la première fois aux Jeux olympiques modernes ?|1900|1896|1924|1948
+5|Quelle ville a accueilli les premiers Jeux africains en 1965 ?|Brazzaville|Lagos|Le Caire|Dakar
+5|Quel athlète marocain a été champion olympique du 3 000 m steeple en 2021 et 2024 ?|Soufiane El Bakkali;El Bakkali|Hicham El Guerrouj|Saïd Aouita|Brahim Boulami
+5|Quel Kényan a battu le record du monde du 800 m aux Jeux de Londres en 2012 ?|David Rudisha;Rudisha|Wilson Kipketer|Eliud Kipchoge|Paul Tergat
+5|Combien de kilomètres de vélo compte un triathlon de distance olympique ?|40;40 km|20|90|180
+5|Quel pays a remporté le plus de titres à l'AfroBasket masculin ?|L'Angola;Angola|Le Nigeria|Le Sénégal|L'Égypte
+5|Combien pèse le poids lancé par les hommes en athlétisme ?|7,26 kg;7.26 kg;7,26|5 kg|6 kg|8 kg
+5|Dans quelle épreuve le Sénégalais Amadou Dia Ba a-t-il été vice-champion olympique en 1988 ?|Le 400 m haies;400 m haies;400 mètres haies|Le 100 m|Le saut en longueur|Le marathon
+5|Quelle Sénégalaise a été championne du monde du 400 m en 2001 ?|Amy Mbacké Thiam;Amy Mbacke Thiam;Mbacké Thiam|Ndèye Fatou Soumah|Kéné Ndoye|Aminata Diouf
+5|Quel trophée est remis au vainqueur du championnat d'Europe des nations de football ?|Le trophée Henri-Delaunay;Henri Delaunay;Henri-Delaunay|Le trophée Jules-Rimet|La coupe Webb-Ellis|Le trophée Lombardi
+5|Quel attaquant français a marqué 13 buts lors de la seule Coupe du monde 1958 ?|Just Fontaine;Fontaine|Raymond Kopa|Michel Platini|Thierry Henry
+5|Quelle athlète de Sainte-Lucie a remporté le 100 m féminin aux Jeux de Paris 2024 ?|Julien Alfred;Alfred|Sha'Carri Richardson|Shelly-Ann Fraser-Pryce|Marie-Josée Ta Lou
+5|Quel trophée remporte le vainqueur du Super Bowl ?|Le trophée Vince-Lombardi;Vince Lombardi;Lombardi|La coupe Stanley|Le trophée Larry-O'Brien|La World Series
+5|Quel trophée récompense le champion de la Ligue nationale de hockey (NHL) ?|La coupe Stanley;Stanley;coupe Stanley|Le trophée Lombardi|La coupe Grey|Le trophée Hart
+5|Combien de fois Teddy Riner a-t-il été champion olympique individuel de judo ?|3;trois|2|4|1
+5|Quel pays a remporté la Coupe d'Afrique des nations de football 2019 ?|L'Algérie;Algerie|Le Sénégal|Le Nigeria|La Tunisie
+5|En quelle année l'Égypte a-t-elle remporté la toute première CAN ?|1957|1959|1962|1970
+5|Quel joueur sénégalais a été élu meilleur joueur de la CAN 2021 ?|Sadio Mané;Mané;Sadio Mane|Édouard Mendy|Kalidou Koulibaly|Idrissa Gana Gueye

@@ -1,0 +1,126 @@
+# Thème : Religions (islam, christianisme, judaïsme, religions d'Asie, croyances africaines, mythologies)
+1|Quel est le livre saint de l'islam ?|Le Coran;Coran;Quran|La Bible|La Torah|Les Védas
+1|Quel est le livre saint des chrétiens ?|La Bible;Bible|Le Coran|Les Védas|Le Talmud
+1|Quel est le livre saint du judaïsme ?|La Torah;Torah|Le Coran|Les Évangiles|Les Védas
+1|Combien de piliers compte l'islam ?|5;cinq|3|4|7
+1|Comment s'appelle le mois de jeûne des musulmans ?|Le ramadan;ramadan;ramadhan|Chaabane|Chawwal|Mouharram
+1|Vers quelle ville les musulmans se tournent-ils pour prier ?|La Mecque;Mecque;Makkah|Médine|Jérusalem|Le Caire
+1|Selon l'islam, à quel prophète le Coran a-t-il été révélé ?|Mohammed;Muhammad;Mahomet;Mouhammad;le Prophète Mohammed|Moïse|Jésus|Abraham
+1|Quelle fête chrétienne célèbre la naissance de Jésus ?|Noël;Noel|Pâques|La Pentecôte|L'Ascension
+1|Quelle fête chrétienne célèbre la résurrection de Jésus ?|Pâques;Paques|Noël|La Toussaint|L'Épiphanie
+1|Comment s'appelle le lieu de culte des musulmans ?|La mosquée;mosquée;mosquee|L'église|La synagogue|La pagode
+1|Comment s'appelle le lieu de culte des juifs ?|La synagogue;synagogue|La mosquée|L'église|La pagode
+1|Qui est le chef de l'Église catholique ?|Le pape;pape|Le patriarche|L'archevêque|Le grand rabbin
+1|Dans quelle ville se trouve le Vatican ?|Rome|Paris|Jérusalem|Milan
+1|Combien de prières quotidiennes l'islam prescrit-il ?|5;cinq|3|7|2
+1|Comment s'appelle le grand pèlerinage annuel à La Mecque ?|Le hajj;hajj;hadj|La Tabaski|Le Gamou|Le ramadan
+1|Quel prophète a construit une arche pour survivre au Déluge ?|Noé;Noe;Nouh|Moïse|Abraham|Jonas
+1|Quel prophète a reçu les Tables de la Loi sur le mont Sinaï ?|Moïse;Moise;Moussa|Abraham|David|Élie
+1|Selon les Évangiles, dans quelle ville Jésus est-il né ?|Bethléem;Bethleem|Nazareth|Jérusalem|Jéricho
+1|Au Sénégal, quel animal sacrifie-t-on traditionnellement à la Tabaski ?|Le mouton;mouton;bélier|Le poulet|Le poisson|Le cheval
+1|Quelle religion est pratiquée par la grande majorité des Sénégalais ?|L'islam;islam|Le christianisme|Le bouddhisme|L'hindouisme
+1|Comment appelle-t-on celui qui dirige la prière à la mosquée ?|L'imam;imam|Le pape|Le rabbin|Le moine
+1|Combien d'apôtres Jésus a-t-il choisis ?|12;douze|7|10|40
+1|En quelle langue le Coran a-t-il été révélé ?|L'arabe;arabe|L'hébreu|L'araméen|Le persan
+1|Combien de commandements Dieu a-t-il donnés à Moïse selon la Bible ?|10;dix|7|12|5
+1|Quel dieu était le roi des dieux dans la mythologie grecque ?|Zeus|Apollon|Poséidon|Hadès
+1|Quel est le nom de la mère de Jésus ?|Marie;Maryam;Myriam|Élisabeth|Marthe|Sarah
+2|Comment s'appelle l'appel à la prière lancé depuis le minaret ?|L'adhan;adhan;azan;adhân|Le dhikr|Le prêche|La Fatiha
+2|Comment appelle-t-on celui qui lance l'appel à la prière ?|Le muezzin;muezzin;muezin|L'imam|Le cadi|Le mufti
+2|Quel est le premier livre de la Bible ?|La Genèse;Genèse;Genese|L'Exode|Les Psaumes|L'Apocalypse
+2|Comment s'appelle la première sourate du Coran ?|Al-Fatiha;Fatiha;la Fatiha;Al Fatiha|Al-Baqara|Al-Ikhlas|Yasin
+2|Quelle ville est la deuxième ville sainte de l'islam ?|Médine;Medine|Jérusalem|Damas|Bagdad
+2|Comment s'appelle l'émigration du Prophète de La Mecque à Médine en 622 ?|L'Hégire;Hégire;hijra;hegire|Le hajj|Le Mawlid|L'Achoura
+2|Comment s'appelle la profession de foi musulmane ?|La chahada;chahada;shahada|La zakat|Le sawm|La salat
+2|Comment s'appelle l'aumône obligatoire en islam ?|La zakat;zakat;zakât|La chahada|Le hajj|Le sawm
+2|Comment s'appelle l'édifice cubique au centre de la Grande Mosquée de La Mecque ?|La Kaaba;Kaaba;Kaba;Kaâba|Le Dôme du Rocher|La mosquée al-Aqsa|Le minbar
+2|Quel ange a transmis la révélation au Prophète Mohammed ?|L'ange Gabriel;Gabriel;Jibril;Djibril|Michel|Raphaël|Azraël
+2|Dans quel fleuve Jésus a-t-il été baptisé ?|Le Jourdain;Jourdain|Le Nil|L'Euphrate|Le Tigre
+2|Qui a baptisé Jésus ?|Jean-Baptiste;Jean le Baptiste;saint Jean-Baptiste;Yahya|Pierre|Paul|Jean l'Évangéliste
+2|Combien d'Évangiles compte le Nouveau Testament ?|4;quatre|3|5|12
+2|Quel apôtre a trahi Jésus ?|Judas;Judas Iscariote|Pierre|Thomas|Matthieu
+2|Comment s'appelle le jour de repos hebdomadaire du judaïsme ?|Le chabbat;chabbat;shabbat;sabbat|Le dimanche|Le vendredi|Yom Kippour
+2|Quelle religion est née de l'enseignement de Siddhartha Gautama ?|Le bouddhisme;bouddhisme|L'hindouisme|Le jaïnisme|Le shintoïsme
+2|Quelle est la religion majoritaire en Inde ?|L'hindouisme;hindouisme|L'islam|Le bouddhisme|Le sikhisme
+2|Quel animal est sacré dans l'hindouisme ?|La vache;vache|Le cochon|Le chien|Le chameau
+2|Comment s'appelle le chef spirituel du bouddhisme tibétain ?|Le dalaï-lama;dalaï-lama;dalai lama|Le pape|Le mufti|Le grand rabbin
+2|Quelle ville est sainte pour les juifs, les chrétiens et les musulmans ?|Jérusalem;Jerusalem;Al-Qods|La Mecque|Rome|Bethléem
+2|Quelle fête catholique célèbre tous les saints le 1er novembre ?|La Toussaint;Toussaint|L'Assomption|L'Ascension|La Chandeleur
+2|Comment s'appelle la période de jeûne de 40 jours avant Pâques ?|Le carême;carême;careme|L'Avent|Le ramadan|La Semaine sainte
+2|Quel jeune berger a vaincu le géant Goliath selon la Bible ?|David;roi David;Daoud|Salomon|Saül|Samson
+2|Quel prophète a été avalé par un grand poisson ?|Jonas;Younous;Yunus|Noé|Élie|Daniel
+2|Quel prophète, appelé « l'ami de Dieu », est le père d'Ismaël et d'Isaac ?|Abraham;Ibrahim|Moïse|Noé|Jacob
+2|Quel pape a été élu en mai 2025 ?|Léon XIV;Leon XIV|François II|Pie XIII|Jean-Paul III
+2|Quel dieu égyptien à tête de faucon était le fils d'Isis et d'Osiris ?|Horus|Anubis|Râ|Thot
+3|Combien de sourates compte le Coran ?|114|99|120|30
+3|Quelle est la plus longue sourate du Coran ?|Al-Baqara;Baqara;Al Baqara;la Vache|Al-Fatiha|Yasin|Al-Kahf
+3|Comment s'appelle la nuit où le Coran a commencé à être révélé ?|La Nuit du destin;Nuit du destin;Laylat al-Qadr;Leylatoul Qadr|La nuit du Mawlid|La nuit de l'Achoura|La nuit d'Arafat
+3|En quelle année commence le calendrier musulman ?|622|570|632|610
+3|Quel apôtre a renié Jésus trois fois ?|Pierre;saint Pierre;Simon-Pierre|Judas|Jean|Thomas
+3|Comment appelle-t-on le dernier repas de Jésus avec ses apôtres ?|La Cène;Cène;Cene|La Pâque|La Pentecôte|L'Épiphanie
+3|Quelle fête chrétienne célèbre la venue de l'Esprit saint sur les apôtres ?|La Pentecôte;Pentecôte;Pentecote|L'Ascension|L'Assomption|La Toussaint
+3|Quelle fête juive commémore la sortie d'Égypte ?|Pessa'h;Pessah;Pessach;Pâque juive|Hanoukka|Yom Kippour|Pourim
+3|Dans quel pays le bouddhisme est-il né ?|L'Inde;Inde;Népal|La Chine|Le Japon|La Thaïlande
+3|Quel penseur chinois a fondé une sagesse centrée sur la morale et le respect des aînés ?|Confucius;Kongzi|Lao-tseu|Bouddha|Sun Tzu
+3|Quel moine allemand a lancé la Réforme protestante en 1517 ?|Martin Luther;Luther|Jean Calvin|Érasme|Jan Hus
+3|Quel pape polonais a dirigé l'Église catholique de 1978 à 2005 ?|Jean-Paul II;Jean Paul II|Benoît XVI|Paul VI|Jean XXIII
+3|Quel pape argentin a dirigé l'Église catholique de 2013 à 2025 ?|François;pape François;Jorge Bergoglio;Bergoglio|Benoît XVI|Jean-Paul II|Léon XIV
+3|Quel mur de Jérusalem est le lieu de prière le plus sacré du judaïsme ?|Le mur des Lamentations;mur des Lamentations;mur occidental;Kotel|Le mur d'Hadrien|Le Dôme du Rocher|Le Saint-Sépulcre
+3|Quelle mosquée de Jérusalem est le troisième lieu saint de l'islam ?|La mosquée al-Aqsa;al-Aqsa;Al Aqsa|La mosquée Hassan II|La mosquée bleue|La mosquée de Kairouan
+3|Quelle grande mosquée en terre crue du Mali est classée au patrimoine mondial ?|La grande mosquée de Djenné;Djenné;Djenne|La mosquée Hassan II|La mosquée de Touba|La mosquée Al-Azhar
+3|Quel recueil rassemble les paroles et les actes du Prophète ?|Les hadiths;hadith;hadiths|Le Coran|La Torah|Les Psaumes
+3|Quelle fête célèbre la montée de Jésus au ciel, quarante jours après Pâques ?|L'Ascension;Ascension|L'Assomption|La Pentecôte|L'Épiphanie
+3|Quelle fête catholique dédiée à la Vierge Marie a lieu le 15 août ?|L'Assomption;Assomption|L'Ascension|L'Annonciation|La Toussaint
+3|Comment s'appelle la période de préparation à Noël ?|L'Avent;Avent|Le carême|La Pentecôte|L'Épiphanie
+3|Quelle fête chrétienne rappelle la visite des Rois mages ?|L'Épiphanie;Épiphanie;Epiphanie;fête des Rois|L'Ascension|La Toussaint|La Pentecôte
+3|Quel roi d'Israël, fils de David, est célèbre pour sa sagesse ?|Salomon;Souleymane;Sulayman|David|Saül|Hérode
+3|Quel prophète vendu par ses frères est devenu ministre en Égypte ?|Joseph;Youssouf;Yusuf|Moïse|Jacob|Aaron
+3|Quel dieu hindou à tête d'éléphant est associé à la sagesse ?|Ganesh;Ganesha;Ganapati|Shiva|Vishnou|Brahma
+4|Qui fut le premier calife de l'islam ?|Abou Bakr;Abu Bakr;Abubakar;Aboubacar|Omar|Othman|Ali
+4|Quelle épouse du Prophète fut la première à embrasser l'islam ?|Khadija;Khadîdja;Khadidja|Aïcha|Fatima|Hafsa
+4|Comment s'appelle la fille du Prophète, épouse d'Ali ?|Fatima;Fatimata;Fatima Zahra|Khadija|Aïcha|Zaynab
+4|Comment appelle-t-on le voyage nocturne du Prophète vers Jérusalem puis les cieux ?|L'Isra et le Miraj;Isra;Miraj;Isra et Miraj|La Nuit du destin|L'Hégire|L'Achoura
+4|Comment appelle-t-on les petites ablutions faites avant la prière ?|Le woudou;woudou;wudu;wudhu|Le ghousl|Le tayammum|Le dhikr
+4|Quelle école juridique sunnite est majoritaire en Afrique de l'Ouest ?|L'école malikite;malikite;malékite;malikisme|L'école hanafite|L'école chaféite|L'école hanbalite
+4|Quel saint a donné son nom à la confrérie Tijaniyya ?|Ahmed Tijani;Ahmad al-Tijani;Cheikh Ahmed Tidiane;Ahmed Tidiane;Tidjani|Abdelkader al-Jilani|Cheikh Ahmadou Bamba|El Hadji Omar Tall
+4|Selon la tradition musulmane, quel fils d'Abraham est associé au sacrifice commémoré à la Tabaski ?|Ismaël;Ismail;Ismaïl|Isaac|Jacob|Joseph
+4|Quel réformateur protestant d'origine française s'est établi à Genève ?|Jean Calvin;Calvin|Martin Luther|Ulrich Zwingli|John Knox
+4|Quel concile s'est tenu au Vatican de 1962 à 1965 ?|Vatican II;concile Vatican II|Le concile de Trente|Le concile de Nicée|Vatican I
+4|De quel pays est originaire le pape Léon XIV ?|Les États-Unis;États-Unis;USA|Le Canada|L'Italie|L'Argentine
+4|Quelle mosquée de Casablanca possède l'un des plus hauts minarets du monde ?|La mosquée Hassan II;Hassan II|La Koutoubia|La mosquée Al-Azhar|La mosquée de Touba
+4|Quelle mosquée-université du Caire est l'une des plus anciennes du monde ?|Al-Azhar;Al Azhar|La Zitouna|Al Quaraouiyine|Sankoré
+4|Quel temple doré d'Amritsar est le principal sanctuaire des sikhs ?|Le Temple d'or;Temple d'or;Harmandir Sahib|Angkor Vat|Le Taj Mahal|Le temple de Karnak
+4|Quel immense temple du Cambodge, d'abord hindou, est devenu bouddhiste ?|Angkor Vat;Angkor Wat;Angkor|Borobudur|Le Temple d'or|Bagan
+4|Quelle religion du Japon vénère les esprits appelés kami ?|Le shintoïsme;shintoïsme;shinto;shintoisme|Le confucianisme|Le taoïsme|Le jaïnisme
+4|Quel sage chinois est considéré comme le fondateur du taoïsme ?|Lao-tseu;Laozi;Lao Tseu;Lao Tzu|Confucius|Mencius|Sun Tzu
+4|~Quels sont les trois grands dieux de la Trimurti hindoue ?|Brahma, Vishnou et Shiva|Ganesh, Krishna et Rama|Zeus, Héra et Poséidon|Osiris, Isis et Horus
+4|En quelle langue l'Ancien Testament a-t-il été principalement écrit ?|L'hébreu;hébreu;hebreu|Le latin|Le grec|L'arabe
+4|Quelle cérémonie lébou de guérison se pratique au son des tambours ?|Le ndëpp;ndëpp;ndepp;ndeup|Le xooy|Le kankourang|Le simb
+4|Quel personnage masqué mandingue accompagne les cérémonies d'initiation en Casamance ?|Le kankourang;kankourang|Le simb|Le zangbeto|Le ndëpp
+4|Quel culte traditionnel du Bénin a sa fête nationale le 10 janvier ?|Le vodoun;vodoun;vaudou;vodou|Le candomblé|La santeria|Le shinto
+4|Quel prophète de la Bible a été jeté dans la fosse aux lions ?|Daniel|Jonas|Élie|Isaïe
+4|Quel apôtre ne crut pas à la résurrection avant d'avoir vu les plaies de Jésus ?|Thomas;saint Thomas|Pierre|Jean|André
+5|Quel imam a compilé le recueil de hadiths le plus célèbre, le Sahih ?|Al-Bukhari;Boukhari;Bukhari;al-Boukhari|Malik ibn Anas|Abou Hanifa|Al-Ghazali
+5|Comment appelle-t-on les quatre premiers califes de l'islam sunnite ?|Les califes bien guidés;califes bien guidés;Rachidoune;Rashidun|Les Omeyyades|Les Abbassides|Les Fatimides
+5|Quel maître soufi de Bagdad est à l'origine de la Qadiriyya ?|Abdelkader al-Jilani;Abd al-Qadir al-Jilani;Jilani;Djilani|Ahmed Tijani|Al-Ghazali|Rumi
+5|Quel poète mystique persan a inspiré l'ordre des derviches tourneurs ?|Rumi;Roumi;Djalal ad-Din Rumi|Omar Khayyam|Hafez|Ferdowsi
+5|Dans quelle ville se trouve le mausolée de Cheikh Ahmed Tijani ?|Fès;Fes|Tlemcen|Kairouan|Marrakech
+5|Quelle mosquée de Fès est considérée comme la plus ancienne université encore en activité ?|Al Quaraouiyine;Quaraouiyine;Al-Qarawiyyin;Qarawiyyin|Al-Azhar|La Zitouna|Sankoré
+5|Quelle mosquée de Tombouctou a été construite vers 1327 à la demande de Mansa Moussa ?|Djingareyber;Djinguereber;Djingarey Ber|Sankoré|Sidi Yahia|La mosquée de Djenné
+5|En quelle langue le Nouveau Testament a-t-il été rédigé ?|Le grec;grec;grec ancien|Le latin|L'hébreu|L'arabe
+5|Quelle traduction latine de la Bible est l'œuvre de saint Jérôme ?|La Vulgate;Vulgate|La Septante|La Bible de Luther|La Bible du roi Jacques
+5|Dans quel pays se trouve le grand temple bouddhiste de Borobudur ?|L'Indonésie;Indonésie;Indonesie|La Thaïlande|Le Cambodge|Le Népal
+5|Quelle religion perse antique a été fondée par Zarathoustra ?|Le zoroastrisme;zoroastrisme;mazdéisme|Le manichéisme|Le jaïnisme|Le bahaïsme
+5|Quelle religion indienne prône une non-violence absolue envers tous les êtres vivants ?|Le jaïnisme;jaïnisme;jainisme|Le sikhisme|L'hindouisme|Le shintoïsme
+5|Quelle grande cérémonie divinatoire sérère se tient chaque année à Fatick ?|Le xooy;xooy;khoy|Le ndëpp|Le kankourang|Le simb
+5|Comment s'appelle la prière nocturne surérogatoire du ramadan ?|Les tarawih;tarawih;tarawi;taraweeh|La fajr|La joumoua|L'aïd
+5|Combien de jours dure le jeûne de Yom Kippour ?|1;un;une journée|7|8|40
+5|Quelle fête juive des lumières dure huit jours ?|Hanoukka;Hanouka;Hanukkah|Pessa'h|Pourim|Soukkot
+5|Quel calife omeyyade a fait construire le Dôme du Rocher à Jérusalem ?|Abd al-Malik;Abd el-Malik;Abdelmalik|Haroun al-Rachid|Saladin|Omar
+5|Quel sultan a repris Jérusalem aux croisés en 1187 ?|Saladin;Salah ad-Din;Salah al-Din|Baybars|Mehmed II|Haroun al-Rachid
+5|Quel saint est le fondateur de l'ordre des Franciscains ?|François d'Assise;saint François d'Assise|Benoît de Nursie|Dominique|Ignace de Loyola
+5|Quel saint basque a fondé la Compagnie de Jésus (les Jésuites) ?|Ignace de Loyola;saint Ignace|François Xavier|François d'Assise|Dominique
+1|Quel est le nom du premier homme selon la Bible et le Coran ?|Adam|Abel|Noé|Seth
+5|Comment s'appelle le texte sacré des sikhs ?|Le Guru Granth Sahib;Guru Granth Sahib;Adi Granth|La Bhagavad-Gita|Le Tripitaka|Les Upanishad
+5|Comment s'appelle le recueil des textes sacrés du bouddhisme ancien ?|Le Tipitaka;Tipitaka;Tripitaka|Le Guru Granth Sahib|Les Védas|Le Talmud
+5|Quel texte sacré hindou raconte le dialogue entre Krishna et Arjuna ?|La Bhagavad-Gita;Bhagavad Gita;Gita|Le Ramayana|Le Tipitaka|Les Upanishad

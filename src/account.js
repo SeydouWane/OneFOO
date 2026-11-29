@@ -19,7 +19,7 @@ const { GameError, sanitizeName, AVATARS } = require('../public/js/core/rooms-co
 const { getStore } = require('./db');
 const { send, query, readBody, wrap } = require('./http');
 
-const KINDS = ['foo', 'morpion', 'aligne4', 'awale', 'dames'];
+const KINDS = ['foo', 'morpion', 'aligne4', 'awale', 'dames', 'genie'];
 const BOARDS = ['all', ...KINDS];
 const SESSION_TTL = 400 * 24 * 3600; // ~13 mois, renouvelé à chaque visite : on ne se reconnecte pas
 const DAY_TTL = 120 * 24 * 3600;
@@ -166,9 +166,12 @@ async function recordRoomGame(st, room) {
   const withAccount = room.players.filter((p) => !p.isBot && p.uid && g.players.some((x) => x.id === p.id));
   await countGame(st, kind, !withAccount.length);
   for (const p of withAccount) {
-    const outcome = g.isDraw ? 'draw' : g.winnerId === p.id ? 'win' : 'loss';
+    // jeux en équipes (Génie en herbe) : le résultat est celui de l'équipe ; partie seule sans adversaire : non classée
+    const outcome = g.outcomeFor ? g.outcomeFor(p.id) : g.isDraw ? 'draw' : g.winnerId === p.id ? 'win' : 'loss';
+    if (!['win', 'loss', 'draw'].includes(outcome)) continue;
+    const opponents = g.opponentsFor ? g.opponentsFor(p.id) : g.players.length - 1;
     const u = await loadUser(st, p.uid);
-    if (u) await applyResult(st, u, kind, { mode: 'friends', outcome, level: 0, opponents: g.players.length - 1 });
+    if (u) await applyResult(st, u, kind, { mode: 'friends', outcome, level: 0, opponents });
   }
 }
 

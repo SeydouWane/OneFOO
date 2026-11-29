@@ -1,0 +1,140 @@
+# Thème : Maths & logique (calcul mental, géométrie, mesures, suites, énigmes)
+1|Combien font 7 × 8 ?|56|54|48|64
+1|Combien font 9 × 6 ?|54|56|45|63
+1|Combien font 15 + 27 ?|42|32|41|52
+1|Combien font 100 − 37 ?|63|73|67|53
+1|Combien font 6 × 7 ?|42|36|48|44
+1|Combien font 48 ÷ 6 ?|8;huit|6|9|7
+1|Combien de côtés compte un hexagone ?|6;six|5|7|8
+1|Combien de minutes y a-t-il dans une heure ?|60;soixante|100|30|90
+1|Combien de jours compte une année non bissextile ?|365|366|360|364
+1|Combien de mois compte une année ?|12;douze|10|11|13
+1|Quelle est la moitié de 50 ?|25|20|30|15
+1|Quel est le double de 35 ?|70|60|75|65
+1|Combien de centimètres y a-t-il dans un mètre ?|100;cent|10|1000|60
+1|Combien de grammes y a-t-il dans un kilogramme ?|1000;mille;1 000|100|10|500
+1|Combien font 12 × 12 ?|144|124|142|132
+1|Combien de faces compte un cube ?|6;six|4|8|12
+1|Combien font 81 ÷ 9 ?|9;neuf|8|7|11
+1|Si un stylo coûte 250 F CFA, combien coûtent 4 stylos ?|1000;1 000;1000 F;1 000 F CFA|750|900|1250
+1|Combien de zéros compte le nombre un million ?|6;six|5|7|9
+1|Quel est le nombre suivant : 2, 4, 6, 8, … ?|10;dix|9|12|16
+1|Combien d'années compte un siècle ?|100;cent|10|1000|50
+1|Combien d'années compte une décennie ?|10;dix|100|12|5
+1|~Qu'est-ce qui est plus lourd : un kilo de plumes ou un kilo de fer ?|Les deux pèsent autant|Le kilo de fer|Le kilo de plumes|Cela dépend du vent
+1|~Quelle fraction est égale à 0,5 ?|1/2|1/5|5/1|2/5
+1|Combien de chiffres utilise le système décimal ?|10;dix|9|12|2
+2|Combien font 25 × 4 ?|100;cent|90|125|104
+2|Combien font 13 × 7 ?|91|81|97|87
+2|Combien font 1 000 − 456 ?|544|554|644|456
+2|Combien font 17 × 3 ?|51|41|54|47
+2|Combien font 11 × 11 ?|121|111|112|122
+2|Quelle est la racine carrée de 81 ?|9;neuf|8|7|18
+2|Combien vaut 2 au cube (2 × 2 × 2) ?|8;huit|6|9|4
+2|Combien de degrés mesure un angle droit ?|90;90°|180|45|360
+2|Quelle est la somme des angles d'un triangle, en degrés ?|180;180°|90|360|270
+2|Combien de degrés compte un tour complet ?|360;360°|180|400|100
+2|Comment appelle-t-on un triangle dont les trois côtés sont égaux ?|Équilatéral;équilatéral;equilateral;triangle équilatéral|Isocèle|Rectangle|Scalène
+2|Comment appelle-t-on un nombre divisible seulement par 1 et par lui-même ?|Un nombre premier;premier;nombre premier|Un nombre pair|Un nombre parfait|Un nombre décimal
+2|Quel est le plus petit nombre premier ?|2;deux|1|3|0
+2|Combien font 50 % de 80 ?|40|50|30|16
+2|Combien font 10 % de 350 ?|35|3,5|350|10
+2|Combien de minutes y a-t-il dans 2 h 30 ?|150|230|120|180
+2|Combien de jours compte une année bissextile ?|366|365|364|367
+2|Combien de mètres y a-t-il dans un kilomètre ?|1000;mille;1 000|100|10 000|500
+2|Quel est le nombre suivant : 1, 3, 9, 27, … ?|81|54|36|63
+2|Quel est le nombre suivant : 1, 1, 2, 3, 5, 8, … ?|13;treize|11|12|16
+2|Quel est le nombre suivant : 1, 4, 9, 16, … ?|25|20|24|32
+2|Combien font 0,5 + 0,25 ?|0,75;0.75;3/4|0,30|0,525|1
+2|Si 3 cahiers coûtent 600 F, combien coûte un cahier ?|200;200 F|300|150|1800
+2|Quel est le périmètre d'un carré de 5 cm de côté, en centimètres ?|20;20 cm|25|10|15
+2|Quelle est l'aire d'un rectangle de 6 m sur 4 m, en mètres carrés ?|24;24 m2;24 m²|20|10|48
+2|Combien de cases compte un échiquier ?|64|100|81|48
+2|Combien d'années compte un millénaire ?|1000;mille;1 000|100|10 000|500
+2|Si nous sommes samedi, quel jour était-on il y a 3 jours ?|Mercredi;mercredi|Jeudi|Mardi|Vendredi
+2|Le père de Fatou a cinq filles : Nana, Néné, Nini, Nono… Comment s'appelle la cinquième ?|Fatou|Nunu|Nina|Nanou
+2|~Quelle est la probabilité d'obtenir « pile » en lançant une pièce ?|1 chance sur 2|1 chance sur 3|1 chance sur 4|2 chances sur 3
+2|Combien vaut le double de la moitié de 50 ?|50;cinquante|25|100|75
+3|Quelle est la racine carrée de 144 ?|12;douze|11|14|72
+3|Combien vaut le nombre romain L ?|50;cinquante|100|500|10
+3|Combien vaut le nombre romain M ?|1000;mille;1 000|500|100|10 000
+3|Comment écrit-on 9 en chiffres romains ?|IX|XI|VIIII|IIX
+3|Combien d'arêtes compte un cube ?|12;douze|8|6|10
+3|Combien de sommets compte un cube ?|8;huit|6|12|4
+3|Combien font 7 × 7 × 2 ?|98|94|49|108
+3|Combien font 125 × 8 ?|1000;1 000;mille|900|1250|800
+3|Combien font 999 + 999 ?|1998;1 998|1898|2000|1988
+3|Combien font 15 % de 200 ?|30|15|20|35
+3|Combien de secondes compte une heure ?|3600;3 600|360|6000|1440
+3|Quelle est la valeur approchée de pi au centième ?|3,14;3.14|3,41|2,71|1,61
+3|Comment appelle-t-on un polygone à huit côtés ?|Un octogone;octogone;octagone|Un hexagone|Un décagone|Un pentagone
+3|Comment appelle-t-on le côté le plus long d'un triangle rectangle ?|L'hypoténuse;hypoténuse;hypotenuse|La médiane|La bissectrice|La hauteur
+3|Quel théorème affirme que a² + b² = c² dans un triangle rectangle ?|Le théorème de Pythagore;Pythagore;théorème de Pythagore|Le théorème de Thalès|Le théorème de Fermat|Le théorème d'Euclide
+3|Dans un triangle rectangle de côtés 3 et 4, combien mesure l'hypoténuse ?|5;cinq|6|7|12
+3|Quelle est la somme des angles d'un quadrilatère, en degrés ?|360;360°|180|270|540
+3|Combien font 1/2 + 1/4 ?|3/4;0,75;0.75;trois quarts|2/6|1/6|2/4
+3|Combien font les deux tiers de 90 ?|60;soixante|30|45|120
+3|Quel nombre multiplié par lui-même donne 169 ?|13;treize|12|14|17
+3|Si nous sommes lundi, quel jour serons-nous dans 10 jours ?|Jeudi;jeudi|Mercredi|Vendredi|Mardi
+3|Un fermier a 17 moutons. Tous meurent sauf 9. Combien lui en reste-t-il ?|9;neuf|8|17|0
+3|Combien de mois de l'année comptent au moins 28 jours ?|12;douze;tous|1|2|6
+3|Dans une course, vous doublez le deuxième. À quelle place êtes-vous ?|Deuxième;deuxième;2e;second;2|Premier|Troisième|Dernier
+3|Quel est le nombre suivant : 2, 3, 5, 7, 11, … ?|13;treize|12|15|14
+3|Quel est le nombre suivant : 1, 2, 4, 7, 11, … ?|16;seize|15|14|17
+3|Quel savant grec se serait écrié « Eurêka ! » dans son bain ?|Archimède;Archimede|Pythagore|Euclide|Aristote
+3|Comment appelle-t-on nos chiffres 0, 1, 2, 3…, venus d'Inde par le monde arabe ?|Les chiffres arabes;chiffres arabes;arabes;chiffres indo-arabes|Les chiffres romains|Les chiffres grecs|Les chiffres chinois
+3|Quel philosophe et mathématicien a écrit « Je pense, donc je suis » ?|René Descartes;Descartes|Blaise Pascal|Spinoza|Leibniz
+3|Un train roule à 60 km/h. Combien de kilomètres parcourt-il en 2 h 30 ?|150;150 km|120|180|130
+3|Une voiture parcourt 300 km en 3 heures. Quelle est sa vitesse moyenne en km/h ?|100;100 km/h|90|300|150
+3|Un article à 10 000 F est soldé à moins 20 %. Quel est son nouveau prix ?|8000;8 000;8 000 F|9 800|2 000|7 500
+3|Combien font 7 au carré moins 7 ?|42|49|0|35
+3|~Quelle est la probabilité d'obtenir un 6 en lançant un dé ?|1 chance sur 6|1 chance sur 2|1 chance sur 3|6 chances sur 6
+3|Un bus part à 8 h 45 et roule 2 h 30. À quelle heure arrive-t-il ?|11 h 15;11h15;11:15|10 h 15|11 h 45|12 h 15
+4|Combien de minutes compte une journée ?|1440;1 440|1400|3600|2400
+4|Quel est le PGCD de 12 et 18 ?|6;six|3|2|36
+4|Quel est le PPCM de 4 et 6 ?|12;douze|24|2|10
+4|Combien vaut 2 puissance 10 ?|1024;1 024|1000|2048|512
+4|Combien vaut 5 factorielle (5 × 4 × 3 × 2 × 1) ?|120|25|60|720
+4|~Quelle formule donne l'aire d'un disque de rayon r ?|π × r²|2 × π × r|π × d|4 × r × r
+4|Quel est le périmètre d'un cercle de 10 cm de rayon (π ≈ 3,14), en centimètres ?|62,8;62.8;62,8 cm|31,4|314|100
+4|Combien vaut 15 au carré ?|225|215|250|152
+4|Combien vaut 3 puissance 4 ?|81|64|12|27
+4|Combien vaut 1 + 2 + 3 + … + 10 ?|55|50|45|100
+4|Quel mathématicien grec a écrit « Les Éléments » ?|Euclide;Euclid|Pythagore|Archimède|Thalès
+4|Quel savant persan du IXe siècle a donné son nom au mot « algorithme » ?|Al-Khwarizmi;Al Khwarizmi;Khwarizmi;al-Khawarizmi|Omar Khayyam|Avicenne|Al-Biruni
+4|Quel chiffre, venu d'Inde, a révolutionné le calcul ?|Le zéro;zéro;zero;0|Le un|Le sept|Le neuf
+4|Quel Français a inventé une machine à calculer, la pascaline, en 1642 ?|Blaise Pascal;Pascal|René Descartes|Pierre de Fermat|Charles Babbage
+4|Combien de litres contient un décimètre cube ?|1;un;1 litre|10|100|0,1
+4|Combien de litres contient un mètre cube ?|1000;mille;1 000|100|10|10 000
+4|Sur un dé classique, combien vaut la somme de deux faces opposées ?|7;sept|6|8|12
+4|De combien de façons différentes peut-on ranger 3 livres sur une étagère ?|6;six|3|9|27
+4|Combien vaut 0,1 × 0,1 ?|0,01;0.01|0,1|0,2|1
+4|Un escargot monte un mur de 10 m : 3 m le jour, il glisse de 2 m la nuit. En combien de jours atteint-il le haut ?|8;huit;8 jours|10|7|5
+4|Si 5 machines font 5 objets en 5 minutes, combien de minutes faut-il à 100 machines pour faire 100 objets ?|5;cinq;5 minutes|100|20|1
+4|Une batte et une balle coûtent 1 100 F. La batte coûte 1 000 F de plus que la balle. Combien coûte la balle ?|50;50 F|100|10|150
+4|Quel est le nombre suivant : 100, 90, 81, 73, … ?|66|64|65|63
+4|Combien de côtés compte un dodécagone ?|12;douze|10|20|8
+4|Comment appelle-t-on un angle de plus de 90° et de moins de 180° ?|Un angle obtus;obtus;angle obtus|Un angle aigu|Un angle droit|Un angle plat
+5|Combien vaut factorielle de zéro ?|1;un|0|L'infini|Elle n'existe pas
+5|Combien de diagonales compte un hexagone ?|9;neuf|6|12|3
+5|Quelle est la somme des angles d'un pentagone, en degrés ?|540;540°|360|720|450
+5|Quel est le nombre suivant : 2, 6, 12, 20, 30, … ?|42|40|36|44
+5|Combien vaut la somme de tous les nombres de 1 à 100 ?|5050;5 050|5000|10 000|4950
+5|Quel mathématicien français a laissé un « dernier théorème » démontré seulement en 1994 ?|Pierre de Fermat;Fermat|Blaise Pascal|René Descartes|Évariste Galois
+5|Combien d'hectares compte un kilomètre carré ?|100;cent|10|1000|10 000
+5|Combien de mètres carrés compte un hectare ?|10 000;10000;dix mille|1000|100|100 000
+5|Si 5 personnes se serrent toutes la main une fois, combien de poignées de main y a-t-il ?|10;dix|20|25|5
+5|Combien vaut 20 % de 20 % de 100 ?|4;quatre|40|20|0,4
+5|Quel mathématicien allemand aurait calculé enfant la somme de 1 à 100 en quelques secondes ?|Carl Friedrich Gauss;Gauss|Leonhard Euler|Bernhard Riemann|David Hilbert
+5|Comment appelle-t-on le nombre d'or, environ 1,618 ?|Phi;φ|Pi|Epsilon|Delta
+5|Quelle constante vaut environ 2,718 et sert de base aux logarithmes naturels ?|e;nombre e;nombre d'Euler|pi|phi|i
+5|Combien de zéros compte un milliard ?|9;neuf|6|12|10
+5|Quel est le plus petit nombre entier divisible à la fois par 2, 3, 4, 5 et 6 ?|60;soixante|30|120|20
+5|Combien de nombres premiers y a-t-il entre 1 et 20 ?|8;huit|7|9|10
+5|Quel est le seul nombre pair qui soit premier ?|2;deux|0|4|6
+5|Combien vaut la racine carrée de 2, à un centième près ?|1,41;1.41|1,73|1,21|2,41
+5|Quelle est la plus grande surface pour un rectangle de 20 m de périmètre, en m² ?|25;25 m2;25 m²|20|24|100
+5|Combien de faces compte un icosaèdre régulier ?|20;vingt|12|8|30
+5|Quel solide de Platon a 12 faces pentagonales ?|Le dodécaèdre;dodécaèdre;dodecaedre|L'icosaèdre|L'octaèdre|Le tétraèdre
+5|Combien vaut 111 111 111 × 9, plus 10 ?|1 000 000 009;1000000009|999 999 999|1 111 111 111|1 000 000 000
+5|Combien de cubes de 1 cm de côté faut-il pour remplir un cube de 3 cm de côté ?|27;vingt-sept|9|18|36

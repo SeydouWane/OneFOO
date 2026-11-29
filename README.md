@@ -21,6 +21,23 @@ le jeu porte un autre nom), **Awalé** (règle abapa : semis, prises à 2-3 grai
 et **Dames** internationales 10×10 (prise obligatoire et majoritaire, dames volantes, promotion en fin de coup).
 Contre le système, l'IA calcule de plus en plus de coups à l'avance à chaque niveau, et commence aux niveaux élevés.
 
+Jeu de quiz : **Génie en herbe** — 2 000 questions réparties en 5 niveaux de 400 questions, 13 thèmes :
+Sénégal (207), Afrique (125), Histoire, Géographie, Sciences & nature, Sport, Religions, Politique & institutions,
+Lettres & langue, Arts-musique-cinéma, Technologie, Maths & logique et Psychotechnique (413), dont 86 questions sur image
+(drapeaux, pays d'Afrique ou du monde, régions et villes du Sénégal sur une carte).
+- **Contre le système** (son équipe de 1 à 3 bots ; à chaque victoire, questions plus dures et équipe plus forte),
+  **entraînement seul** (niveau et thème au choix) ou **entre amis** : deux équipes (Lions / Baobabs) ou chacun pour soi,
+  jusqu'à 8 joueurs, bots possibles dans chaque équipe.
+- Une partie en 5 manches : échauffement (QCM, tout le monde en même temps), questions d'équipe (chaque équipe choisit un
+  thème et **écrit** sa réponse ; erreur = rebond chez l'adversaire), cartes & drapeaux, sprint (le premier qui trouve),
+  finale avec mise. Question de départage en cas d'égalité. Format rapide (≈ 6 min) ou complet (≈ 12 min).
+- Les questions s'affichent et sont lues à voix haute ; la bonne réponse s'affiche par écrit. Réponse écrite = double
+  des points d'un QCM ; on peut demander les 4 propositions (moitié des points). Accents, majuscules, articles et petites
+  fautes de frappe sont tolérés (comparaison mot à mot, chiffres et chiffres romains exacts).
+- **Micro par équipe** : pendant une question (et le choix du thème, la mise), chaque téléphone coupe la voix de
+  l'autre équipe ; entre les questions, tout le monde s'entend.
+- Les questions déjà posées ne reviennent pas tout de suite (mémoire du téléphone en solo, du salon entre amis).
+
 ## Fonctionnalités
 
 - **Contre le système** : à chaque victoire, le système monte d'un niveau (Débutant → Apprenti → Joueur → Confirmé → Expert → Maître → Légende).
@@ -65,6 +82,9 @@ public/js/morpion/engine.js  Morpion : règles et IA (minimax en 3×3, heuristiq
 public/js/morpion/rooms.js   Morpion : salons                                                  }
 public/js/aligne4|awale|dames/engine.js, rooms.js  autres jeux à 2 (règles + IA, salons)      }
 public/js/<jeu>/ui.js      affichage de chaque jeu à 2 (plateau, textes, règles), côté navigateur
+public/js/genie/            Génie en herbe : moteur (manches, réponses écrites), banque, salons, affichage
+public/data/genie/          les 2 000 questions (5 fichiers JSON) et les cartes SVG
+tools/genie/                sources texte des questions, générateur psychotechnique, contrôle, cartes
 public/js/core/countries.js  pays, indicatifs et validation des numéros (partagé navigateur + serveur)
 public/admin.html, js/admin.js  espace admin
 api/room.js                fonction Vercel /api/room (mode entre amis)
@@ -171,6 +191,27 @@ de parties par mois.
 - Le micro nécessite https (fonctionne sur le site en ligne, pas via `http://192.168.x.x` en local).
 - Tous les joueurs d'un salon doivent avoir la même version de la page (rechargée après une mise à jour) pour s'entendre.
 - Un salon inactif est supprimé de la base au bout de 2 h.
+
+## Questions du Génie en herbe
+
+Les questions sont dans des fichiers texte faciles à modifier : `tools/genie/questions/<thème>.txt`
+(`sn` Sénégal, `af` Afrique, `hi`, `ge`, `sc`, `sp`, `re`, `po`, `li`, `ar`, `te`, `ma`, `ps`). Une ligne = une question :
+
+```
+niveau|question|bonne réponse;autre orthographe acceptée|mauvaise 1|mauvaise 2|mauvaise 3|@image (facultatif)
+2|Quelle ville est la capitale régionale du Saloum ?|Kaolack|Fatick|Kaffrine|Diourbel
+1|À quel pays appartient ce drapeau ?|Sénégal|Mali|Guinée|Cameroun|@drapeau:SN
+3|Quelle région est en surbrillance sur la carte ?|Kédougou|Tambacounda|Kolda|Matam|@carte:sn:kedougou
+```
+
+`~` devant la question = QCM seulement. Images : `@drapeau:XX`, `@carte:af:XX`, `@carte:monde:XX`, `@carte:sn:<région>`,
+`@ville:<ville du Sénégal>`. Après modification : `npm run genie` (recalcule les questions psychotechniques pour garder
+400 questions par niveau, vérifie tout — doublons, mauvaises réponses qui passeraient pour bonnes — puis écrit
+`public/data/genie/niveau-1.json` … `niveau-5.json`). Les questions psychotechniques sont générées par
+`tools/genie/psycho.js` (réponses calculées, donc exactes) : ne modifiez pas `ps.txt` à la main.
+
+Cartes : Natural Earth (domaine public) ; régions du Sénégal : geoBoundaries, Gouvernement du Sénégal / OCHA (CC BY 3.0 IGO),
+converties en SVG par `tools/genie/cartes.js`.
 
 ## Ajouter un jeu
 

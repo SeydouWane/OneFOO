@@ -6,6 +6,7 @@ const GAMES = {
   aligne4: require('../public/js/aligne4/rooms.js'),
   awale: require('../public/js/awale/rooms.js'),
   dames: require('../public/js/dames/rooms.js'),
+  genie: require('../public/js/genie/rooms.js'),
 };
 
 /** Logique du jeu d'un salon (les anciens salons sans type sont des parties de FOO!). */

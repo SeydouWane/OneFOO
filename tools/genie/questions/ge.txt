@@ -1,0 +1,131 @@
+# Thème : Géographie (monde)
+1|Quel est le plus grand océan du monde ?|L'océan Pacifique;Pacifique|L'océan Atlantique|L'océan Indien|L'océan Arctique
+1|Quel est le plus grand continent ?|L'Asie;Asie|L'Afrique|L'Amérique|L'Europe
+1|Quelle est la capitale de la France ?|Paris|Lyon|Marseille|Bruxelles
+1|Quelle est la plus haute montagne du monde ?|L'Everest;Everest;mont Everest|Le K2|Le Kilimandjaro|Le mont Blanc
+1|Quel pays européen a la forme d'une botte ?|L'Italie;Italie|L'Espagne|La Grèce|Le Portugal
+1|Quelle est la capitale du Japon ?|Tokyo|Kyoto|Osaka|Pékin
+1|Quel est le plus grand pays du monde par la superficie ?|La Russie;Russie|Le Canada|La Chine|Les États-Unis
+1|Quelle est la capitale des États-Unis ?|Washington|New York|Los Angeles|Chicago
+1|Quel fleuve traverse Paris ?|La Seine;Seine|La Loire|Le Rhône|La Tamise
+1|Quelle est la capitale du Royaume-Uni ?|Londres|Manchester|Dublin|Édimbourg
+1|Quelle ville est surnommée « la Grosse Pomme » ?|New York|Los Angeles|Chicago|Londres
+1|Quelle est la capitale de l'Espagne ?|Madrid|Barcelone|Séville|Lisbonne
+1|Sur quel continent se trouve le Brésil ?|L'Amérique du Sud;Amérique du Sud;Amérique|L'Afrique|L'Asie|L'Europe
+1|Quel continent est couvert de glace autour du pôle Sud ?|L'Antarctique;Antarctique;Antarctide|L'Arctique|L'Europe|L'Océanie
+1|Quelle est la capitale de l'Allemagne ?|Berlin|Munich|Francfort|Vienne
+1|Dans quel pays se trouve la ville de Rio de Janeiro ?|Le Brésil;Brésil;Bresil|L'Argentine|Le Portugal|Le Mexique
+1|Quelle est la capitale de la Chine ?|Pékin;Beijing|Shanghai|Hong Kong|Tokyo
+1|Quelle est la capitale de l'Italie ?|Rome|Milan|Venise|Naples
+1|Quel pays est surnommé le « pays du Soleil-Levant » ?|Le Japon;Japon|La Chine|La Corée du Sud|La Thaïlande
+1|Sur quel continent se trouve l'Inde ?|L'Asie;Asie|L'Afrique|L'Océanie|L'Europe
+1|À quel pays appartient ce drapeau ?|La France;France|Les Pays-Bas|La Russie|L'Italie|@drapeau:FR
+1|À quel pays appartient ce drapeau ?|Le Japon;Japon|Le Bangladesh|La Corée du Sud|La Chine|@drapeau:JP
+1|Quel pays est en surbrillance sur la carte ?|Le Brésil;Brésil;Bresil|L'Argentine|Le Pérou|La Colombie|@carte:monde:BR
+1|Quel pays est en surbrillance sur la carte ?|L'Australie;Australie|L'Indonésie|La Nouvelle-Zélande|Madagascar|@carte:monde:AU
+2|Quelle est la capitale du Canada ?|Ottawa|Toronto|Montréal|Vancouver
+2|Quelle est la capitale du Brésil ?|Brasília;Brasilia|Rio de Janeiro|São Paulo|Salvador
+2|Quelle est la capitale de la Turquie ?|Ankara|Istanbul|Izmir|Antalya
+2|Quelle est la capitale de la Russie ?|Moscou|Saint-Pétersbourg|Kiev|Minsk
+2|Quel est le plus long fleuve d'Amérique du Sud ?|L'Amazone;Amazone|Le Paraná|L'Orénoque|Le Mississippi
+2|Quelle chaîne de montagnes sépare la France de l'Espagne ?|Les Pyrénées;Pyrénées;Pyrenees|Les Alpes|Les Vosges|Le Jura
+2|Dans quelle chaîne de montagnes se trouve l'Everest ?|L'Himalaya;Himalaya|Les Andes|Les Alpes|Les Rocheuses
+2|Quel pays est le plus peuplé du monde depuis 2023 ?|L'Inde;Inde|La Chine|Les États-Unis|L'Indonésie
+2|Quelle mer sépare l'Europe de l'Afrique ?|La mer Méditerranée;Méditerranée;Mediterranee|La mer Rouge|La mer Noire|La mer du Nord
+2|Quel détroit sépare l'Espagne du Maroc ?|Le détroit de Gibraltar;Gibraltar|Le Bosphore|Le détroit de Béring|Le détroit d'Ormuz
+2|Quelle est la monnaie du Japon ?|Le yen;yen|Le yuan|Le won|Le dollar
+2|Quel pays a pour capitale Lisbonne ?|Le Portugal;Portugal|L'Espagne|Le Brésil|L'Italie
+2|Quelle ville italienne est bâtie sur des canaux et des lagunes ?|Venise|Florence|Naples|Turin
+2|Quelle est la plus grande île du monde ?|Le Groenland;Groenland|Madagascar|Bornéo|La Nouvelle-Guinée
+2|Quel volcan domine la baie de Naples ?|Le Vésuve;Vésuve;Vesuve|L'Etna|Le Stromboli|Le mont Fuji
+2|Quel est le plus petit État du monde ?|Le Vatican;Vatican|Monaco|Saint-Marin|Le Liechtenstein
+2|Quelles chutes se trouvent à la frontière entre le Canada et les États-Unis ?|Les chutes du Niagara;Niagara|Les chutes Victoria|Les chutes d'Iguaçu|Le Salto Ángel
+2|Quelle ligne imaginaire partage la Terre entre hémisphère Nord et hémisphère Sud ?|L'équateur;équateur;equateur|Le méridien de Greenwich|Le tropique du Cancer|Le cercle polaire
+2|À quel pays appartient ce drapeau ?|Le Brésil;Brésil;Bresil|Le Portugal|La Jamaïque|L'Argentine|@drapeau:BR
+2|À quel pays appartient ce drapeau ?|Le Canada;Canada|Le Pérou|La Suisse|Le Danemark|@drapeau:CA
+2|À quel pays appartient ce drapeau ?|L'Allemagne;Allemagne|La Belgique|L'Espagne|Le Ghana|@drapeau:DE
+2|Quel pays est en surbrillance sur la carte ?|L'Inde;Inde|Le Pakistan|La Chine|Le Bangladesh|@carte:monde:IN
+2|Quel pays est en surbrillance sur la carte ?|Le Canada;Canada|Les États-Unis|La Russie|Le Groenland|@carte:monde:CA
+2|Quel pays est en surbrillance sur la carte ?|La Chine;Chine|La Mongolie|L'Inde|La Russie|@carte:monde:CN
+3|Quelle est la capitale de la Suisse ?|Berne;Bern|Zurich|Genève|Lausanne
+3|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth
+3|Quelle est la capitale de la Nouvelle-Zélande ?|Wellington|Auckland|Christchurch|Sydney
+3|Quelle est la capitale de l'Inde ?|New Delhi;Delhi|Bombay|Calcutta|Bangalore
+3|Quelle est la capitale de l'Argentine ?|Buenos Aires|Córdoba|Santiago|Montevideo
+3|Quelle est la capitale de l'Arabie saoudite ?|Riyad;Riyadh|Djeddah|La Mecque|Médine
+3|Quelle est la capitale de la Corée du Sud ?|Séoul;Seoul|Busan|Pyongyang|Tokyo
+3|Quelle est la capitale du Viêt Nam ?|Hanoï;Hanoi|Hô Chi Minh-Ville|Hué|Phnom Penh
+3|Quelle est la capitale du Pakistan ?|Islamabad|Karachi|Lahore|Kaboul
+3|Quelle est la capitale de la Pologne ?|Varsovie|Cracovie|Prague|Budapest
+3|Quelle est la capitale de l'Ukraine ?|Kiev;Kyiv|Kharkiv|Odessa|Minsk
+3|Quel est le plus long fleuve d'Europe ?|La Volga;Volga|Le Danube|Le Rhin|La Loire
+3|Quel fleuve traverse Vienne, Budapest et Belgrade ?|Le Danube;Danube|Le Rhin|La Volga|L'Elbe
+3|Quel lac salé est le point le plus bas des terres émergées ?|La mer Morte;mer Morte|La vallée de la Mort|Le lac Assal|La mer d'Aral
+3|Quel désert du Chili est le plus aride du monde, hors régions polaires ?|Le désert d'Atacama;Atacama|Le Sahara|Le Gobi|Le Namib
+3|Quel canal relie l'océan Atlantique à l'océan Pacifique ?|Le canal de Panama;Panama;canal de Panama|Le canal de Suez|Le canal de Kiel|Le canal de Corinthe
+3|Quelle grande ville est à cheval sur l'Europe et l'Asie ?|Istanbul|Moscou|Athènes|Le Caire
+3|Quel pays d'Asie du Sud-Est compte plus de 17 000 îles ?|L'Indonésie;Indonésie;Indonesie|Les Philippines|Le Japon|La Malaisie
+3|Quelle chaîne de montagnes sert de limite entre l'Europe et l'Asie ?|L'Oural;Oural;monts Oural|Le Caucase|Les Carpates|L'Altaï
+3|Quel fleuve sacré de l'Inde traverse Varanasi ?|Le Gange;Gange|L'Indus|Le Mékong|Le Brahmapoutre
+3|Quel lac, entre le Pérou et la Bolivie, est le plus haut lac navigable du monde ?|Le lac Titicaca;Titicaca|Le lac Poopó|Le lac Baïkal|Le lac Nicaragua
+3|Quelle fosse de l'océan Pacifique est la plus profonde du monde ?|La fosse des Mariannes;Mariannes;fosse des Mariannes|La fosse de Porto Rico|La fosse des Tonga|La fosse du Japon
+3|~Quels pays forment la péninsule Ibérique ?|L'Espagne et le Portugal|La France et l'Espagne|L'Italie et Malte|La Grèce et la Turquie
+3|À quel pays appartient ce drapeau ?|La Corée du Sud;Corée du Sud|Le Japon|La Chine|Taïwan|@drapeau:KR
+3|À quel pays appartient ce drapeau ?|La Turquie;Turquie|La Tunisie|Le Maroc|Le Pakistan|@drapeau:TR
+3|À quel pays appartient ce drapeau ?|La Suisse;Suisse|Le Danemark|L'Autriche|La Géorgie|@drapeau:CH
+3|Quel pays est en surbrillance sur la carte ?|L'Arabie saoudite;Arabie saoudite;Arabie Saoudite|L'Iran|L'Irak|Le Yémen|@carte:monde:SA
+3|Quel pays est en surbrillance sur la carte ?|Le Mexique;Mexique|Les États-Unis|Cuba|Le Guatemala|@carte:monde:MX
+3|Quel pays est en surbrillance sur la carte ?|L'Argentine;Argentine|Le Chili|Le Brésil|L'Uruguay|@carte:monde:AR
+3|Quel pays est en surbrillance sur la carte ?|Le Japon;Japon|La Corée du Sud|Les Philippines|Taïwan|@carte:monde:JP
+4|Quelle est la capitale du Kazakhstan ?|Astana|Almaty|Tachkent|Bichkek
+4|Quelle ville est la capitale de la Birmanie (Myanmar) depuis 2005 ?|Naypyidaw;Naypyitaw;Nay Pyi Taw|Rangoun|Mandalay|Bangkok
+4|Quelle ville est le siège du gouvernement de la Bolivie ?|La Paz|Sucre|Santa Cruz|Lima
+4|Quelle est la capitale de la Colombie ?|Bogota;Bogotá|Medellín|Cali|Caracas
+4|Quelle est la capitale du Pérou ?|Lima|Cuzco|Quito|La Paz
+4|Quelle est la capitale de l'Équateur ?|Quito|Guayaquil|Lima|Bogota
+4|Quelle est la capitale de l'Islande ?|Reykjavik;Reykjavík|Oslo|Helsinki|Nuuk
+4|Quel lac de Sibérie est le plus profond du monde ?|Le lac Baïkal;Baïkal;Baikal|Le lac Tanganyika|Le lac Supérieur|La mer Caspienne
+4|Quelle est la plus grande étendue d'eau fermée du monde ?|La mer Caspienne;Caspienne|Le lac Supérieur|Le lac Victoria|Le lac Baïkal
+4|Quel est le plus grand des Grands Lacs d'Amérique du Nord ?|Le lac Supérieur;Supérieur;lac Superieur|Le lac Michigan|Le lac Huron|Le lac Érié
+4|Quelle chute d'eau du Venezuela est la plus haute du monde ?|Le Salto Ángel;Salto Angel;Angel Falls;chutes de l'Ange|Les chutes du Niagara|Les chutes Victoria|Les chutes d'Iguaçu
+4|Quel est le plus haut sommet des Alpes ?|Le mont Blanc;mont Blanc|Le Cervin|Le mont Rose|L'Eiger
+4|Quel est le plus haut sommet du continent américain ?|L'Aconcagua;Aconcagua|Le Denali|Le Chimborazo|Le Huascarán
+4|Quel pays européen est surnommé « le pays des mille lacs » ?|La Finlande;Finlande|La Suède|La Norvège|L'Estonie
+4|Quel fleuve traverse le Laos, le Cambodge et le Viêt Nam ?|Le Mékong;Mékong;Mekong|Le Yangzi|Le Gange|L'Irrawaddy
+4|Quel est le plus long fleuve d'Asie ?|Le Yangzi;Yangzi Jiang;Yangtsé;Yang-Tsé;Yangtze;fleuve Bleu|Le Mékong|Le Gange|Le fleuve Jaune
+4|Quelle mer borde Odessa et Sotchi ?|La mer Noire;mer Noire|La mer Caspienne|La mer Baltique|La mer Égée
+4|Quel volcan de Sicile est le plus haut volcan actif d'Europe ?|L'Etna;Etna|Le Vésuve|Le Stromboli|L'Hekla
+4|Quel détroit, entre l'Iran et Oman, voit passer une grande part du pétrole mondial ?|Le détroit d'Ormuz;Ormuz;Hormuz|Le détroit de Malacca|Le Bab-el-Mandeb|Le Bosphore
+4|Quel pays possède le plus long littoral du monde ?|Le Canada;Canada|La Russie|L'Indonésie|L'Australie
+4|Quel haut plateau d'Asie est surnommé « le toit du monde » ?|Le plateau du Tibet;Tibet;plateau tibétain|Le plateau du Deccan|L'Altiplano|Le plateau iranien
+4|Quelle région du sud de l'Amérique du Sud est partagée entre le Chili et l'Argentine ?|La Patagonie;Patagonie|L'Altiplano|Le Mato Grosso|Le Yucatán
+4|À quel pays appartient ce drapeau ?|Le Pakistan;Pakistan|L'Algérie|La Turquie|L'Arabie saoudite|@drapeau:PK
+4|À quel pays appartient ce drapeau ?|La Suède;Suède;Suede|La Norvège|La Finlande|Le Danemark|@drapeau:SE
+4|Quel pays est en surbrillance sur la carte ?|La Mongolie;Mongolie|Le Kazakhstan|La Chine|La Russie|@carte:monde:MN
+4|Quel pays est en surbrillance sur la carte ?|Le Pakistan;Pakistan|L'Afghanistan|L'Iran|L'Inde|@carte:monde:PK
+4|Quel pays est en surbrillance sur la carte ?|Le Chili;Chili|L'Argentine|Le Pérou|La Bolivie|@carte:monde:CL
+4|Quel pays est en surbrillance sur la carte ?|L'Ukraine;Ukraine|La Pologne|La Turquie|Le Kazakhstan|@carte:monde:UA
+5|Quelle est la capitale de la Mongolie ?|Oulan-Bator;Oulan Bator;Ulaanbaatar|Astana|Bichkek|Tachkent
+5|Quelle est la capitale de l'Ouzbékistan ?|Tachkent|Samarcande|Boukhara|Douchanbé
+5|Quelle est la capitale du Liechtenstein ?|Vaduz|Schaan|Berne|Andorre-la-Vieille
+5|Quel est le plus haut sommet d'Amérique du Nord ?|Le Denali;Denali;mont McKinley|L'Aconcagua|Le mont Whitney|Le mont Logan
+5|Quel est le plus haut sommet du Caucase, souvent cité comme toit de l'Europe ?|L'Elbrouz;Elbrouz;Elbrus|Le mont Blanc|Le Kazbek|L'Ararat
+5|~Quelle est la profondeur approximative de la fosse des Mariannes ?|Environ 11 000 m|Environ 4 000 m|Environ 25 000 m|Environ 2 000 m
+5|Quel pays possède le plus grand nombre de fuseaux horaires, outre-mer compris ?|La France;France|La Russie|Les États-Unis|La Chine
+5|Quel détroit relie la mer Noire à la mer de Marmara ?|Le Bosphore;Bosphore|Les Dardanelles|Le détroit d'Ormuz|Le détroit de Messine
+5|Quel détroit relie la mer Rouge au golfe d'Aden ?|Le Bab-el-Mandeb;Bab el-Mandeb;Bab el Mandeb|Le détroit d'Ormuz|Le détroit de Gibraltar|Le détroit de Malacca
+5|Quel haut plateau andin est partagé par le Pérou et la Bolivie ?|L'Altiplano;Altiplano|Le Tibet|La Patagonie|Le Mato Grosso
+5|Quel fleuve traverse Bagdad ?|Le Tigre;Tigre|L'Euphrate|Le Jourdain|L'Indus
+5|Quel détroit entre la Malaisie et Sumatra est l'une des routes maritimes les plus fréquentées ?|Le détroit de Malacca;Malacca|Le détroit de Béring|Le détroit d'Ormuz|Le détroit de Torrès
+5|Quel détroit sépare l'Asie de l'Amérique ?|Le détroit de Béring;Béring;Bering|Le détroit de Gibraltar|Le détroit de Magellan|Le Bosphore
+5|Quel pays d'Amérique du Sud est, avec la Bolivie, privé d'accès à la mer ?|Le Paraguay;Paraguay|L'Uruguay|L'Équateur|Le Chili
+5|Quel pays de l'Union européenne compte le plus d'habitants ?|L'Allemagne;Allemagne|La France|L'Italie|L'Espagne
+5|Quel archipel de l'Atlantique Nord appartient au Danemark, entre l'Islande et l'Écosse ?|Les îles Féroé;Féroé;Feroe;îles Féroé|Les Shetland|Les Orcades|Les Lofoten
+5|Quelle est la plus grande île de la mer Méditerranée ?|La Sicile;Sicile|La Sardaigne|Chypre|La Corse
+5|À quel pays appartient ce drapeau ?|Le Portugal;Portugal|L'Espagne|Le Mozambique|L'Angola|@drapeau:PT
+5|À quel pays appartient ce drapeau ?|La Grèce;Grèce;Grece|Israël|L'Uruguay|La Finlande|@drapeau:GR
+5|Quel pays est en surbrillance sur la carte ?|L'Équateur;Equateur|La Colombie|Le Pérou|Le Venezuela|@carte:monde:EC
+5|Quel pays est en surbrillance sur la carte ?|L'Uruguay;Uruguay|Le Paraguay|L'Argentine|Le Chili|@carte:monde:UY
+5|Quel pays est en surbrillance sur la carte ?|La Corée du Nord;Corée du Nord|La Corée du Sud|La Mongolie|Le Japon|@carte:monde:KP
+5|Quel pays est en surbrillance sur la carte ?|La Birmanie;Birmanie;Myanmar|La Thaïlande|Le Bangladesh|Le Laos|@carte:monde:MM
+5|Quel pays est en surbrillance sur la carte ?|Le Bangladesh;Bangladesh|Le Népal|La Birmanie|Le Sri Lanka|@carte:monde:BD

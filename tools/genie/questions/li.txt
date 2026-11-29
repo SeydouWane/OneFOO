@@ -1,0 +1,124 @@
+# Thème : Lettres & langue (littérature, grammaire, vocabulaire, expressions, langues)
+1|Quel est le féminin de « acteur » ?|Actrice;actrice|Acteuse|Actrisse|Acteure
+1|~Quel est le pluriel de « cheval » ?|Chevaux;chevaux|Chevals|Chevaus|Chevales
+1|Quel est le contraire de « grand » ?|Petit;petit|Gros|Long|Haut
+1|Combien de lettres compte l'alphabet français ?|26;vingt-six|24|25|28
+1|Qui a écrit « Le Petit Prince » ?|Antoine de Saint-Exupéry;Saint-Exupéry;Saint Exupery|Victor Hugo|Jules Verne|Albert Camus
+1|Quel écrivain a écrit « Les Misérables » ?|Victor Hugo;Hugo|Émile Zola|Alexandre Dumas|Honoré de Balzac
+1|Qui a écrit la fable « Le Corbeau et le Renard » ?|Jean de La Fontaine;La Fontaine|Charles Perrault|Molière|Jean Racine
+1|Dans la fable de La Fontaine, que tient le corbeau dans son bec ?|Un fromage;fromage|Un morceau de pain|Une noix|Un ver de terre
+1|Quel auteur a écrit les contes « Cendrillon » et « Le Petit Chaperon rouge » en 1697 ?|Charles Perrault;Perrault|Jean de La Fontaine|Victor Hugo|Jules Verne
+1|Quel adjectif est un synonyme de « content » ?|Heureux;heureux;joyeux;ravi|Triste|Fâché|Fatigué
+1|Comment appelle-t-on un mot qui exprime une action, comme « manger » ?|Un verbe;verbe|Un nom|Un adjectif|Un adverbe
+1|Quel détective créé par Arthur Conan Doyle habite Baker Street ?|Sherlock Holmes;Holmes;Sherlock|Hercule Poirot|Arsène Lupin|Maigret
+1|Quel jeune reporter de bande dessinée voyage avec son chien Milou ?|Tintin|Astérix|Spirou|Lucky Luke
+1|Quel Gaulois boit une potion magique pour devenir très fort ?|Astérix;Asterix|Obélix|Panoramix|Idéfix
+1|Quel est le masculin de « reine » ?|Roi;roi;le roi|Prince|Empereur|Duc
+1|Combien de syllabes compte le mot « éléphant » ?|3;trois|2|4|5
+1|Quel signe de ponctuation termine une question ?|Le point d'interrogation;point d'interrogation|Le point final|La virgule|Le point d'exclamation
+1|Quel est le pluriel de « œil » ?|Yeux;yeux;les yeux|Œils|Œuils|Yeuls
+1|Quelle langue parle-t-on au Brésil ?|Le portugais;portugais|L'espagnol|L'italien|Le français
+1|Comment dit-on « merci » en anglais ?|Thank you;thanks|Please|Hello|Sorry
+1|~Que signifie l'expression « coûter les yeux de la tête » ?|Coûter très cher|Faire très mal|Être très beau|Rendre aveugle
+1|Quelle romancière britannique a créé Harry Potter ?|J. K. Rowling;Rowling;JK Rowling|J. R. R. Tolkien|Roald Dahl|C. S. Lewis
+1|Dans la phrase « Le chat mange la souris », quel est le sujet ?|Le chat;chat|mange|la souris|le repas
+1|Combien de jours compte une semaine ?|7;sept|5|6|10
+2|Qui a écrit la tragédie « Le Cid » (1637) ?|Pierre Corneille;Corneille|Jean Racine|Molière|Voltaire
+2|Quel dramaturge a écrit « Le Malade imaginaire » ?|Molière;Moliere|Corneille|Racine|Marivaux
+2|Quel auteur a écrit « Vingt Mille Lieues sous les mers » ?|Jules Verne;Verne|Victor Hugo|Alexandre Dumas|H. G. Wells
+2|Qui a écrit « Les Trois Mousquetaires » ?|Alexandre Dumas;Dumas|Victor Hugo|Jules Verne|Gustave Flaubert
+2|Quel dramaturge anglais a écrit « Roméo et Juliette » ?|William Shakespeare;Shakespeare|Charles Dickens|Oscar Wilde|Christopher Marlowe
+2|Comment appelle-t-on un mot de sens contraire à un autre ?|Un antonyme;antonyme;contraire|Un synonyme|Un homonyme|Un paronyme
+2|À quel temps est le verbe dans « je mangeais » ?|L'imparfait;imparfait|Le passé simple|Le futur|Le présent
+2|À quel temps est le verbe dans « nous chanterons » ?|Le futur simple;futur;futur simple|Le conditionnel|L'imparfait|Le passé composé
+2|Quel est le participe passé du verbe « prendre » ?|Pris;pris|Prendu|Prenu|Prit
+2|~Que signifie l'expression « poser un lapin » ?|Ne pas venir à un rendez-vous|Faire un cadeau|Raconter un mensonge|Partir très vite
+2|~Que signifie l'expression « tomber dans les pommes » ?|S'évanouir|Tomber amoureux|Faire une erreur|Avoir de la chance
+2|~Que signifie l'expression « avoir un poil dans la main » ?|Être paresseux|Être très fort|Être très malin|Être malade
+2|~Que signifie l'expression « avoir le cafard » ?|Être triste|Avoir peur|Avoir faim|Être en retard
+2|Quel poète grec a composé « L'Iliade » et « L'Odyssée » ?|Homère;Homere|Sophocle|Platon|Virgile
+2|Quel recueil de contes est raconté par Shéhérazade ?|Les Mille et Une Nuits;Mille et Une Nuits;Mille et une nuits|Les Contes de Perrault|Les Fables d'Ésope|Le Livre de la jungle
+2|Qui a écrit « Le Seigneur des anneaux » ?|J. R. R. Tolkien;Tolkien|J. K. Rowling|C. S. Lewis|George R. R. Martin
+2|Quelle romancière anglaise a créé le détective Hercule Poirot ?|Agatha Christie;Christie|Mary Higgins Clark|P. D. James|Dorothy L. Sayers
+2|Quel est le prix littéraire français le plus célèbre, décerné chaque automne ?|Le prix Goncourt;Goncourt|Le prix Nobel|Le Ballon d'or|Le prix Pulitzer
+2|Comment s'appelle le signe de ponctuation « ; » ?|Le point-virgule;point-virgule;point virgule|Les deux-points|La virgule|Les points de suspension
+2|Quelle est la nature du mot « rapidement » ?|Un adverbe;adverbe|Un adjectif|Un verbe|Un nom
+2|Comment appelle-t-on le mot qui remplace un nom, comme « il » ou « elle » ?|Un pronom;pronom|Un article|Un adverbe|Une préposition
+2|~Comment écrit-on le pluriel de « un bijou » ?|Des bijoux;bijoux|Des bijous|Des bijoues|Des bijouxs
+2|~Que signifie le préfixe « anti- » ?|Contre|Avant|Après|Avec
+2|Quelle langue est officielle à la fois au Canada et en Belgique ?|Le français;français|L'anglais|Le néerlandais|L'allemand
+2|Quelle est la langue maternelle la plus parlée au monde ?|Le chinois mandarin;mandarin;chinois|L'anglais|L'espagnol|L'hindi
+3|Quel poète a écrit « Les Fleurs du mal » ?|Charles Baudelaire;Baudelaire|Paul Verlaine|Arthur Rimbaud|Victor Hugo
+3|Quel écrivain espagnol a créé Don Quichotte ?|Miguel de Cervantès;Cervantès;Cervantes|Lope de Vega|Federico García Lorca|Gabriel García Márquez
+3|Comment appelle-t-on des mots qui se prononcent pareil mais s'écrivent différemment (ver, vert, verre) ?|Des homophones;homophones;homonymes;homonyme;homophone|Des synonymes|Des antonymes|Des paronymes
+3|Quel est le participe passé du verbe « naître » ?|Né;ne|Naît|Naissu|Nacquis
+3|Comment s'appelle la figure de style qui compare deux éléments avec « comme » ?|La comparaison;comparaison|La métaphore|L'hyperbole|La litote
+3|Comment appelle-t-on un poème de quatorze vers ?|Un sonnet;sonnet|Une ode|Un haïku|Une ballade
+3|Comment appelle-t-on un vers de douze syllabes ?|Un alexandrin;alexandrin|Un octosyllabe|Un décasyllabe|Un hexamètre
+3|~Que signifie l'expression « mettre la charrue avant les bœufs » ?|Faire les choses dans le mauvais ordre|Travailler très dur|Partir à la campagne|Être en retard
+3|~Quel adjectif est un synonyme de « rapide » ?|Véloce|Lent|Lourd|Paresseux
+3|Quel écrivain a écrit « L'Étranger » ?|Albert Camus;Camus|Jean-Paul Sartre|André Malraux|Marcel Proust
+3|Qui a écrit « Madame Bovary » ?|Gustave Flaubert;Flaubert|Émile Zola|Stendhal|Guy de Maupassant
+3|Qui a écrit « Germinal » ?|Émile Zola;Zola|Victor Hugo|Honoré de Balzac|Gustave Flaubert
+3|Quel philosophe des Lumières a écrit « Candide » ?|Voltaire|Rousseau|Diderot|Montesquieu
+3|Quel poète martiniquais a fondé la négritude avec Senghor ?|Aimé Césaire;Césaire;Cesaire|Édouard Glissant|Frantz Fanon|Patrick Chamoiseau
+3|Quel romancier russe a écrit « Guerre et Paix » ?|Léon Tolstoï;Tolstoï;Tolstoi|Fiodor Dostoïevski|Anton Tchekhov|Alexandre Pouchkine
+3|Quel héros de « L'Odyssée » met dix ans à rentrer à Ithaque ?|Ulysse;Odysseus|Achille|Hector|Énée
+3|Quel écrivain anglais a écrit « 1984 » ?|George Orwell;Orwell|Aldous Huxley|H. G. Wells|Ray Bradbury
+3|Qui a écrit « Le Livre de la jungle » ?|Rudyard Kipling;Kipling|Jack London|Mark Twain|Lewis Carroll
+3|Qui a écrit « Alice au pays des merveilles » ?|Lewis Carroll;Carroll|Charles Dickens|Roald Dahl|Rudyard Kipling
+3|Quel écrivain anglais a écrit « Oliver Twist » ?|Charles Dickens;Dickens|Thomas Hardy|Jane Austen|Oscar Wilde
+3|Quelle institution veille sur la langue française depuis 1635 ?|L'Académie française;Académie française;Academie francaise|L'Alliance française|La Sorbonne|Le Collège de France
+3|~Comment écrit-on le pluriel de « un festival » ?|Des festivals;festivals|Des festivaux|Des festivales|Des festivaus
+3|Quel alphabet sert à écrire le russe ?|L'alphabet cyrillique;cyrillique|L'alphabet latin|L'alphabet grec|L'alphabet arabe
+3|Quel écrivain guinéen a écrit « L'Enfant noir » ?|Camara Laye;Laye|Mongo Beti|Ferdinand Oyono|Tierno Monénembo
+3|Quelle bande dessinée raconte les aventures d'un cow-boy qui tire plus vite que son ombre ?|Lucky Luke|Tintin|Blueberry|Les Schtroumpfs
+4|Qui a écrit « À la recherche du temps perdu » ?|Marcel Proust;Proust|Gustave Flaubert|Émile Zola|André Gide
+4|Comment appelle-t-on l'exagération volontaire, comme « je meurs de faim » ?|L'hyperbole;hyperbole|La litote|L'euphémisme|La métonymie
+4|Combien de vers compte un haïku japonais ?|3;trois|4|5|14
+4|Qui a écrit le « Cahier d'un retour au pays natal » ?|Aimé Césaire;Césaire;Cesaire|Léopold Sédar Senghor|Léon-Gontran Damas|Frantz Fanon
+4|Quel psychiatre martiniquais a écrit « Peau noire, masques blancs » ?|Frantz Fanon;Fanon|Aimé Césaire|Patrick Chamoiseau|Édouard Glissant
+4|Quel écrivain camerounais a écrit « Une vie de boy » ?|Ferdinand Oyono;Oyono|Mongo Beti|Camara Laye|Calixthe Beyala
+4|Quel écrivain congolais a écrit « Verre cassé » ?|Alain Mabanckou;Mabanckou|Sony Labou Tansi|Emmanuel Dongala|Henri Lopes
+4|Quel écrivain russe a écrit « Crime et Châtiment » ?|Fiodor Dostoïevski;Dostoïevski;Dostoievski|Léon Tolstoï|Nicolas Gogol|Ivan Tourgueniev
+4|Quel écrivain colombien a écrit « Cent ans de solitude » ?|Gabriel García Márquez;García Márquez;Garcia Marquez|Jorge Luis Borges|Pablo Neruda|Mario Vargas Llosa
+4|Quel poète italien a écrit « La Divine Comédie » ?|Dante;Dante Alighieri|Pétrarque|Boccace|Virgile
+4|Qui a écrit « Robinson Crusoé » ?|Daniel Defoe;Defoe|Jonathan Swift|Robert Louis Stevenson|Jules Verne
+4|Qui a écrit « L'Île au trésor » ?|Robert Louis Stevenson;Stevenson|Daniel Defoe|Jules Verne|Mark Twain
+4|Quelle romancière anglaise a écrit « Orgueil et Préjugés » ?|Jane Austen;Austen|Charlotte Brontë|Virginia Woolf|Agatha Christie
+4|Quel cardinal a fondé l'Académie française ?|Le cardinal de Richelieu;Richelieu|Mazarin|Colbert|Fouquet
+4|Combien de membres compte l'Académie française ?|40;quarante|30|50|100
+4|Comment surnomme-t-on les membres de l'Académie française ?|Les Immortels;immortels|Les Sages|Les Mandarins|Les Lettrés
+4|Au passé simple, comment conjugue-t-on « être » à la troisième personne du singulier ?|Il fut;fut|Il était|Il sera|Il a été
+4|~Comment complète-t-on au subjonctif présent : « il faut que j'… (aller) » ?|aille;que j'aille|vais|alle|irai
+4|~Comment appelle-t-on l'étude de l'origine des mots ?|L'étymologie;étymologie;etymologie|L'entomologie|La philologie|La sémantique
+4|De quelle langue vient le mot « algèbre » ?|De l'arabe;arabe|Du grec|Du latin|Du persan
+4|Combien de langues officielles compte l'ONU ?|6;six|4|5|8
+4|Quelle langue sert de langue commune à des dizaines de millions de personnes au Nigeria et au Niger ?|Le haoussa;haoussa;hausa|Le swahili|Le zoulou|L'amharique
+4|Quelle est la principale langue de travail de l'État fédéral éthiopien ?|L'amharique;amharique|Le swahili|Le haoussa|Le zoulou
+4|Quel personnage de Molière est un avare célèbre ?|Harpagon|Tartuffe|Alceste|Scapin
+4|Comment appelle-t-on un texte qui raconte la vie d'une personne écrite par elle-même ?|Une autobiographie;autobiographie|Une biographie|Une épopée|Une fable
+5|Quel poète guyanais est le troisième fondateur de la négritude ?|Léon-Gontran Damas;Damas;Léon Gontran Damas|Aimé Césaire|Édouard Glissant|René Maran
+5|Quel écrivain a reçu en 1921 le premier prix Goncourt attribué à un auteur noir, pour « Batouala » ?|René Maran;Maran|Léon-Gontran Damas|Aimé Césaire|Mohamed Mbougar Sarr
+5|Quel écrivain camerounais a écrit « Le Pauvre Christ de Bomba » ?|Mongo Beti;Beti|Ferdinand Oyono|Ahmadou Kourouma|Sony Labou Tansi
+5|Quel écrivain congolais a écrit « La Vie et demie » ?|Sony Labou Tansi;Labou Tansi|Alain Mabanckou|Henri Lopes|Tchicaya U Tam'si
+5|Quelle écrivaine guadeloupéenne a écrit la saga « Ségou » ?|Maryse Condé;Condé;Conde|Simone Schwarz-Bart|Gisèle Pineau|Calixthe Beyala
+5|~Quelle langue n'est PAS une langue officielle de l'ONU ?|L'allemand|Le français|L'arabe|Le chinois
+5|Quel alphabet a été créé par Solomana Kanté en 1949 pour les langues mandingues ?|Le N'ko;Nko;N'ko|Le tifinagh|Le vaï|L'ajami
+5|Comment appelle-t-on l'écriture des langues africaines en caractères arabes, comme le wolofal ?|L'ajami;ajami;ajamiya|Le N'ko|Le tifinagh|Le guèze
+5|Quel alphabet sert à écrire les langues berbères ?|Le tifinagh;tifinagh;tifinar|Le N'ko|Le cyrillique|Le guèze
+5|Quel poète a écrit « Le Bateau ivre » à dix-sept ans ?|Arthur Rimbaud;Rimbaud|Paul Verlaine|Stéphane Mallarmé|Charles Baudelaire
+5|Quel écrivain a écrit « Les Fleurs bleues » et « Zazie dans le métro » ?|Raymond Queneau;Queneau|Georges Perec|Boris Vian|Jacques Prévert
+5|Quel écrivain a écrit un roman entier sans la lettre « e », « La Disparition » ?|Georges Perec;Perec|Raymond Queneau|Italo Calvino|Boris Vian
+5|Quel poète a écrit le recueil « Paroles » (1946), avec « Barbara » ?|Jacques Prévert;Prévert;Prevert|Paul Éluard|Louis Aragon|Guillaume Apollinaire
+5|Quel poète a écrit « Alcools », avec « Le Pont Mirabeau » ?|Guillaume Apollinaire;Apollinaire|Paul Verlaine|Paul Valéry|Jacques Prévert
+5|Comment appelle-t-on la figure de style qui atténue pour suggérer plus, comme « ce n'est pas mauvais » ?|La litote;litote|L'hyperbole|L'oxymore|L'anaphore
+5|Comment appelle-t-on l'association de deux mots contraires, comme « une obscure clarté » ?|Un oxymore;oxymore;oxymoron|Une litote|Une anaphore|Une métonymie
+5|Comment appelle-t-on la répétition d'un mot en début de vers ou de phrase ?|L'anaphore;anaphore|L'oxymore|L'ellipse|La périphrase
+5|Quel dramaturge irlandais a écrit « En attendant Godot » ?|Samuel Beckett;Beckett|Eugène Ionesco|Oscar Wilde|George Bernard Shaw
+5|Quel dramaturge a écrit « La Cantatrice chauve » ?|Eugène Ionesco;Ionesco|Samuel Beckett|Jean Genet|Jean Anouilh
+5|Quel auteur nigérian a écrit « L'Autre Moitié du soleil » ?|Chimamanda Ngozi Adichie;Adichie;Chimamanda Adichie|Chinua Achebe|Wole Soyinka|Ben Okri
+5|Quel écrivain kényan a écrit « Et le blé jaillira » et défend l'écriture en kikuyu ?|Ngũgĩ wa Thiong'o;Ngugi wa Thiong'o;Ngugi|Wole Soyinka|Chinua Achebe|Nuruddin Farah
+5|Quel écrivain tanzanien a reçu le prix Nobel de littérature en 2021 ?|Abdulrazak Gurnah;Gurnah|Ngũgĩ wa Thiong'o|Wole Soyinka|Nadine Gordimer
+5|Quel est le temps du verbe dans « que nous fussions » ?|Le subjonctif imparfait;subjonctif imparfait|Le passé simple|Le conditionnel passé|Le plus-que-parfait
+5|Quelle Sud-Africaine a reçu le prix Nobel de littérature en 1991 ?|Nadine Gordimer;Gordimer|Doris Lessing|Toni Morrison|Bessie Head

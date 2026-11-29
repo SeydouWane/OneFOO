@@ -1,0 +1,116 @@
+# Thème : Technologie & inventions
+1|Qui a déposé en 1876 le brevet du téléphone ?|Alexander Graham Bell;Graham Bell;Bell|Thomas Edison|Guglielmo Marconi|Samuel Morse
+1|Quel inventeur américain a commercialisé l'ampoule électrique à incandescence en 1879 ?|Thomas Edison;Edison|Nikola Tesla|Graham Bell|Benjamin Franklin
+1|Quelle entreprise fabrique l'iPhone ?|Apple|Samsung|Huawei|Nokia
+1|Quelle entreprise a créé le moteur de recherche le plus utilisé au monde ?|Google|Microsoft|Yahoo|Amazon
+1|Quelle application de messagerie au logo vert est très utilisée au Sénégal ?|WhatsApp;Whatsapp|Telegram|Signal|Messenger
+1|Qui a créé Facebook en 2004 ?|Mark Zuckerberg;Zuckerberg|Bill Gates|Steve Jobs|Elon Musk
+1|Comment appelle-t-on la petite mémoire portable qu'on branche sur un port USB ?|Une clé USB;clé USB;cle usb|Une disquette|Un CD|Une carte SIM
+1|Comment appelle-t-on un programme malveillant qui infecte les ordinateurs ?|Un virus;virus;virus informatique|Un pare-feu|Un navigateur|Un tableur
+1|Quel système d'exploitation de Google équipe la plupart des smartphones ?|Android|iOS|Windows|Symbian
+1|Quel système d'exploitation de Microsoft équipe de nombreux ordinateurs ?|Windows|macOS|Linux|Android
+1|~Que signifie le sigle « IA » ?|Intelligence artificielle|Internet avancé|Information automatique|Image animée
+1|Comment appelle-t-on l'énergie produite à partir du rayonnement du soleil ?|L'énergie solaire;solaire;énergie solaire|L'énergie éolienne|L'énergie nucléaire|L'énergie fossile
+1|Comment appelle-t-on l'énergie produite par le vent ?|L'énergie éolienne;éolienne;éolien;energie eolienne|L'énergie solaire|L'énergie hydraulique|L'énergie géothermique
+1|Quel appareil transforme la lumière du soleil en électricité ?|Le panneau solaire;panneau solaire;panneaux solaires;panneau photovoltaïque|L'éolienne|La batterie|L'alternateur
+1|Quel symbole sépare le nom et le domaine dans une adresse e-mail ?|L'arobase;arobase;arobas|Le dièse|L'esperluette|La barre oblique
+1|Quelle console de jeux vidéo est fabriquée par Sony ?|La PlayStation;PlayStation;PS5|La Xbox|La Switch|La Wii
+1|Quel plombier moustachu à casquette rouge est la mascotte de Nintendo ?|Mario;Super Mario|Luigi|Sonic|Pac-Man
+1|Quel Français a inventé une écriture en relief pour les aveugles ?|Louis Braille;Braille|Valentin Haüy|Louis Pasteur|Charles Barbier
+1|Quelle entreprise d'Elon Musk construit des fusées réutilisables ?|SpaceX|Tesla|Blue Origin|Boeing
+1|Quel appareil permet de voir les étoiles et les planètes en grand ?|Le télescope;télescope;telescope;lunette astronomique|Le microscope|Le périscope|Le stéthoscope
+1|Quel appareil permet d'observer les microbes, trop petits pour l'œil ?|Le microscope;microscope|Le télescope|Le périscope|La loupe
+1|Quelle invention chinoise a permis aux navigateurs de s'orienter grâce au nord magnétique ?|La boussole;boussole|Le sextant|Le télescope|L'astrolabe
+1|Comment appelle-t-on une erreur dans un programme informatique ?|Un bug;bug;bogue|Un virus|Un cookie|Un pixel
+1|Quel réseau mondial relie les ordinateurs et permet de consulter des sites ?|Internet;le web;web|L'intranet|Le Minitel|La radio
+2|Qui a cofondé Microsoft avec Paul Allen ?|Bill Gates;Gates|Steve Jobs|Mark Zuckerberg|Larry Page
+2|Qui a cofondé Apple avec Steve Wozniak ?|Steve Jobs;Jobs|Bill Gates|Tim Cook|Jeff Bezos
+2|Quels frères ont réalisé le premier vol motorisé en avion en 1903 ?|Les frères Wright;Wright;frères Wright|Les frères Lumière|Les frères Montgolfier|Les frères Renault
+2|Combien de bits compte un octet ?|8;huit|4|16|10
+2|Comment appelle-t-on le plus petit point d'une image numérique ?|Le pixel;pixel|L'octet|Le bit|Le mégapixel
+2|Comment appelle-t-on le logiciel qui sert à naviguer sur le web, comme Chrome ou Firefox ?|Un navigateur;navigateur;navigateur web;browser|Un tableur|Un système d'exploitation|Un antivirus
+2|Quel système d'exploitation équipe les iPhone ?|iOS|Android|Windows|HarmonyOS
+2|Quel service de paiement mobile sénégalais a un pingouin pour logo ?|Wave|Orange Money|Free Money|M-Pesa
+2|Quel assistant conversationnel d'intelligence artificielle OpenAI a-t-il lancé fin 2022 ?|ChatGPT;Chat GPT|Siri|Alexa|Cortana
+2|Quel assistant vocal équipe les iPhone ?|Siri|Alexa|Cortana|Bixby
+2|Qui a mis au point l'imprimerie à caractères mobiles en Europe vers 1450 ?|Johannes Gutenberg;Gutenberg|Léonard de Vinci|Thomas Edison|Benjamin Franklin
+2|Comment appelle-t-on la puce qui exécute les calculs d'un ordinateur ?|Le processeur;processeur;CPU;microprocesseur|La mémoire vive|Le disque dur|La carte son
+2|Quel système de numération n'utilise que 0 et 1 ?|Le binaire;binaire;système binaire|Le décimal|L'hexadécimal|Le système romain
+2|Comment s'appelle le premier satellite artificiel, lancé en 1957 ?|Spoutnik;Spoutnik 1;Sputnik|Apollo|Hubble|Vostok
+2|Quelle mission a posé les premiers hommes sur la Lune en 1969 ?|Apollo 11|Apollo 13|Gemini 4|Vostok 1
+2|~Que désigne la « 5G » ?|La cinquième génération de réseau mobile|Cinq gigaoctets de données|Un GPS en cinq dimensions|Une carte SIM de 5 grammes
+2|Quel train à grande vitesse français a été mis en service en 1981 ?|Le TGV;TGV;Train à grande vitesse|L'Eurostar|Le Thalys|Le Shinkansen
+2|Quel tunnel ferroviaire relie la France à l'Angleterre ?|Le tunnel sous la Manche;tunnel sous la Manche;Eurotunnel|Le tunnel du Mont-Blanc|Le tunnel du Saint-Gothard|Le tunnel du Fréjus
+2|Quel gratte-ciel de Dubaï est le plus haut du monde ?|Le Burj Khalifa;Burj Khalifa|L'Empire State Building|La Shanghai Tower|Les tours Petronas
+2|Quel métal léger et recyclable sert à fabriquer les canettes ?|L'aluminium;aluminium|Le fer|Le cuivre|Le plomb
+2|Quel métal rougeâtre, excellent conducteur, est utilisé dans les fils électriques ?|Le cuivre;cuivre|Le fer|L'or|Le zinc
+2|Quelle entreprise sud-coréenne fabrique les smartphones Galaxy ?|Samsung|LG|Huawei|Sony
+2|Quelle entreprise a été fondée par Jeff Bezos en 1994 ?|Amazon|eBay|Alibaba|Netflix
+2|Quel réseau social avait un oiseau bleu pour logo avant de devenir « X » ?|Twitter|Facebook|Instagram|Snapchat
+2|Quelle unité mesure la quantité de données numériques, valant 8 bits ?|L'octet;octet;byte|Le hertz|Le watt|Le pixel
+3|Quels frères ont fait voler la première montgolfière en 1783 ?|Les frères Montgolfier;Montgolfier|Les frères Wright|Les frères Lumière|Les frères Michelin
+3|Quel ingénieur écossais a perfectionné la machine à vapeur au XVIIIe siècle ?|James Watt;Watt|Denis Papin|George Stephenson|Isaac Newton
+3|Quel Allemand a construit en 1886 la première automobile à moteur à essence brevetée ?|Carl Benz;Benz;Karl Benz|Henry Ford|Ferdinand Porsche|Rudolf Diesel
+3|Quel industriel américain a lancé la production à la chaîne de la Ford T ?|Henry Ford;Ford|Carl Benz|Louis Renault|Enzo Ferrari
+3|Quel ingénieur allemand a inventé un moteur qui porte son nom en 1893 ?|Rudolf Diesel;Diesel|Nikolaus Otto|Carl Benz|Felix Wankel
+3|Quel ingénieur a promu le courant alternatif face à Edison ?|Nikola Tesla;Tesla|Thomas Edison|Michael Faraday|James Watt
+3|Quel scientifique britannique a inventé le World Wide Web en 1989 ?|Tim Berners-Lee;Berners-Lee;Tim Berners Lee|Vinton Cerf|Bill Gates|Alan Turing
+3|Quel mathématicien britannique, père de l'informatique, a aidé à décrypter Enigma ?|Alan Turing;Turing|Charles Babbage|John von Neumann|Claude Shannon
+3|Quel langage de programmation très populaire porte le nom d'un serpent ?|Python|Java|Ruby|Swift
+3|Comment appelle-t-on la mémoire de travail temporaire d'un ordinateur ?|La mémoire vive;mémoire vive;RAM|Le disque dur|La mémoire morte|La clé USB
+3|Comment s'appelle la station spatiale habitée en permanence depuis 2000 ?|La Station spatiale internationale;ISS;Station spatiale internationale|Mir|Skylab|Saliout
+3|Quel service kényan de paiement par téléphone, lancé en 2007, a révolutionné l'argent mobile ?|M-Pesa;Mpesa|Wave|Orange Money|MTN MoMo
+3|Quelle entreprise a créé l'assistant vocal Alexa ?|Amazon|Apple|Google|Microsoft
+3|~Que signifie le sigle « GPS » ?|Global Positioning System|General Phone Service|Grand Programme Spatial|Guide Pour Smartphones
+3|Qui a inventé la dynamite ?|Alfred Nobel;Nobel|Thomas Edison|Louis Pasteur|Antoine Lavoisier
+3|Comment appelle-t-on l'adresse d'une page web, comme « https://… » ?|Une URL;URL;adresse web|Un e-mail|Un mot de passe|Un octet
+3|Comment appelle-t-on un faux message qui imite une banque pour voler des codes ?|L'hameçonnage;hameçonnage;hameconnage;phishing|Le spam publicitaire|Le cookie|La mise à jour
+3|Quelle entreprise chinoise fabrique des smartphones et des équipements 5G ?|Huawei|Samsung|Sony|Nokia
+3|Quel jeu vidéo de construction en blocs est le plus vendu de l'histoire ?|Minecraft|Tetris|Fortnite|Roblox
+3|Comment appelle-t-on le stockage de fichiers sur des serveurs accessibles par Internet ?|Le cloud;cloud;nuage;informatique en nuage|Le disque dur|La clé USB|La disquette
+3|Comment appelle-t-on une monnaie numérique comme le bitcoin ?|Une cryptomonnaie;cryptomonnaie;crypto-monnaie;cryptomonnaies|Une monnaie fiduciaire|Un chèque|Une carte bancaire
+3|Comment s'appelle le premier satellite sénégalais, lancé en 2024 ?|GaindeSAT-1A;GaindeSat;GaindeSAT;GaindeSAT 1A|SenSat|Téranga-1|Baobab-1
+3|Quel appareil inventé par Laennec permet d'écouter le cœur ?|Le stéthoscope;stéthoscope;stethoscope|Le thermomètre|Le tensiomètre|L'électrocardiographe
+3|Combien de satellites minimum un récepteur GPS doit-il capter pour se situer en trois dimensions ?|4;quatre|2|3|10
+4|Quel Italien a reçu le prix Nobel de physique en 1909 pour la télégraphie sans fil ?|Guglielmo Marconi;Marconi|Nikola Tesla|Graham Bell|Thomas Edison
+4|Quel savant américain a inventé le paratonnerre ?|Benjamin Franklin;Franklin|Thomas Edison|Nikola Tesla|Alessandro Volta
+4|Quel physicien italien a inventé la pile électrique en 1800 ?|Alessandro Volta;Volta|Luigi Galvani|André-Marie Ampère|Guglielmo Marconi
+4|Quelle mathématicienne anglaise du XIXe siècle est considérée comme la première programmeuse ?|Ada Lovelace;Lovelace|Marie Curie|Grace Hopper|Hedy Lamarr
+4|Quel inventeur a mis au point le phonographe en 1877 ?|Thomas Edison;Edison|Emile Berliner|Graham Bell|Guglielmo Marconi
+4|Qui a découvert les rayons X en 1895 ?|Wilhelm Röntgen;Röntgen;Rontgen;Roentgen|Marie Curie|Henri Becquerel|Max Planck
+4|Quel peuple de Mésopotamie a inventé l'écriture cunéiforme ?|Les Sumériens;Sumériens;Sumer|Les Égyptiens|Les Chinois|Les Grecs
+4|Quel train à grande vitesse japonais est surnommé le « train-balle » ?|Le Shinkansen;Shinkansen|Le Maglev|Le TGV|L'Eurostar
+4|Quelle entreprise chinoise de commerce en ligne a été fondée par Jack Ma ?|Alibaba|Tencent|Baidu|Huawei
+4|Quelle ville nouvelle accueille la Cité du savoir et un parc technologique au Sénégal ?|Diamniadio|Touba|Mbour|Thiès
+4|Quel physicien britannique a découvert l'induction électromagnétique en 1831 ?|Michael Faraday;Faraday|James Maxwell|Isaac Newton|James Watt
+4|Quel inventeur américain a créé le code de télégraphie fait de points et de traits ?|Samuel Morse;Morse|Graham Bell|Thomas Edison|Charles Wheatstone
+4|Quelle entreprise a créé le système d'exploitation Windows ?|Microsoft|Apple|IBM|Intel
+4|Quelle entreprise américaine fabrique la majorité des puces graphiques pour l'intelligence artificielle ?|Nvidia|Intel|Samsung|Qualcomm
+4|Comment s'appelle le réseau de satellites internet d'Elon Musk ?|Starlink|OneWeb|Kuiper|Iridium
+4|Quel type d'énergie est produit par la fission de noyaux d'uranium ?|L'énergie nucléaire;nucléaire;energie nucleaire|L'énergie solaire|L'énergie géothermique|L'énergie marémotrice
+4|Quel barrage chinois est la plus grande centrale hydroélectrique du monde ?|Le barrage des Trois-Gorges;Trois-Gorges;Trois Gorges|Le barrage d'Itaipu|Le barrage d'Assouan|Le barrage Hoover
+4|Comment s'appelle la technologie de communication sans fil à courte portée pour les écouteurs ?|Le Bluetooth;Bluetooth|Le Wi-Fi|La 4G|Le NFC
+4|Que signifie le sigle « USB » ?|Universal Serial Bus|Unité de stockage binaire|Usage simple et branché|Universal Storage Box
+5|Quel ingénieur anglais a construit la célèbre locomotive « Rocket » en 1829 ?|George Stephenson;Stephenson;Robert Stephenson|James Watt|Richard Trevithick|Isambard Brunel
+5|Qui a réalisé la première photographie connue, vers 1826 ?|Nicéphore Niépce;Niépce;Niepce|Louis Daguerre|Les frères Lumière|George Eastman
+5|Quel réseau social chinois de vidéos courtes est l'équivalent de TikTok en Chine ?|Douyin|WeChat|Weibo|Kuaishou
+5|Sous quel pseudonyme se cache le créateur du bitcoin ?|Satoshi Nakamoto;Nakamoto;Satoshi|Vitalik Buterin|Hal Finney|Nick Szabo
+5|Quel pays africain est surnommé la « Silicon Savannah » pour ses jeunes pousses technologiques ?|Le Kenya;Kenya|Le Nigeria|Le Rwanda|L'Afrique du Sud
+5|~Quelles sont les quatre grandes inventions de la Chine ancienne ?|Le papier, la boussole, la poudre et l'imprimerie|La roue, l'écriture, le feu et l'arc|Le verre, l'acier, le béton et le plastique|Le téléphone, la radio, la télévision et le cinéma
+5|Quel Britannique a construit au XIXe siècle la « machine analytique », ancêtre de l'ordinateur ?|Charles Babbage;Babbage|Alan Turing|Ada Lovelace|John von Neumann
+5|Quel premier ordinateur électronique généraliste a été mis en service en 1945 aux États-Unis ?|L'ENIAC;ENIAC|L'IBM PC|Le Colossus|Le Macintosh
+5|Quelle loi prévoit le doublement du nombre de transistors des puces environ tous les deux ans ?|La loi de Moore;Moore;loi de Moore|La loi d'Ohm|La loi de Murphy|La loi de Newton
+5|Quel ingénieur a inventé le premier téléphone portable chez Motorola en 1973 ?|Martin Cooper;Cooper|Steve Jobs|Graham Bell|Nikola Tesla
+5|Quel inventeur hongrois a créé un célèbre casse-tête cubique en 1974 ?|Ernő Rubik;Rubik;Erno Rubik|Nikola Tesla|Charles Babbage|Gustave Eiffel
+5|Quel ingénieur français a construit la célèbre tour parisienne de 1889 ?|Gustave Eiffel;Eiffel|Auguste Bartholdi|Haussmann|Le Corbusier
+5|Quel inventeur français a breveté en 1891 le pneu démontable pour vélo ?|Michelin;les frères Michelin;Édouard Michelin|John Dunlop|Charles Goodyear|Louis Renault
+5|Quel Écossais a breveté le premier pneumatique gonflable pour vélo en 1888 ?|John Boyd Dunlop;Dunlop|Édouard Michelin|Charles Goodyear|Robert Thomson
+5|Quel composant électronique inventé en 1947 a remplacé les tubes à vide ?|Le transistor;transistor|Le condensateur|La résistance|La diode électroluminescente
+5|Quelle entreprise taïwanaise fabrique la plupart des puces électroniques avancées du monde ?|TSMC|Foxconn|Acer|Asus
+5|Comment appelle-t-on l'adresse numérique qui identifie un appareil sur un réseau ?|L'adresse IP;adresse IP;IP|L'adresse MAC|L'URL|Le DNS
+5|Quel format de fichier compresse la musique et a été popularisé dans les années 1990 ?|Le MP3;MP3|Le JPEG|Le PDF|Le GIF
+5|Quel ingénieur américain a envoyé le premier e-mail entre deux ordinateurs en 1971 ?|Ray Tomlinson;Tomlinson|Tim Berners-Lee|Vinton Cerf|Bill Gates
+5|Quel réseau ancêtre d'Internet a été créé en 1969 aux États-Unis ?|Arpanet;ARPANET|Minitel|Usenet|Bitnet
+5|Combien de temps la Station spatiale internationale met-elle environ pour faire le tour de la Terre ?|90 minutes;90 min;1 h 30;une heure et demie|24 heures|12 heures|10 minutes
+5|Quel nom porte la fusée géante de SpaceX conçue pour aller vers Mars ?|Starship|Falcon 9|Saturn V|Ariane 6
+5|Quelle fusée européenne a effectué son premier vol en juillet 2024 ?|Ariane 6|Ariane 5|Vega|Soyouz

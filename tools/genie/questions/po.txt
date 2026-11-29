@@ -1,0 +1,118 @@
+# Thème : Politique & institutions (vie publique, organisations internationales, idées politiques)
+1|Comment appelle-t-on le chef de l'État dans une république ?|Le président;président;président de la République|Le roi|L'empereur|Le pharaon
+1|Comment appelle-t-on le fait de choisir ses représentants par un vote ?|Une élection;élection;élections;vote|Un recensement|Un procès|Un concours
+1|Quel âge faut-il avoir pour voter au Sénégal ?|18 ans;18|16 ans|21 ans|25 ans
+1|Quelle organisation rassemble presque tous les pays du monde ?|L'ONU;ONU;Nations unies;Organisation des Nations unies|L'OTAN|L'Union africaine|L'OPEP
+1|Dans quelle ville se trouve le siège de l'ONU ?|New York|Genève|Paris|Washington
+1|Comment s'appelle le texte fondamental qui organise un État ?|La Constitution;Constitution|Le Code pénal|Le budget|Le décret
+1|Comment appelle-t-on un régime où le pouvoir est détenu par un roi ?|La monarchie;monarchie;royauté|La république|La démocratie|L'anarchie
+1|Quelle institution vote les lois au Sénégal ?|L'Assemblée nationale;Assemblée nationale;Parlement|Le Conseil constitutionnel|La Cour suprême|Le gouvernement
+1|Qui dirige une commune ?|Le maire;maire|Le préfet|Le gouverneur|Le député
+1|Comment appelle-t-on un élu de l'Assemblée nationale ?|Un député;député;depute|Un sénateur|Un maire|Un ministre
+1|Qui dirige le gouvernement au Sénégal, sous l'autorité du président ?|Le Premier ministre;Premier ministre|Le président de l'Assemblée|Le gouverneur de Dakar|Le maire de Dakar
+1|De quelle couleur est le casque des soldats de la paix de l'ONU ?|Bleu;bleu;casques bleus|Vert|Blanc|Rouge
+1|Quelle organisation humanitaire a pour emblème une croix rouge sur fond blanc ?|La Croix-Rouge;Croix-Rouge;Croix Rouge;CICR|Médecins sans frontières|L'UNICEF|Amnesty International
+1|Quelle agence de l'ONU s'occupe des enfants ?|L'UNICEF;UNICEF|L'UNESCO|L'OMS|La FAO
+1|Quelle agence de l'ONU s'occupe de la santé dans le monde ?|L'OMS;OMS;Organisation mondiale de la santé|L'UNICEF|L'UNESCO|La FAO
+1|Quelle agence de l'ONU s'occupe de l'éducation, de la science et de la culture ?|L'UNESCO;UNESCO|L'OMS|Le FMI|L'OIT
+1|Quelle monnaie commune utilisent de nombreux pays de l'Union européenne ?|L'euro;euro|Le dollar|La livre sterling|Le franc suisse
+1|Combien d'États forment les États-Unis d'Amérique ?|50;cinquante|48|51|52
+1|Dans quel bâtiment réside le président des États-Unis ?|La Maison-Blanche;Maison-Blanche;Maison Blanche;White House|Le Capitole|Le Pentagone|Le Kremlin
+1|Comment appelle-t-on la prise du pouvoir par la force ?|Un coup d'État;coup d'État;coup d'etat;putsch|Une élection|Un référendum|Une motion de censure
+1|Quel prix récompense chaque année des personnes œuvrant pour la paix ?|Le prix Nobel de la paix;Nobel de la paix;Nobel|Le prix Goncourt|Le Ballon d'or|Le prix Pulitzer
+1|Quelle organisation a précédé l'Union africaine ?|L'OUA;OUA;Organisation de l'unité africaine|La CEDEAO|La Ligue arabe|Le Commonwealth
+1|En quelle année le Sénégal a-t-il connu sa première alternance, avec l'élection d'Abdoulaye Wade ?|2000|1993|2012|1988
+1|Quel candidat a remporté l'élection présidentielle américaine de 2024 ?|Donald Trump;Trump|Kamala Harris|Joe Biden|Ron DeSantis
+2|~Que signifie le mot « démocratie », d'origine grecque ?|Le pouvoir du peuple|Le pouvoir d'un seul|Le pouvoir des riches|Le pouvoir des prêtres
+2|Dans quelle ville siège la Commission européenne ?|Bruxelles|Strasbourg|Paris|Berlin
+2|Comment s'appelle la résidence officielle du président de la République française ?|Le palais de l'Élysée;Élysée;Elysee|Matignon|Le Louvre|Versailles
+2|Quel bâtiment de Moscou est le siège du pouvoir russe ?|Le Kremlin;Kremlin|La Maison-Blanche|L'Élysée|La Cité interdite
+2|Combien de membres permanents compte le Conseil de sécurité de l'ONU ?|5;cinq|7|10|15
+2|Quel droit permet à un membre permanent de bloquer une décision du Conseil de sécurité ?|Le droit de veto;veto;véto|Le droit d'asile|Le droit de grâce|Le droit de vote
+2|Comment appelle-t-on un vote où les citoyens répondent par oui ou par non à une question ?|Le référendum;référendum;referendum|L'élection législative|Le recensement|La primaire
+2|Quel pays a quitté l'Union européenne en 2020 ?|Le Royaume-Uni;Royaume-Uni;Angleterre;Grande-Bretagne|La Grèce|La Suisse|La Norvège
+2|Quelle alliance militaire a été créée en 1949 autour des États-Unis ?|L'OTAN;OTAN;NATO|Le pacte de Varsovie|L'ONU|L'ASEAN
+2|Quelle organisation regroupe des pays exportateurs de pétrole ?|L'OPEP;OPEP;OPEC|L'OMC|L'OTAN|L'OCDE
+2|Quelle organisation rassemble les États et gouvernements ayant le français en partage ?|L'Organisation internationale de la Francophonie;OIF;Francophonie|Le Commonwealth|L'Union latine|La Ligue arabe
+2|Comment s'appelle le parlement des États-Unis ?|Le Congrès;Congrès;Congres|La Douma|La Chambre des communes|La Diète
+2|~Quels sont les deux grands partis politiques des États-Unis ?|Démocrate et républicain|Travailliste et conservateur|Libéral et socialiste|Vert et populaire
+2|Combien d'années dure un mandat présidentiel aux États-Unis ?|4 ans;4;quatre ans|5 ans|6 ans|7 ans
+2|Comment appelle-t-on le principe de séparation entre l'État et les religions ?|La laïcité;laïcité;laicite|La théocratie|La monarchie|Le fédéralisme
+2|~Que signifie le sigle TVA ?|Taxe sur la valeur ajoutée|Taxe sur les ventes annuelles|Tarif de vente agréé|Taux variable appliqué
+2|Quel président sénégalais a été secrétaire général de la Francophonie de 2003 à 2014 ?|Abdou Diouf;Diouf|Léopold Sédar Senghor|Abdoulaye Wade|Macky Sall
+2|Quelle femme a été la première à diriger le gouvernement du Royaume-Uni ?|Margaret Thatcher;Thatcher|Theresa May|Liz Truss|Elizabeth II
+2|Quelle chancelière a dirigé l'Allemagne de 2005 à 2021 ?|Angela Merkel;Merkel|Ursula von der Leyen|Olaf Scholz|Helmut Kohl
+2|Quelle militante pakistanaise est la plus jeune lauréate du prix Nobel de la paix ?|Malala Yousafzai;Malala;Malala Yousafzaï|Greta Thunberg|Benazir Bhutto|Mère Teresa
+2|Quel Portugais est secrétaire général de l'ONU depuis 2017 ?|António Guterres;Guterres;Antonio Guterres|Ban Ki-moon|Kofi Annan|José Manuel Barroso
+2|Comment s'appelle le parti politique d'Ousmane Sonko ?|Pastef|L'APR|Le PDS|Rewmi
+3|~Lequel de ces pays n'est PAS membre permanent du Conseil de sécurité ?|L'Allemagne|La Chine|La France|La Russie
+3|Combien de pays compte l'Union européenne depuis 2020 ?|27|25|28|30
+3|Quelle alliance militaire regroupait l'URSS et ses alliés d'Europe de l'Est ?|Le pacte de Varsovie;pacte de Varsovie;Varsovie|L'OTAN|Le Commonwealth|Le Comecon
+3|Comment appelle-t-on le groupe des sept grandes puissances industrielles ?|Le G7;G7|Le G20|L'OCDE|Les BRICS
+3|Quel groupe rassemble à l'origine le Brésil, la Russie, l'Inde, la Chine et l'Afrique du Sud ?|Les BRICS;BRICS|Le G7|L'OPEP|Le Mercosur
+3|Quelle institution internationale prête de l'argent aux États en crise financière ?|Le FMI;FMI;Fonds monétaire international|L'OMC|L'UNESCO|La FAO
+3|Quelle organisation internationale fixe les règles du commerce mondial ?|L'OMC;OMC;Organisation mondiale du commerce|Le FMI|L'UNICEF|L'OCDE
+3|Quelle juridiction de La Haye juge les auteurs de génocides et de crimes contre l'humanité ?|La Cour pénale internationale;CPI;Cour pénale internationale|La Cour internationale de justice|La Cour européenne des droits de l'homme|Le Conseil de sécurité
+3|Dans quelle ville siège la Cour pénale internationale ?|La Haye;Haye|Genève|New York|Bruxelles
+3|Quel philosophe a théorisé la séparation des pouvoirs dans « De l'esprit des lois » ?|Montesquieu|Voltaire|Rousseau|Diderot
+3|Quel philosophe a écrit « Du contrat social » ?|Jean-Jacques Rousseau;Rousseau|Voltaire|Montesquieu|John Locke
+3|Quel philosophe allemand a écrit « Le Capital » ?|Karl Marx;Marx|Friedrich Engels|Hegel|Nietzsche
+3|Comment appelle-t-on un État formé d'États fédérés, comme le Nigeria ?|Un État fédéral;fédéral;fédération;État fédéral|Un État unitaire|Une monarchie absolue|Une cité-État
+3|Quel régime politique a le Royaume-Uni ?|Une monarchie constitutionnelle;monarchie constitutionnelle;monarchie parlementaire;monarchie|Une république|Une dictature|Une théocratie
+3|Comment appelle-t-on les taxes prélevées sur les produits importés ?|Les droits de douane;droits de douane;douane|La TVA|L'impôt sur le revenu|La taxe foncière
+3|Quelle union monétaire ouest-africaine utilise le franc CFA ?|L'UEMOA;UEMOA|La CEDEAO|La CEMAC|La SADC
+3|Quelle institution vérifie que les lois respectent la Constitution au Sénégal ?|Le Conseil constitutionnel;Conseil constitutionnel|La Cour des comptes|Le Conseil d'État|La CENA
+3|Quelle Allemande préside la Commission européenne depuis 2019 ?|Ursula von der Leyen;von der Leyen|Angela Merkel|Christine Lagarde|Roberta Metsola
+3|Quel parti politique a été fondé par Abdoulaye Wade en 1974 ?|Le Parti démocratique sénégalais;PDS;Parti démocratique sénégalais|L'APR|Le Parti socialiste|Pastef
+3|Quel est le nom du parti fondé par Macky Sall en 2008 ?|L'Alliance pour la République;APR;Alliance pour la République|Le PDS|Le Parti socialiste|Rewmi
+3|Quel est le nom de la chambre haute du Parlement français ?|Le Sénat;Sénat;Senat|L'Assemblée nationale|Le Conseil d'État|La Cour des comptes
+3|Quel Ghanéen a été secrétaire général de l'ONU de 1997 à 2006 ?|Kofi Annan;Annan|Boutros Boutros-Ghali|Kwame Nkrumah|John Kufuor
+3|Quel président américain a reçu le prix Nobel de la paix en 2009 ?|Barack Obama;Obama|Martin Luther King|Colin Powell|Jimmy Carter
+4|Comment s'appelle la chambre basse du Parlement britannique ?|La Chambre des communes;Chambre des communes;Communes|La Chambre des lords|Le Sénat|Le Bundestag
+4|Comment s'appelle le parlement fédéral allemand ?|Le Bundestag;Bundestag|La Douma|La Knesset|Le Congrès
+4|Comment s'appelle la chambre basse du parlement russe ?|La Douma;Douma|Le Bundestag|La Knesset|Les Cortes
+4|Quel penseur florentin a écrit « Le Prince » ?|Nicolas Machiavel;Machiavel;Machiavelli|Dante|Érasme|Thomas More
+4|Comment appelle-t-on un régime où le pouvoir est exercé au nom de la religion par le clergé ?|Une théocratie;théocratie;theocratie|Une démocratie|Une ploutocratie|Une oligarchie
+4|Comment appelle-t-on le pouvoir exercé par un petit groupe de personnes ?|Une oligarchie;oligarchie|Une démocratie|Une monarchie|Une anarchie
+4|Comment appelle-t-on le transfert de compétences de l'État vers les collectivités locales ?|La décentralisation;décentralisation;decentralisation|La centralisation|La nationalisation|La privatisation
+4|Quelle zone de libre-échange à l'échelle de l'Afrique est entrée en vigueur en 2019 ?|La ZLECAf;ZLECAf;ZLECA;Zone de libre-échange continentale africaine|La CEDEAO|La SADC|Le NEPAD
+4|Comment s'appelle la future monnaie commune projetée par la CEDEAO ?|L'eco;eco;éco|L'afro|Le dinar|Le kola
+4|Dans quelle ville se trouve le siège de la Commission de l'UEMOA ?|Ouagadougou;Ouaga|Dakar|Abidjan|Bamako
+4|Combien d'États membres compte l'Union africaine ?|55|54|50|60
+4|Quel Sénégalais a dirigé l'UNESCO de 1974 à 1987 ?|Amadou-Mahtar M'Bow;Amadou Mahtar Mbow;Mahtar Mbow;M'Bow;Mbow|Abdou Diouf|Jacques Diouf|Kofi Annan
+4|Dans quelle ville est remis le prix Nobel de la paix ?|Oslo|Stockholm|Genève|Copenhague
+4|Quel Sud-Coréen a été secrétaire général de l'ONU de 2007 à 2016 ?|Ban Ki-moon;Ban Ki moon|Kofi Annan|António Guterres|Boutros Boutros-Ghali
+4|Quelle Indienne a été Première ministre de 1966 à 1977, puis de 1980 à 1984 ?|Indira Gandhi;Indira|Sonia Gandhi|Pratibha Patil|Benazir Bhutto
+4|Comment appelle-t-on le vote par lequel les députés peuvent renverser le gouvernement ?|La motion de censure;motion de censure;censure|Le référendum|Le décret|La dissolution
+4|Comment appelle-t-on la décision du président de renvoyer les députés devant les électeurs ?|La dissolution;dissolution|La motion de censure|La promulgation|L'amnistie
+4|Quelle institution contrôle la gestion de l'argent public au Sénégal ?|La Cour des comptes;Cour des comptes|Le Conseil constitutionnel|La CENA|Le Conseil économique
+4|Quel président sénégalais a instauré le multipartisme intégral en 1981 ?|Abdou Diouf;Diouf|Léopold Sédar Senghor|Abdoulaye Wade|Macky Sall
+4|Quel parti politique est issu de l'Union progressiste sénégalaise de Senghor ?|Le Parti socialiste;PS;Parti socialiste|Le PDS|L'APR|Pastef
+4|Quel mouvement citoyen a été lancé en 2011 à Dakar par des rappeurs et des journalistes ?|Y'en a marre;Yen a marre;Y en a marre|Le Balai citoyen|Filimbi|Lucha
+4|Quelle juridiction de l'ONU règle les différends entre États, à La Haye ?|La Cour internationale de justice;CIJ;Cour internationale de justice|La Cour pénale internationale|Le Conseil de sécurité|La Cour européenne des droits de l'homme
+4|Quelle organisation regroupe les anciennes colonies britanniques ?|Le Commonwealth;Commonwealth|La Francophonie|L'OTAN|La Ligue arabe
+4|Dans quelle ville se trouve le siège de la Ligue arabe ?|Le Caire;Caire|Riyad|Beyrouth|Damas
+5|Comment s'appelle le parlement israélien ?|La Knesset;Knesset|La Douma|Le Bundestag|Le Majlis
+5|Quel Sénégalais a dirigé la FAO de 1994 à 2011 ?|Jacques Diouf|Amadou-Mahtar M'Bow|Abdou Diouf|Makhtar Diop
+5|Dans quelle ville se trouve le siège de la FAO ?|Rome|Genève|New York|Nairobi
+5|Dans quelle ville siège le Programme des Nations unies pour l'environnement ?|Nairobi|Genève|Addis-Abeba|Dakar
+5|Qui fut le premier secrétaire général de l'ONU ?|Trygve Lie;Lie|Dag Hammarskjöld|U Thant|Kurt Waldheim
+5|Quelle Pakistanaise fut en 1988 la première femme à diriger un pays à majorité musulmane ?|Benazir Bhutto;Bhutto|Malala Yousafzai|Indira Gandhi|Sheikh Hasina
+5|Comment appelle-t-on l'acte par lequel le chef de l'État rend une loi applicable ?|La promulgation;promulgation|La dissolution|La ratification|L'abrogation
+5|Comment appelle-t-on la suppression d'une loi ?|L'abrogation;abrogation|La promulgation|La ratification|La dissolution
+5|Comment appelle-t-on l'effacement de condamnations par une loi votée au Parlement ?|L'amnistie;amnistie|La grâce|L'abrogation|La prescription
+5|Quel droit permet au président de réduire ou de supprimer la peine d'un condamné ?|Le droit de grâce;droit de grâce;grâce|L'amnistie|Le veto|La prescription
+5|Combien de membres compte le Conseil constitutionnel du Sénégal ?|7;sept|5|9|11
+5|~Que signifie le sigle CENA, l'organe de contrôle des élections au Sénégal ?|Commission électorale nationale autonome|Conseil des élections nationales africaines|Centre électoral national d'archives|Comité d'éthique nationale et administrative
+5|Quel Suédois, secrétaire général de l'ONU, est mort dans un accident d'avion en 1961 en Rhodésie du Nord ?|Dag Hammarskjöld;Hammarskjöld;Hammarskjold|Trygve Lie|U Thant|Kurt Waldheim
+5|Quelle organisation régionale regroupe les pays d'Afrique australe ?|La SADC;SADC|La CEDEAO|La CEMAC|L'IGAD
+5|Quelle organisation régionale regroupe les pays de la Corne de l'Afrique ?|L'IGAD;IGAD|La SADC|La CEDEAO|La CEEAC
+5|Quel traité de 1957 a fondé la Communauté économique européenne ?|Le traité de Rome;traité de Rome;Rome|Le traité de Maastricht|Le traité de Lisbonne|Le traité de Versailles
+5|Quel traité de 1992 a créé l'Union européenne ?|Le traité de Maastricht;Maastricht|Le traité de Rome|Le traité de Lisbonne|Le traité de Nice
+5|Quel philosophe anglais a écrit le « Léviathan » en 1651 ?|Thomas Hobbes;Hobbes|John Locke|David Hume|Jeremy Bentham
+5|Comment appelle-t-on un système où le chef du gouvernement est responsable devant le Parlement ?|Un régime parlementaire;régime parlementaire;parlementaire|Un régime présidentiel|Une monarchie absolue|Une dictature militaire
+5|Quel accord international de 2015 vise à limiter le réchauffement climatique ?|L'accord de Paris;accord de Paris;Paris|Le protocole de Kyoto|Le protocole de Montréal|L'accord de Doha
+5|Quel protocole de 1997 a fixé les premiers objectifs de réduction des gaz à effet de serre ?|Le protocole de Kyoto;Kyoto|L'accord de Paris|Le protocole de Montréal|La convention de Rio
+5|Quelle ville a accueilli le Sommet de la Terre de 1992 ?|Rio de Janeiro;Rio|Kyoto|Paris|Johannesburg
+5|Quel président a fondé le Mouvement des non-alignés avec Nehru, Nasser et Sukarno ?|Josip Broz Tito;Tito|Fidel Castro|Kwame Nkrumah|Hô Chi Minh
+5|Quel président égyptien a nationalisé le canal de Suez en 1956 ?|Gamal Abdel Nasser;Nasser|Anouar el-Sadate|Hosni Moubarak|Mohammed Naguib

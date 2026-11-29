@@ -1,0 +1,127 @@
+# Thème : Histoire
+1|Quel navigateur a atteint l'Amérique en 1492 ?|Christophe Colomb;Colomb|Vasco de Gama|Magellan|Marco Polo
+1|Quel empereur français a été vaincu à Waterloo ?|Napoléon Ier;Napoléon;Napoleon;Napoléon Bonaparte;Bonaparte|Louis XIV|Charlemagne|Louis XVI
+1|En quelle année a commencé la Première Guerre mondiale ?|1914|1918|1939|1870
+1|En quelle année s'est terminée la Seconde Guerre mondiale ?|1945|1944|1918|1950
+1|Quel peuple a construit les pyramides de Gizeh ?|Les Égyptiens;Égyptiens;anciens Égyptiens|Les Romains|Les Grecs|Les Mayas
+1|Qui fut le premier homme à marcher sur la Lune ?|Neil Armstrong;Armstrong|Youri Gagarine|Buzz Aldrin|John Glenn
+1|Quel mur, symbole de la guerre froide, est tombé en 1989 ?|Le mur de Berlin;mur de Berlin;Berlin|La Grande Muraille|Le mur d'Hadrien|Le mur des Lamentations
+1|Dans quel pays se trouve la Grande Muraille ?|La Chine;Chine|Le Japon|L'Inde|La Mongolie
+1|Quel pasteur américain a prononcé le discours « I have a dream » ?|Martin Luther King;Luther King;MLK|Malcolm X|Barack Obama|Jesse Jackson
+1|Quelle ville romaine a été ensevelie par le Vésuve en l'an 79 ?|Pompéi;Pompei|Rome|Athènes|Carthage
+1|Quel cosmonaute soviétique a été le premier homme dans l'espace en 1961 ?|Youri Gagarine;Gagarine;Yuri Gagarin|Neil Armstrong|Alexeï Leonov|John Glenn
+1|Quel pays a offert la statue de la Liberté aux États-Unis ?|La France;France|Le Royaume-Uni|L'Espagne|L'Italie
+1|Quel paquebot a coulé en 1912 après avoir heurté un iceberg ?|Le Titanic;Titanic|Le Lusitania|Le Queen Mary|Le Bismarck
+1|Qui a été élu en 2008 premier président noir des États-Unis ?|Barack Obama;Obama|Joe Biden|Colin Powell|Bill Clinton
+1|Comment appelle-t-on les guerriers et navigateurs scandinaves du Moyen Âge ?|Les Vikings;Vikings|Les Samouraïs|Les Mongols|Les Huns
+1|Comment appelle-t-on les guerriers du Japon féodal ?|Les samouraïs;samouraïs;samourais;samurai|Les Vikings|Les chevaliers|Les Spartiates
+1|Quel événement a commencé en France par la prise de la Bastille ?|La Révolution française;Révolution française;Révolution|La Commune|La guerre de Cent Ans|La Renaissance
+1|Quelle reine d'Égypte a été l'alliée de Jules César puis de Marc Antoine ?|Cléopâtre;Cleopatre;Cléopâtre VII|Néfertiti|Hatchepsout|Néfertari
+1|Quelle civilisation a bâti le Colisée ?|Les Romains;Romains|Les Grecs|Les Égyptiens|Les Perses
+1|Quelle jeune femme a mené les armées françaises pendant la guerre de Cent Ans ?|Jeanne d'Arc|Marie-Antoinette|Catherine de Médicis|Marie Curie
+1|Quelle organisation internationale a été créée en 1945 pour maintenir la paix ?|L'ONU;ONU;Organisation des Nations unies;Nations unies|L'OTAN|L'Union européenne|La Société des Nations
+1|Qui dirigeait l'Allemagne nazie ?|Adolf Hitler;Hitler|Benito Mussolini|Joseph Staline|Otto von Bismarck
+1|Quel avocat indien a mené l'Inde vers l'indépendance par la non-violence ?|Gandhi;Mahatma Gandhi;Mohandas Gandhi|Jawaharlal Nehru|Mère Teresa|Le dalaï-lama
+1|Quel Premier ministre britannique a dirigé son pays pendant la Seconde Guerre mondiale ?|Winston Churchill;Churchill|Neville Chamberlain|Clement Attlee|Margaret Thatcher
+2|En quelle année a eu lieu la prise de la Bastille ?|1789|1792|1776|1815
+2|Quel roi de France était surnommé le « Roi-Soleil » ?|Louis XIV;Louis 14|Louis XVI|François Ier|Henri IV
+2|Quelle reine de France a été guillotinée en 1793 ?|Marie-Antoinette;Marie Antoinette|Catherine de Médicis|Anne d'Autriche|Joséphine de Beauharnais
+2|Quel empire était dirigé par Gengis Khan ?|L'Empire mongol;Empire mongol;Mongols;mongol|L'Empire ottoman|L'Empire perse|L'Empire byzantin
+2|Quel roi de Macédoine a conquis un empire allant jusqu'à l'Inde ?|Alexandre le Grand;Alexandre|Jules César|Hannibal|Darius
+2|Quel général carthaginois a traversé les Alpes avec des éléphants ?|Hannibal;Hannibal Barca|Scipion|Jules César|Hamilcar
+2|Quelle guerre a opposé le Nord et le Sud des États-Unis de 1861 à 1865 ?|La guerre de Sécession;Sécession;guerre de Secession|La guerre d'indépendance|La guerre de Cent Ans|La guerre du Viêt Nam
+2|Quel président américain a aboli l'esclavage pendant la guerre de Sécession ?|Abraham Lincoln;Lincoln|George Washington|Thomas Jefferson|Theodore Roosevelt
+2|Qui fut le premier président des États-Unis ?|George Washington;Washington|Abraham Lincoln|Thomas Jefferson|John Adams
+2|Quelle Afro-Américaine a refusé de céder sa place dans un bus en 1955 ?|Rosa Parks;Parks|Harriet Tubman|Angela Davis|Michelle Obama
+2|Quelle ville japonaise a été frappée par la première bombe atomique ?|Hiroshima|Nagasaki|Tokyo|Kyoto
+2|Quel navigateur a dirigé la première expédition autour du monde (1519-1522) ?|Fernand de Magellan;Magellan|Christophe Colomb|Vasco de Gama|James Cook
+2|Quelle épidémie a tué environ un tiers des Européens au XIVe siècle ?|La peste noire;peste;peste noire|Le choléra|La grippe espagnole|La variole
+2|Quel débarquement allié a eu lieu le 6 juin 1944 ?|Le débarquement de Normandie;Normandie;débarquement en Normandie;D-Day|Le débarquement de Provence|Le débarquement d'Afrique du Nord|Le débarquement de Sicile
+2|Quelle organisation internationale, créée en 1919, a précédé l'ONU ?|La Société des Nations;SDN;Société des nations|L'OTAN|Le Conseil de l'Europe|L'Union africaine
+2|Comment appelle-t-on la rivalité entre les États-Unis et l'URSS après 1945 ?|La guerre froide;guerre froide|La guerre de Cent Ans|La Belle Époque|La Grande Dépression
+2|Quel savant italien a été condamné pour avoir soutenu que la Terre tourne autour du Soleil ?|Galilée;Galileo Galilei;Galileo|Copernic|Kepler|Newton
+2|Quelle cité inca perchée dans les Andes a été révélée au monde en 1911 ?|Machu Picchu;Machu Pichu|Cuzco|Tenochtitlan|Teotihuacan
+2|Quelle était la capitale des Aztèques ?|Tenochtitlan;Tenochtitlán|Cuzco|Machu Picchu|Tikal
+2|Quel pharaon est célèbre pour son tombeau découvert presque intact en 1922 ?|Toutânkhamon;Toutankhamon;Tutankhamon|Ramsès II|Khéops|Akhenaton
+2|Quelle écriture utilisaient les anciens Égyptiens ?|Les hiéroglyphes;hiéroglyphes;hieroglyphes|Le cunéiforme|L'alphabet latin|Les idéogrammes chinois
+2|Qui fut le premier empereur romain ?|Auguste;Octave;Octavien|Jules César|Néron|Constantin
+2|Quel explorateur portugais a ouvert la route maritime des Indes en 1498 ?|Vasco de Gama;Gama|Christophe Colomb|Magellan|Bartolomeu Dias
+2|Quel peuple a construit la cité de Chichén Itzá, au Mexique ?|Les Mayas;Mayas|Les Incas|Les Aztèques|Les Olmèques
+3|Quelle ville est tombée aux mains des Ottomans en 1453 ?|Constantinople;Byzance;Istanbul|Rome|Athènes|Venise
+3|Quel traité signé en 1919 a mis fin à la Première Guerre mondiale avec l'Allemagne ?|Le traité de Versailles;Versailles;traité de Versailles|Le traité de Rome|Le traité de Vienne|Le traité de Westphalie
+3|Quel archiduc a été assassiné à Sarajevo en 1914 ?|François-Ferdinand;Franz Ferdinand;François Ferdinand|François-Joseph|Guillaume II|Nicolas II
+3|Quelle révolution a porté les bolcheviks au pouvoir en 1917 ?|La révolution russe;révolution d'Octobre;révolution russe|La Révolution française|La révolution chinoise|La révolution cubaine
+3|Quel révolutionnaire a dirigé les bolcheviks lors de la révolution d'Octobre ?|Lénine;Lenine;Vladimir Lénine|Staline|Gorbatchev|Nicolas II
+3|Quel dirigeant a proclamé la République populaire de Chine en 1949 ?|Mao Zedong;Mao;Mao Tsé-toung;Mao Tse-tung|Sun Yat-sen|Deng Xiaoping|Tchang Kaï-chek
+3|Quelle crise de 1962 a failli provoquer une guerre nucléaire ?|La crise des missiles de Cuba;crise de Cuba;Cuba;crise des missiles|La crise de Suez|Le blocus de Berlin|La guerre de Corée
+3|Quel krach boursier a déclenché la Grande Dépression en 1929 ?|Le krach de Wall Street;Wall Street;krach de 1929;jeudi noir|Le krach de Londres|La crise de Tokyo|Le krach de Paris
+3|Quel roi des Francs a été couronné empereur en l'an 800 ?|Charlemagne|Clovis|Charles Martel|Pépin le Bref
+3|Quelle bataille de 732 a arrêté l'avancée arabe en Gaule ?|La bataille de Poitiers;Poitiers|La bataille d'Hastings|La bataille d'Alésia|La bataille de Marignan
+3|Quel chef gaulois a affronté Jules César à Alésia ?|Vercingétorix;Vercingetorix|Astérix|Brennus|Ambiorix
+3|Quelle route commerciale reliait la Chine à la Méditerranée ?|La route de la soie;route de la Soie;soie|La route des épices|La route du sel|La route de l'ambre
+3|Quel texte l'ONU a-t-elle adopté en 1948 ?|La Déclaration universelle des droits de l'homme;DUDH;Déclaration universelle des droits de l'homme|La Charte de l'Atlantique|Le pacte de Varsovie|La Déclaration d'indépendance
+3|Quel pays a lancé le premier satellite artificiel, Spoutnik, en 1957 ?|L'URSS;URSS;Union soviétique|Les États-Unis|La Chine|La France
+3|Quel génocide a eu lieu au Rwanda en 1994 ?|Le génocide des Tutsi;Tutsi;génocide des Tutsis|Le génocide arménien|La Shoah|Le génocide cambodgien
+3|Comment appelle-t-on l'extermination des Juifs d'Europe par les nazis ?|La Shoah;Shoah;Holocauste|Le génocide arménien|La Nakba|L'Holodomor
+3|Quel navire a amené les colons puritains en Amérique en 1620 ?|Le Mayflower;Mayflower|Le Titanic|La Santa María|Le Bounty
+3|Qui a rédigé l'essentiel de la Déclaration d'indépendance américaine de 1776 ?|Thomas Jefferson;Jefferson|George Washington|Benjamin Franklin|Abraham Lincoln
+3|Quel dirigeant soviétique a lancé la perestroïka ?|Mikhaïl Gorbatchev;Gorbatchev|Leonid Brejnev|Boris Eltsine|Nikita Khrouchtchev
+3|Quel pays a colonisé le Congo, d'abord propriété personnelle de son roi Léopold II ?|La Belgique;Belgique|La France|Le Portugal|L'Allemagne
+3|Quel peuple a fondé la ville de Carthage ?|Les Phéniciens;Phéniciens;Pheniciens|Les Romains|Les Grecs|Les Berbères
+3|En quelle année l'esclavage a-t-il été définitivement aboli dans les colonies françaises ?|1848|1794|1815|1905
+3|Quel général français a lancé l'appel du 18 juin 1940 ?|Charles de Gaulle;de Gaulle|Philippe Pétain|Jean Moulin|Philippe Leclerc
+3|Quelle bataille de 1916 est restée le symbole de la Grande Guerre en France ?|La bataille de Verdun;Verdun|La bataille de Stalingrad|La bataille de Waterloo|La bataille d'Austerlitz
+4|En quelle année a eu lieu la bataille de Waterloo ?|1815|1805|1789|1830
+4|Quel roi d'Angleterre a rompu avec Rome pour fonder l'Église anglicane ?|Henri VIII;Henry VIII|Édouard VI|Richard Cœur de Lion|Jacques Ier
+4|Quel traité de 1494 a partagé le Nouveau Monde entre l'Espagne et le Portugal ?|Le traité de Tordesillas;Tordesillas|Le traité de Versailles|Le traité d'Utrecht|Le traité de Paris
+4|Quelle guerre a opposé la France et l'Angleterre de 1337 à 1453 ?|La guerre de Cent Ans;Cent Ans;guerre de 100 ans|La guerre de Trente Ans|La guerre de Sept Ans|La guerre des Deux-Roses
+4|Quel empereur romain a autorisé le christianisme par l'édit de Milan en 313 ?|Constantin;Constantin Ier|Néron|Auguste|Théodose
+4|Quel roi de Babylone est célèbre pour son code de lois gravé dans la pierre ?|Hammurabi;Hammourabi|Nabuchodonosor|Cyrus|Sargon
+4|Quelle cité grecque était célèbre pour l'éducation militaire très stricte de ses citoyens ?|Sparte;Lacédémone|Athènes|Corinthe|Thèbes
+4|Quel homme d'État a donné son nom au « siècle » d'or d'Athènes ?|Périclès;Pericles|Solon|Clisthène|Démosthène
+4|Quel empereur a unifié la Chine en 221 av. J.-C. ?|Qin Shi Huang;Qin Shi Huangdi;Shi Huangdi|Kubilai Khan|Confucius|Puyi
+4|Quelle armée de statues a été découverte près de Xi'an en 1974 ?|L'armée de terre cuite;armée de terre cuite;terre cuite|L'armée de bronze|Les guerriers de jade|L'armée de pierre
+4|Quel marchand vénitien a raconté son voyage en Chine au XIIIe siècle ?|Marco Polo;Polo|Ibn Battûta|Christophe Colomb|Vasco de Gama
+4|Quel grand voyageur marocain du XIVe siècle a parcouru le monde musulman ?|Ibn Battûta;Ibn Battuta;Ibn Batouta|Marco Polo|Ibn Khaldoun|Al-Idrissi
+4|Quel mouvement artistique et intellectuel est né en Italie au XVe siècle ?|La Renaissance;Renaissance|Les Lumières|Le romantisme|Le baroque
+4|Quel siècle est appelé le « siècle des Lumières » ?|Le XVIIIe siècle;XVIIIe;18e;18e siècle;dix-huitième|Le XVIe siècle|Le XVIIe siècle|Le XIXe siècle
+4|Quel pays a été le berceau de la révolution industrielle au XVIIIe siècle ?|Le Royaume-Uni;Angleterre;Royaume-Uni;Grande-Bretagne|La France|L'Allemagne|Les États-Unis
+4|Quelle guerre a eu lieu de 1950 à 1953 dans une péninsule d'Asie de l'Est ?|La guerre de Corée;Corée|La guerre du Viêt Nam|La guerre d'Indochine|La guerre sino-japonaise
+4|Quelle bataille de 1954 a marqué la fin de l'Indochine française ?|Diên Biên Phu;Dien Bien Phu|Verdun|Stalingrad|Alger
+4|Quelle bataille de 1942-1943 a marqué un tournant sur le front de l'Est ?|La bataille de Stalingrad;Stalingrad|La bataille de Verdun|La bataille de la Somme|La bataille d'Angleterre
+4|Quelle conférence de 1945 a réuni Roosevelt, Churchill et Staline en Crimée ?|La conférence de Yalta;Yalta|La conférence de Berlin|La conférence de Potsdam|La conférence de Bandung
+4|Quelle conférence de 1955 en Indonésie a réuni des pays d'Asie et d'Afrique ?|La conférence de Bandung;Bandung|La conférence de Yalta|La conférence de Berlin|La conférence de Genève
+4|Quel président américain a été assassiné à Dallas en 1963 ?|John F. Kennedy;Kennedy;JFK|Abraham Lincoln|Richard Nixon|Lyndon Johnson
+4|Quel scandale a poussé Richard Nixon à démissionner en 1974 ?|Le Watergate;Watergate|L'Irangate|L'affaire Lewinsky|Les Pentagon Papers
+4|Quel maréchal a dirigé le régime de Vichy ?|Philippe Pétain;Pétain;Petain|Charles de Gaulle|Joseph Joffre|Ferdinand Foch
+4|Quel sultan ottoman était surnommé « le Magnifique » ?|Soliman;Soliman le Magnifique;Süleyman|Mehmed II|Sélim II|Bayezid Ier
+4|Quel empire a construit le Taj Mahal ?|L'Empire moghol;Empire moghol;Moghols;moghol|L'Empire maurya|L'Empire gupta|L'Empire marathe
+4|Quelles guerres ont opposé Rome et Carthage ?|Les guerres puniques;guerres puniques;puniques|La guerre des Gaules|La guerre du Péloponnèse|Les guerres médiques
+4|Quelle révolution a été lancée par Mao en 1966 ?|La Révolution culturelle;Révolution culturelle|Le Grand Bond en avant|La Longue Marche|Les Cent Fleurs
+4|Quel régime a causé la mort de près de deux millions de Cambodgiens de 1975 à 1979 ?|Les Khmers rouges;Khmers rouges|Le Viet Minh|Les talibans|Le Kuomintang
+4|Qui a fondé la République de Turquie en 1923 ?|Mustafa Kemal Atatürk;Atatürk;Ataturk;Mustafa Kemal|Mehmed VI|Enver Pacha|Ismet Inönü
+4|Quels accords de 1962 ont mis fin à la guerre d'Algérie ?|Les accords d'Évian;Évian;Evian;accords d'Evian|Les accords d'Oslo|Les accords de Genève|Les accords de Matignon
+5|En quelle année a eu lieu la bataille d'Hastings ?|1066|1215|1099|987
+5|Quelle charte anglaise de 1215 a limité le pouvoir du roi ?|La Grande Charte;Magna Carta;Grande Charte|Le Bill of Rights|L'Habeas Corpus|La Pétition des droits
+5|Quels traités de 1648 ont mis fin à la guerre de Trente Ans ?|Les traités de Westphalie;Westphalie;traité de Westphalie|Le traité d'Utrecht|Le traité de Versailles|Le traité de Tordesillas
+5|Quel édit de 1598 a accordé la liberté de culte aux protestants de France ?|L'édit de Nantes;Nantes;édit de Nantes|L'édit de Fontainebleau|L'édit de Milan|L'édit de Villers-Cotterêts
+5|Quelle ordonnance de 1539 a imposé le français dans les actes officiels ?|L'ordonnance de Villers-Cotterêts;Villers-Cotterêts;Villers-Cotterets|L'édit de Nantes|Le Code civil|Le concordat de Bologne
+5|Quel sultan ottoman a pris Constantinople en 1453 ?|Mehmed II;Mahomet II;Mehmet II|Soliman le Magnifique|Sélim Ier|Osman Ier
+5|Quel empereur moghol a fait construire le Taj Mahal ?|Shah Jahan;Shâh Jahân|Akbar|Babur|Aurangzeb
+5|Quel empereur maurya s'est converti au bouddhisme après la bataille de Kalinga ?|Ashoka;Asoka|Chandragupta|Akbar|Kanishka
+5|Quelle cité a vaincu les Perses à la bataille de Marathon, en 490 av. J.-C. ?|Athènes;Athenes|Sparte|Corinthe|Thèbes
+5|Quel roi perse a été vaincu à Salamine en 480 av. J.-C. ?|Xerxès;Xerxes;Xerxès Ier|Darius Ier|Cyrus le Grand|Cambyse
+5|Quel général romain a détruit Carthage en 146 av. J.-C. ?|Scipion Émilien;Scipion;Scipion Emilien|Jules César|Pompée|Marc Antoine
+5|En quelle année a disparu l'Empire romain d'Occident ?|476|410|1453|800
+5|Quelle opération allemande a lancé l'invasion de l'URSS en 1941 ?|L'opération Barbarossa;Barbarossa|L'opération Overlord|L'opération Torch|L'opération Market Garden
+5|Quel nom de code désignait le débarquement de Normandie ?|Overlord;opération Overlord|Barbarossa|Torch|Dynamo
+5|Quelle période ouverte en 1868 a vu le Japon se moderniser à marche forcée ?|L'ère Meiji;Meiji;restauration Meiji|L'époque d'Edo|L'ère Shōwa|La réforme de Taika
+5|Quels accords de 1993 ont été signés entre Israël et l'OLP ?|Les accords d'Oslo;Oslo;accords d'Oslo|Les accords de Camp David|Les accords d'Évian|Les accords de Dayton
+5|Quel roi franc a été baptisé à Reims vers 496 ?|Clovis;Clovis Ier|Charlemagne|Dagobert|Charles Martel
+5|Quelle bataille de 1805 est surnommée « la bataille des Trois Empereurs » ?|La bataille d'Austerlitz;Austerlitz|La bataille d'Iéna|La bataille de Waterloo|La bataille de Wagram
+5|Quel Premier ministre prussien a réalisé l'unité allemande en 1871 ?|Otto von Bismarck;Bismarck|Guillaume Ier|Metternich|Frédéric II
+5|Quel dirigeant a mené la « Longue Marche » des communistes chinois en 1934-1935 ?|Mao Zedong;Mao;Mao Tsé-toung|Deng Xiaoping|Tchang Kaï-chek|Sun Yat-sen
+5|Quel mouvement de 1955-1956 à Montgomery a lancé la lutte pour les droits civiques ?|Le boycott des bus de Montgomery;boycott des bus;boycott|La marche sur Washington|Le Bloody Sunday|Les Black Panthers
+5|En quelle année l'apartheid a-t-il pris fin avec les premières élections multiraciales en Afrique du Sud ?|1994|1990|1985|2000
+5|Quel empire d'Asie centrale a été fondé par Tamerlan au XIVe siècle ?|L'Empire timouride;timouride;Timourides|L'Empire mongol|L'Empire safavide|L'Empire moghol
+2|Quelle guerre de 1914-1918 était surnommée la « Grande Guerre » ?|La Première Guerre mondiale;Première Guerre mondiale;guerre de 14-18;14-18|La Seconde Guerre mondiale|La guerre franco-prussienne|La guerre de Crimée
