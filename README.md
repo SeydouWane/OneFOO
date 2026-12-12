@@ -214,8 +214,23 @@ service — un par un ou en collant une liste depuis un tableur).
 
 ### Envoi des e-mails
 
-Sans fournisseur d'e-mails, l'Ami invisible ne peut pas fonctionner en ligne (les codes ne partiraient pas). Le plus simple,
-gratuit jusqu'à 300 e-mails par jour et sans nom de domaine : **Brevo**.
+Sans fournisseur d'e-mails, l'Ami invisible ne peut pas fonctionner en ligne (les codes ne partiraient pas).
+
+**Le plus simple : une adresse Gmail** (environ 500 destinataires par jour ; les e-mails partent de cette adresse).
+1. Compte Google → *Sécurité* → activez la **validation en deux étapes**.
+2. Ouvrez myaccount.google.com/apppasswords, créez un mot de passe d'application nommé « OneFOO » : Google affiche
+   16 lettres (ce n'est pas votre mot de passe Gmail, et vous pouvez le révoquer à tout moment).
+3. Dans Vercel (*Settings → Environment Variables*), ajoutez puis redéployez :
+
+```
+GMAIL_USER=votre.adresse@gmail.com
+GMAIL_APP_PASSWORD=abcdefghijklmnop        # les 16 lettres (secret : seulement dans Vercel)
+MAIL_FROM_NAME=OneFOO · Ami invisible      # facultatif
+```
+
+Une messagerie d'entreprise fonctionne aussi : `SMTP_HOST`, `SMTP_PORT` (465 par défaut), `SMTP_USER`, `SMTP_PASS`.
+
+**Autre possibilité, Brevo** (gratuit jusqu'à 300 e-mails par jour) :
 1. Créez un compte sur brevo.com, puis *Expéditeurs, domaines et IP dédiées → Expéditeurs → Ajouter un expéditeur* :
    l'adresse qui enverra les e-mails (Brevo y envoie un lien de validation).
 2. *SMTP & API → Clés API → Générer une clé*.

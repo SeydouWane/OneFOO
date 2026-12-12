@@ -357,8 +357,19 @@
 
   async function addPeople(btn, people) {
     if (!people.length) return toast('Personne à ajouter.', 'bad');
-    const r = await act('add', { people });
-    if (!r || !r.ok) return null;
+    // par paquets de 20 : chaque paquet = 20 e-mails d'invitation envoyés par le serveur
+    const r = { ok: true, added: 0, skipped: [], mailFailed: [] };
+    for (let i = 0; i < people.length; i += 20) {
+      if (people.length > 20) btn.textContent = `Envoi des invitations… ${Math.min(people.length, i + 20)}/${people.length}`;
+      const part = await act('add', { people: people.slice(i, i + 20) });
+      if (!part || !part.ok) {
+        if (!r.added) return null;
+        break;
+      }
+      r.added += part.added;
+      r.skipped.push(...part.skipped);
+      r.mailFailed.push(...(part.mailFailed || []));
+    }
     toast(`${plural(r.added, 'invitation envoyée', 'invitations envoyées')}${r.skipped.length ? ` · ${r.skipped.length} ignorée(s)` : ''}`, r.added ? 'good' : '');
     if (r.skipped.length) setTimeout(() => toast(r.skipped.slice(0, 3).join(' — '), 'bad'), 400);
     if (r.mailFailed && r.mailFailed.length) setTimeout(() => toast(`E-mail non parti : ${r.mailFailed.slice(0, 3).join(', ')}`, 'bad'), 800);

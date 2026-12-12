@@ -177,6 +177,42 @@ const mailsTo = (to) => Mail.state.outbox.filter((m) => m.to === to);
   assert.ok(fin.participant.mystery.giver && fin.participant.pairs.length === 5);
   console.log('✔ jour J : révélation par e-mail, paires, bonus de discrétion, classement final');
 
+  // ---------------------------------------------------------------- envoi par Gmail (faux serveur SMTP)
+  {
+    const sentMails = [];
+    let opts = null;
+    let closed = false;
+    const realCreate = Mail.state.createTransport;
+    Mail.state.createTransport = (o) => {
+      opts = o;
+      return {
+        sendMail: async (m) => {
+          if (m.to.address === 'refuse@teranga.sn') throw new Error('550 adresse inconnue');
+          sentMails.push(m);
+        },
+        close: () => (closed = true),
+      };
+    };
+    process.env.GMAIL_USER = 'organisateur.test@gmail.com';
+    process.env.GMAIL_APP_PASSWORD = 'abcd efgh ijkl mnop';
+    const cfg = Mail.config();
+    assert.strictEqual(cfg.provider, 'gmail');
+    const r = await Mail.sendMails([
+      { to: 'awa@teranga.sn', name: 'Awa Ndiaye', subject: 'Votre code OneFOO : 123456', html: '<p>123456</p>', text: '123456' },
+      { to: 'refuse@teranga.sn', name: 'X', subject: 'Test', html: '<p>x</p>', text: 'x' },
+    ]);
+    assert.ok(opts.host === 'smtp.gmail.com' && opts.port === 465 && opts.secure && opts.auth.pass === 'abcdefghijklmnop', 'connexion Gmail sécurisée, mot de passe d’application sans espaces');
+    assert.strictEqual(sentMails[0].from.address, 'organisateur.test@gmail.com', 'expéditeur = l’adresse Gmail');
+    assert.ok(r.sent === 1 && r.failed[0] === 'refuse@teranga.sn' && closed, 'échec signalé, connexion fermée');
+    delete process.env.GMAIL_USER;
+    delete process.env.GMAIL_APP_PASSWORD;
+    Mail.state.createTransport = realCreate;
+    process.env.VERCEL = '1';
+    assert.strictEqual(Mail.config(), null, 'en ligne sans fournisseur : envoi refusé');
+    delete process.env.VERCEL;
+    console.log('✔ e-mails : envoi par Gmail (mot de passe d’application), erreurs signalées');
+  }
+
   console.log('✔ ami tests OK');
   server.close();
   process.exit(0);

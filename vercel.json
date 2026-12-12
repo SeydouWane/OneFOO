@@ -3,6 +3,9 @@
   "framework": null,
   "outputDirectory": "public",
   "regions": ["cdg1"],
+  "functions": {
+    "api/ami.js": { "maxDuration": 60 }
+  },
   "rewrites": [
     { "source": "/r/:code", "destination": "/index.html" },
     { "source": "/admin", "destination": "/admin.html" },
