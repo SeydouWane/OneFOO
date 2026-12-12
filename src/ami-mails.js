@@ -22,13 +22,17 @@ ${ev.company ? `<div style="font-size:14px;opacity:.85">${esc(ev.company)}</div>
 <p style="font-size:12px;color:#7a76a8;text-align:center;margin-top:14px">Vous recevez cet e-mail car ${esc(ev.organizer.name)} vous a inscrit(e) à cet Ami invisible sur OneFOO.</p>
 </div></body></html>`;
 }
+/** Bouton + le lien écrit en clair (certaines messageries bloquent les boutons). */
 const button = (href, label) =>
-  `<p style="text-align:center;margin:22px 0"><a href="${esc(href)}" style="background:#ff4f8b;color:#fff;text-decoration:none;font-weight:bold;padding:13px 22px;border-radius:12px;display:inline-block">${esc(label)}</a></p>`;
+  `<p style="text-align:center;margin:22px 0 8px"><a href="${esc(href)}" style="background:#ff4f8b;color:#fff;text-decoration:none;font-weight:bold;padding:13px 22px;border-radius:12px;display:inline-block">${esc(label)}</a></p>` +
+  `<p style="text-align:center;margin:0 0 20px;font-size:12.5px;color:#7a76a8;word-break:break-all">Le bouton ne s’ouvre pas ? Copiez ce lien :<br><a href="${esc(href)}" style="color:#5b4fd6">${esc(href)}</a></p>`;
 const codeBox = (code) =>
   `<p style="text-align:center;margin:18px 0"><span style="display:inline-block;font-size:32px;letter-spacing:8px;font-weight:bold;background:#f3f1fb;border-radius:12px;padding:10px 18px;color:#1d1a45">${esc(code)}</span></p>`;
 const quote = (t) => `<blockquote style="margin:14px 0;padding:12px 14px;background:#fff6e6;border-left:4px solid #ffb648;border-radius:8px;white-space:pre-wrap">${esc(t)}</blockquote>`;
 const steps = (ev) =>
   `<ol style="padding-left:20px;margin:10px 0">${principle(ev).map((s) => `<li style="margin:6px 0">${s.icon} <b>${esc(s.title)}</b> : ${esc(s.text)}</li>`).join('')}</ol>`;
+const infoBox = (ev) =>
+  `<p style="background:#f3f1fb;border-radius:10px;padding:10px 12px">🗓️ Jour J : <b>${esc(fmtDate(ev.dateJ))}</b><br>💰 Budget : <b>${esc(budgetText(ev))}</b><br>👤 Organisé par ${esc(ev.organizer.name)}</p>`;
 const stepsText = (ev) => principle(ev).map((s, i) => `${i + 1}. ${s.title} : ${s.text}`).join('\n');
 
 /** Code de connexion (organisateur ou participant qui change d'appareil). */
@@ -44,7 +48,7 @@ function codeMail(ev, to, name, code, link) {
 
 /** Invitation : confirmer sa participation avec le code. */
 function inviteMail(ev, p, code, link) {
-  const info = `<p style="background:#f3f1fb;border-radius:10px;padding:10px 12px">🗓️ Jour J : <b>${esc(fmtDate(ev.dateJ))}</b><br>💰 Budget : <b>${esc(budgetText(ev))}</b><br>👤 Organisé par ${esc(ev.organizer.name)}</p>`;
+  const info = infoBox(ev);
   return {
     to: p.email,
     name: full(p),
@@ -54,6 +58,25 @@ function inviteMail(ev, p, code, link) {
       `<p>Bonjour ${esc(p.prenom)},</p>${quote(ev.message)}${info}<p><b>Comment ça marche ?</b></p>${steps(ev)}<p>Pour participer, confirmez que c’est bien vous avec ce code :</p>${codeBox(code)}${button(link, 'Confirmer ma participation')}<p style="font-size:13px;color:#7a76a8">Le code est valable 14 jours. Si vous ne souhaitez pas participer, ignorez simplement cet e-mail.</p>`
     ),
     text: `Bonjour ${p.prenom},\n\n${ev.message}\n\nJour J : ${fmtDate(ev.dateJ)}\nBudget : ${budgetText(ev)}\nOrganisé par ${ev.organizer.name}\n\nComment ça marche ?\n${stepsText(ev)}\n\nVotre code de confirmation : ${code}\nConfirmez ici : ${link}`,
+  };
+}
+
+/** Inscription confirmée : le lien personnel vers son espace, à garder. */
+function welcomeMail(ev, p, link) {
+  const next = [
+    '📝 Notez vos envies (et ce que vous n’aimez pas) dans votre espace : elles guideront la personne qui va vous gâter.',
+    '🎲 Le tirage au sort aura lieu quand tout le monde sera inscrit : vous recevrez alors par e-mail le nom du collègue à gâter.',
+    ev.quiz !== false ? '🕵️ Ensuite, menez l’enquête avec les questions du Génie en herbe pour démasquer votre ami invisible !' : null,
+  ].filter(Boolean);
+  return {
+    to: p.email,
+    name: full(p),
+    subject: `✅ Inscription confirmée : ${ev.name}`,
+    html: layout(
+      ev,
+      `<p>Bonjour ${esc(p.prenom)},</p><p>C’est noté : votre participation à « ${esc(ev.name)} » est <b>confirmée</b> 🎉</p>${infoBox(ev)}<p><b>Et maintenant ?</b></p><ul style="padding-left:20px;margin:10px 0">${next.map((t) => `<li style="margin:6px 0">${esc(t)}</li>`).join('')}</ul><p><b>Gardez cet e-mail :</b> ce lien vous ramène à tout moment à votre espace personnel.</p>${button(link, 'Ouvrir mon espace')}`
+    ),
+    text: `Bonjour ${p.prenom},\n\nVotre participation à « ${ev.name} » est confirmée.\n\nJour J : ${fmtDate(ev.dateJ)}\nBudget : ${budgetText(ev)}\nOrganisé par ${ev.organizer.name}\n\nEt maintenant ?\n${next.map((t) => '- ' + t).join('\n')}\n\nVotre espace personnel (gardez ce lien) : ${link}`,
   };
 }
 
@@ -115,4 +138,4 @@ function revealMail(ev, p, giver, ranking, link) {
   };
 }
 
-module.exports = { codeMail, inviteMail, drawMail, chatMail, foundMail, revealMail, esc, fmtMoney };
+module.exports = { codeMail, inviteMail, welcomeMail, drawMail, chatMail, foundMail, revealMail, esc, fmtMoney };

@@ -75,7 +75,12 @@ const mailsTo = (to) => Mail.state.outbox.filter((m) => m.to === to);
     const r = await call({ action: 'verify', id, pid: pids[p.email], code: codeOf(m) });
     assert.ok(r.ok && r.role === 'participant', 'confirmé : ' + p.prenom);
     tok[p.email] = r.token;
+    const welcome = lastMail(p.email, /Inscription confirmée/);
+    const myLink = `/ami/${id}?p=${pids[p.email]}`;
+    assert.ok(welcome && welcome.text.includes(myLink) && welcome.html.includes(myLink), 'e-mail de bienvenue avec le lien personnel : ' + p.prenom);
   }
+  assert.ok(!lastMail('lamine.sow@teranga.sn', /Inscription confirmée/), 'pas de bienvenue sans confirmation');
+  assert.ok(/Copiez ce lien/.test(invite.html) && invite.html.includes(`/ami/${id}?p=${pids['moussa.diop@teranga.sn']}`), 'le lien est aussi écrit en clair dans l’invitation');
   assert.match((await call({ action: 'code', id, pid: pids['lamine.sow@teranga.sn'] })).error, /patientez/, 'pas deux codes en moins d’une minute');
   // indices et envies
   const clues = { 'moussa.diop@teranga.sn': ['Je bois mon café sans sucre.', 'Je supporte le Jaraaf.', ''] };

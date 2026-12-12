@@ -364,7 +364,8 @@ async function requestCode(st, req, body, now) {
   return { ok: true };
 }
 
-async function verify(st, body, now) {
+async function verify(st, req, body, now) {
+  const base = baseUrl(req);
   const code = String(body.code || '').replace(/\D/g, '');
   let email;
   const { ev } = await mutate(st, String(body.id), (ev) => {
@@ -389,6 +390,8 @@ async function verify(st, body, now) {
     if (p && !p.confirmed) {
       p.confirmed = true;
       p.confirmedAt = now;
+      // e-mail « inscription confirmée » avec le lien personnel (son échec ne bloque pas la confirmation)
+      if (ev.status === 'open') return { mails: [T.welcomeMail(ev, p, link(base, ev, p))] };
     }
     return {};
   });
@@ -653,7 +656,7 @@ const handler = wrap(async (req, res) => {
   const a = String(body.action || '');
   if (a === 'create') return send(res, 200, await create(st, req, body, now));
   if (a === 'code') return send(res, 200, await requestCode(st, req, body, now));
-  if (a === 'verify') return send(res, 200, await verify(st, body, now));
+  if (a === 'verify') return send(res, 200, await verify(st, req, body, now));
 
   const id = String(body.id || '');
   const email = await sessionEmail(st, req, id);
