@@ -65,8 +65,9 @@ const full = (p) => `${p.prenom} ${p.nom}`.trim();
 const newId = () => crypto.randomBytes(9).toString('base64url');
 const newPid = () => 'p' + crypto.randomBytes(5).toString('hex');
 const newCode = () => String(crypto.randomInt(0, 1e6)).padStart(6, '0');
-/** Message clair quand l'envoi échoue à cause de la configuration (mot de passe Gmail refusé…). */
-const mailError = (r, fallback) => (r && ['auth', 'apppass', 'network'].includes(r.reason) ? Mail.explain(r.reason, r.provider) : fallback);
+/** Message simple quand l'envoi échoue à cause de la configuration du serveur (le détail technique reste dans ?mailcheck=1). */
+const MAIL_DOWN = 'L’envoi des e-mails est momentanément indisponible. Réessayez un peu plus tard.';
+const mailError = (r, fallback) => (r && ['auth', 'apppass', 'network'].includes(r.reason) ? MAIL_DOWN : fallback);
 
 // ------------------------------------------------------------------ lecture / écriture
 async function loadEvent(st, id) {

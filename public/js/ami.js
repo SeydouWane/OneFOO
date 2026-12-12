@@ -139,7 +139,7 @@
       'header',
       { class: 'ami-head' },
       h('a', { class: 'icon-btn', href: '/ami', 'aria-label': 'Retour' }, '←'),
-      h('div', { class: 'ami-title' }, h('h1', { text: `🎁 ${ev.name}` }), ev.company ? h('p', { text: ev.company }) : null)
+      h('div', { class: 'ami-title' }, h('span', { class: 'ami-kicker', text: 'AMI INVISIBLE' }), h('h1', { text: `🎁 ${ev.name}` }), ev.company ? h('p', { text: ev.company }) : null)
     );
   }
   function infoLine(ev) {
@@ -176,18 +176,8 @@
     return h('div', { class: 'ami-compose' }, ta, btn);
   }
 
-  // ---------------------------------------------------------------- état de l'envoi d'e-mails
-  async function mailBanner() {
-    let r;
-    try {
-      r = await (await fetch('/api/ami?mailcheck=1', { cache: 'no-store' })).json();
-    } catch {
-      return;
-    }
-    if (!r || !r.mail || r.mail.ok || !view.firstChild) return;
-    view.querySelector('.mail-alert')?.remove();
-    view.firstChild.after(h('div', { class: 'panel mail-alert', role: 'alert' }, h('b', { text: '⚠️ Les e-mails ne partent pas pour le moment' }), h('p', { text: r.mail.message })));
-  }
+  /** Grand titre « AMI INVISIBLE » en haut des pages. */
+  const brand = (sub) => h('div', { class: 'ami-brand' }, h('h1', { class: 'ami-hero-title', text: 'AMI INVISIBLE' }), sub ? h('p', { text: sub }) : null);
 
   // ---------------------------------------------------------------- accueil /ami
   function renderLanding() {
@@ -195,7 +185,8 @@
     const mine = store.get('onefoo.ami.list', []);
     const demo = { budget: 5000, quiz: true };
     setView(
-      h('header', { class: 'ami-head' }, h('a', { class: 'icon-btn', href: '/', 'aria-label': 'Accueil OneFOO' }, '←'), h('div', { class: 'ami-title' }, h('h1', { text: '🎁 Ami invisible' }), h('p', { text: 'Le jeu de fin d’année de votre entreprise' }))),
+      h('header', { class: 'ami-head' }, h('a', { class: 'icon-btn', href: '/', 'aria-label': 'Accueil OneFOO' }, '←'), h('a', { class: 'logo small', href: '/', 'aria-label': 'OneFOO, accueil' }, 'One', h('span', { text: 'FOO' }))),
+      brand('🎁 Le jeu de fin d’année de votre entreprise'),
       h(
         'section',
         { class: 'panel ami-hero' },
@@ -213,7 +204,6 @@
         : null,
       h('p', { class: 'hint', text: 'Vous êtes invité(e) ? Ouvrez le lien reçu par e-mail : il vous mène directement à votre espace.' })
     );
-    mailBanner();
   }
 
   function nextDate() {
@@ -279,9 +269,8 @@
         refresh();
       });
     });
-    setView(h('header', { class: 'ami-head' }, h('button', { class: 'icon-btn', 'aria-label': 'Retour', onclick: renderLanding }, '←'), h('div', { class: 'ami-title' }, h('h1', { text: 'Organiser un Ami invisible' }))), form);
+    setView(h('header', { class: 'ami-head' }, h('button', { class: 'icon-btn', 'aria-label': 'Retour', onclick: renderLanding }, '←'), h('a', { class: 'logo small', href: '/', 'aria-label': 'OneFOO, accueil' }, 'One', h('span', { text: 'FOO' }))), brand('Organiser l’Ami invisible de votre entreprise'), form);
     window.scrollTo(0, 0);
-    mailBanner();
   }
 
   // ---------------------------------------------------------------- connexion (code e-mail)

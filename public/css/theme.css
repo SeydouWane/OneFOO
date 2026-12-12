@@ -39,7 +39,7 @@ body::before {
 
 /* ---------- typographie : Inter pour lire, Fredoka pour la personnalité ---------- */
 h1, h2, h3, .logo, .tile-name, .code, .card, .pile, .system-level, .stats b, .lv-old, .lv-new, #resultTitle,
-.result-icon, .status-main, .opp-count, .gn-score, .gn-intro h2, .gn-title, .ami-big, .code-in, .btn.foo, .ami-title h1 {
+.result-icon, .status-main, .opp-count, .gn-score, .gn-intro h2, .gn-title, .ami-big, .code-in, .btn.foo, .ami-title h1, .ami-hero-title {
   font-family: var(--font-display);
 }
 .topbar h1 { font-size: 21px; letter-spacing: -0.01em; }
