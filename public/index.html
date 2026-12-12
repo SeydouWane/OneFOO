@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#100f24">
-  <title>OneFOO · Jouez à FOO! avec vos amis</title>
-  <meta name="description" content="Jouez gratuitement à FOO!, le jeu de cartes de couleurs : invitez vos amis avec un simple code ou défiez le système, qui monte de niveau à chaque victoire. Sans inscription, sur téléphone.">
+  <title>OneFOO · Jeux entre amis : FOO!, Génie en herbe, Dames…</title>
+  <meta name="description" content="FOO!, Génie en herbe (2 000 questions), Morpion, Aligne 4, Awalé et Dames : jouez gratuitement entre amis avec un simple code, ou défiez le système qui monte de niveau à chaque victoire. Sans inscription, sur téléphone.">
+  <meta name="author" content="Papa Seydou WANE">
   <link rel="canonical" href="https://onefoo.vercel.app/">
 
   <!-- Aperçu du lien sur WhatsApp, Facebook, X, LinkedIn, Telegram... -->
@@ -33,18 +34,22 @@
   <meta name="apple-mobile-web-app-title" content="OneFOO">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/theme.css">
 </head>
 <body>
   <div id="app">
 
     <!-- ============ ACCUEIL ============ -->
     <section class="screen active" id="screen-home">
-      <div class="page">
-        <header class="brand">
-          <div class="logo">One<span>FOO</span></div>
-          <p class="tagline">Jouez avec vos amis ou défiez le système</p>
+      <div class="page home">
+        <header class="appbar">
+          <a class="logo small" href="/" aria-label="OneFOO, accueil">One<span>FOO</span></a>
+          <nav class="appbar-nav" aria-label="Navigation">
+            <a class="pill-btn ghost-pill" href="/ami">🎁 <span>Ami invisible</span></a>
+            <button class="pill-btn" id="ranksBtn">🏆 <span>Classements</span></button>
+          </nav>
         </header>
 
         <div class="join-banner hidden" id="joinBanner">
@@ -53,67 +58,103 @@
           <button class="btn primary" id="joinBannerBtn">Rejoindre</button>
         </div>
 
-        <div class="profile panel">
-          <button class="avatar-btn" id="avatarBtn" aria-label="Changer d'avatar">😎</button>
-          <div class="profile-fields">
-            <label for="nameInput">Votre pseudo</label>
-            <input id="nameInput" maxlength="16" autocomplete="nickname" placeholder="Ex : Ibou" enterkeyhint="done">
+        <section class="hero">
+          <div class="hero-text">
+            <p class="eyebrow">Gratuit · sans inscription · sur téléphone</p>
+            <h1>Jouez entre amis,<br><span>défiez le système.</span></h1>
+            <p class="hero-lead">Cartes, quiz et jeux de plateau : invitez vos amis avec un simple code, parlez-vous au micro, ou affrontez le système qui monte de niveau à chaque victoire.</p>
+            <ul class="hero-points" aria-label="Points forts">
+              <li><b>7</b> jeux</li>
+              <li><b>2 000</b> questions</li>
+              <li><b>🎙️</b> micro entre amis</li>
+            </ul>
           </div>
-        </div>
-        <div class="account-row panel" id="accountRow"></div>
-
-        <button class="btn secondary big ranks-btn" id="ranksBtn">🏆 Classements</button>
-
-        <h2 class="section-title">Jeux</h2>
-        <div class="games">
-          <button class="game-tile featured genie-tile" id="tileGenie">
-            <div class="tile-art gn-art" aria-hidden="true"><span>🧠</span><i>?</i><b>🇸🇳</b></div>
-            <div class="tile-body">
-              <div class="tile-name">Génie en herbe</div>
-              <div class="tile-sub">Quiz · 2 000 questions · en équipe, seul ou contre le système</div>
-              <div class="tile-cta">Nouveau ➜</div>
+          <div class="hero-card panel">
+            <div class="profile">
+              <button class="avatar-btn" id="avatarBtn" aria-label="Changer d'avatar">😎</button>
+              <div class="profile-fields">
+                <label for="nameInput">Votre pseudo</label>
+                <input id="nameInput" maxlength="16" autocomplete="nickname" placeholder="Ex : Ibou" enterkeyhint="done">
+              </div>
             </div>
-          </button>
-          <button class="game-tile featured" id="tileFoo">
-            <div class="tile-art" aria-hidden="true">
-              <div class="mini c-red">7</div><div class="mini c-yellow">+2</div><div class="mini c-blue">⇄</div><div class="mini c-wild"><i></i></div>
-            </div>
-            <div class="tile-body">
-              <div class="tile-name">FOO!</div>
-              <div class="tile-sub">Cartes de couleurs · 2 à 6 joueurs</div>
-              <div class="tile-cta">Jouer ➜</div>
-            </div>
-          </button>
-          <button class="game-tile playable" id="tileMorpion">
-            <div class="m-art" aria-hidden="true"><i class="x"></i><i></i><i class="o"></i><i class="o"></i><i class="x"></i><i></i><i></i><i class="o"></i><i class="x"></i></div>
-            <b>Morpion</b>
-            <small class="new">Nouveau · 2 joueurs</small>
-          </button>
-          <button class="game-tile playable" id="tileAligne4">
-            <div class="a4-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i class="x"></i><i class="o"></i><i></i><i class="x"></i><i class="o"></i><i class="x"></i><i class="x"></i></div>
-            <b>Aligne 4</b>
-            <small class="new">Nouveau · 2 joueurs</small>
-          </button>
-          <button class="game-tile playable" id="tileAwale">
-            <div class="aw-art" aria-hidden="true"><i><b></b><b></b><b></b></i><i><b></b><b></b></i><i><b></b><b></b><b></b><b></b></i><i><b></b></i><i><b></b><b></b><b></b></i><i><b></b><b></b></i></div>
-            <b>Awalé</b>
-            <small class="new">Nouveau · 2 joueurs</small>
-          </button>
-          <button class="game-tile playable" id="tileDames">
-            <div class="dm-art" aria-hidden="true"><i></i><i class="b"></i><i></i><i class="b"></i><i class="w"></i><i></i><i class="w"></i><i></i><i></i><i class="w k"></i><i></i><i class="b"></i></div>
-            <b>Dames</b>
-            <small class="new">Nouveau · 10×10</small>
-          </button>
-        </div>
-        <a class="game-tile featured ami-tile" href="/ami" id="tileAmi">
-          <div class="tile-art gn-art" aria-hidden="true"><span>🎁</span><i>🤫</i></div>
-          <div class="tile-body">
-            <div class="tile-name">Ami invisible</div>
-            <div class="tile-sub">Pour les entreprises · tirage secret, petits mots anonymes, jeu du détective</div>
-            <div class="tile-cta">Organiser ➜</div>
+            <form class="quick-join" id="homeJoinForm" novalidate>
+              <label for="homeCode">Un ami vous a donné un code ?</label>
+              <div class="join-row">
+                <input id="homeCode" maxlength="5" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="ABCDE" enterkeyhint="go">
+                <button class="btn primary" type="submit">Rejoindre</button>
+              </div>
+            </form>
+            <div class="account-row" id="accountRow"></div>
           </div>
-        </a>
-        <p class="foot">OneFOO · v1</p>
+        </section>
+
+        <section class="catalog" aria-labelledby="gamesTitle">
+          <div class="section-head">
+            <h2 class="section-title" id="gamesTitle">Nos jeux</h2>
+            <span class="section-sub">Contre le système ou entre amis</span>
+          </div>
+          <div class="games">
+            <button class="game-tile featured genie-tile" id="tileGenie">
+              <span class="badge">Nouveau</span>
+              <div class="tile-art gn-art" aria-hidden="true"><span>🧠</span><i>?</i><b>🇸🇳</b></div>
+              <div class="tile-body">
+                <div class="tile-name">Génie en herbe</div>
+                <div class="tile-sub">Quiz de 2 000 questions, en équipe avec micro privé, seul ou contre le système</div>
+                <div class="tile-cta">Jouer ➜</div>
+              </div>
+            </button>
+            <button class="game-tile featured" id="tileFoo">
+              <div class="tile-art" aria-hidden="true">
+                <div class="mini c-red">7</div><div class="mini c-yellow">+2</div><div class="mini c-blue">⇄</div><div class="mini c-wild"><i></i></div>
+              </div>
+              <div class="tile-body">
+                <div class="tile-name">FOO!</div>
+                <div class="tile-sub">Le jeu de cartes de couleurs : +2, +4, inverse… 2 à 6 joueurs</div>
+                <div class="tile-cta">Jouer ➜</div>
+              </div>
+            </button>
+            <button class="game-tile playable" id="tileMorpion">
+              <div class="tile-thumb"><div class="m-art" aria-hidden="true"><i class="x"></i><i></i><i class="o"></i><i class="o"></i><i class="x"></i><i></i><i></i><i class="o"></i><i class="x"></i></div></div>
+              <div class="tile-name">Morpion</div>
+              <div class="tile-meta">2 joueurs · la grille grandit</div>
+            </button>
+            <button class="game-tile playable" id="tileAligne4">
+              <div class="tile-thumb"><div class="a4-art" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i></i><i></i><i></i><i class="x"></i><i class="o"></i><i></i><i class="x"></i><i class="o"></i><i class="x"></i><i class="x"></i></div></div>
+              <div class="tile-name">Aligne 4</div>
+              <div class="tile-meta">2 joueurs · alignez 4 jetons</div>
+            </button>
+            <button class="game-tile playable" id="tileAwale">
+              <div class="tile-thumb"><div class="aw-art" aria-hidden="true"><i><b></b><b></b><b></b></i><i><b></b><b></b></i><i><b></b><b></b><b></b><b></b></i><i><b></b></i><i><b></b><b></b><b></b></i><i><b></b><b></b></i></div></div>
+              <div class="tile-name">Awalé</div>
+              <div class="tile-meta">2 joueurs · semez, capturez</div>
+            </button>
+            <button class="game-tile playable" id="tileDames">
+              <div class="tile-thumb"><div class="dm-art" aria-hidden="true"><i></i><i class="b"></i><i></i><i class="b"></i><i class="w"></i><i></i><i class="w"></i><i></i><i></i><i class="w k"></i><i></i><i class="b"></i></div></div>
+              <div class="tile-name">Dames</div>
+              <div class="tile-meta">2 joueurs · plateau 10×10</div>
+            </button>
+          </div>
+        </section>
+
+        <section class="catalog" aria-labelledby="proTitle">
+          <div class="section-head">
+            <h2 class="section-title" id="proTitle">Pour les entreprises</h2>
+          </div>
+          <a class="game-tile featured ami-tile" href="/ami" id="tileAmi">
+            <span class="badge green">Équipes</span>
+            <div class="tile-art gn-art" aria-hidden="true"><span>🎁</span><i>🤫</i></div>
+            <div class="tile-body">
+              <div class="tile-name">Ami invisible</div>
+              <div class="tile-sub">Inscriptions confirmées par e-mail, tirage secret, petits mots anonymes et jeu du détective</div>
+              <div class="tile-cta">Organiser ➜</div>
+            </div>
+          </a>
+        </section>
+
+        <footer class="site-foot">
+          <div class="foot-brand"><span class="logo tiny">One<span>FOO</span></span><span>Jeux en ligne entre amis</span></div>
+          <p class="credit">Créé par <a href="https://seydouwane.github.io/portfolio-seydou/index.html" target="_blank" rel="noopener">Papa Seydou WANE</a></p>
+        </footer>
       </div>
     </section>
 
@@ -155,6 +196,7 @@
           </div>
         </div>
         <button class="link-btn" id="resetLevelBtn">Remettre le système au niveau 1</button>
+        <footer class="site-foot compact"><p class="credit">Créé par <a href="https://seydouwane.github.io/portfolio-seydou/index.html" target="_blank" rel="noopener">Papa Seydou WANE</a></p></footer>
       </div>
     </section>
 
@@ -171,6 +213,7 @@
         <div class="my-rank panel hidden" id="myRank"></div>
         <ol class="rank-list" id="rankList"></ol>
         <p class="hint" id="rankHint">Les points se gagnent contre le système (plus il est fort, plus ça rapporte) et entre amis. Seuls les joueurs avec un compte sont classés.</p>
+        <footer class="site-foot compact"><p class="credit">Créé par <a href="https://seydouwane.github.io/portfolio-seydou/index.html" target="_blank" rel="noopener">Papa Seydou WANE</a></p></footer>
       </div>
     </section>
 
@@ -211,6 +254,7 @@
         </div>
         <p class="waiting hidden" id="guestWaiting"><span class="dots"><i></i><i></i><i></i></span> En attente du lancement par l'hôte…</p>
         <p class="hint" id="lobbyHint">Envoyez le code ou le lien à vos amis : ils rejoignent en un clic, sans inscription. 2 à 6 joueurs.</p>
+        <footer class="site-foot compact"><p class="credit">Créé par <a href="https://seydouwane.github.io/portfolio-seydou/index.html" target="_blank" rel="noopener">Papa Seydou WANE</a></p></footer>
       </div>
     </section>
 

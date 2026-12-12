@@ -1595,7 +1595,7 @@
     solo.stop();
     state.leftCodes.delete(code);
     const res = await guarded(() => api('join', { code }));
-    if (res && !res.ok && state.screen !== 'hub') show('hub');
+    if (res && !res.ok && state.screen !== 'hub' && state.screen !== 'home') show('hub');
   }
 
   $('#soloBtn').addEventListener('click', () => startSolo(state.kind));
@@ -1611,6 +1611,17 @@
   codeInput.addEventListener('input', () => (codeInput.value = codeInput.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 5)));
   codeInput.addEventListener('keydown', (e) => e.key === 'Enter' && joinRoom(codeInput.value));
   $('#joinBtn').addEventListener('click', () => joinRoom(codeInput.value));
+  // Accueil : rejoindre directement avec un code, quel que soit le jeu
+  const homeCode = $('#homeCode');
+  homeCode.addEventListener('input', () => (homeCode.value = homeCode.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 5)));
+  $('#homeJoinForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (homeCode.value.length < 4) {
+      shake(homeCode);
+      return toast('Entrez le code à 5 caractères reçu de votre ami.');
+    }
+    joinRoom(homeCode.value);
+  });
   $('#resetLevelBtn').addEventListener('click', () => {
     if (!confirm(`Remettre le système de ${GAME_NAMES[state.kind]} au niveau 1 ? Vos statistiques seront aussi remises à zéro.`)) return;
     Object.assign(statsFor(state.kind), { level: 1, wins: 0, losses: 0, draws: 0, best: 1 });
