@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100f24">
+  <title>Ami invisible · OneFOO</title>
+  <meta name="description" content="Organisez l'Ami invisible de votre entreprise : inscriptions confirmées par e-mail, tirage au sort secret, petits mots anonymes et jeu du détective avec le Génie en herbe.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OneFOO">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Ami invisible · OneFOO">
+  <meta property="og:description" content="Tirage au sort secret, petits mots anonymes et jeu du détective : l'Ami invisible de fin d'année de votre entreprise.">
+  <meta property="og:image" content="https://onefoo.vercel.app/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/ami.css">
+</head>
+<body>
+  <main class="page ami" id="view" aria-live="polite">
+    <p class="hint">Chargement…</p>
+  </main>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="/js/ami-shared.js"></script>
+  <script src="/js/ami.js"></script>
+</body>
+</html>

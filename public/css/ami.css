@@ -1,0 +1,106 @@
+/* Ami invisible — complète style.css (mêmes couleurs et composants) */
+.ami { gap: 12px; }
+.ami-head { display: flex; align-items: center; gap: 10px; }
+.ami-head a.icon-btn { color: var(--text); text-decoration: none; }
+.ami-title { flex: 1; min-width: 0; }
+.ami-title h1 { margin: 0; font-size: 22px; line-height: 1.2; }
+.ami-title p { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
+.ami-hero { display: flex; flex-direction: column; gap: 14px; }
+.ami-hero h1 { margin: 0; }
+.lead { margin: 0; font-size: 16px; line-height: 1.45; }
+.ami-h2 { margin: 0 0 8px; font-size: 18px; }
+.ami-h3 { margin: 14px 0 6px; font-size: 15px; color: var(--muted); font-weight: 600; }
+.hint.left { text-align: left; }
+.row-between { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.quote { margin: 0 0 10px; padding: 10px 12px; background: rgba(255,182,72,0.1); border-left: 3px solid var(--accent2); border-radius: 8px; white-space: pre-wrap; line-height: 1.45; }
+
+.ami-steps { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.ami-steps li { display: flex; gap: 10px; align-items: flex-start; line-height: 1.4; font-size: 15px; }
+.ami-steps .ico { font-size: 22px; flex: none; width: 30px; text-align: center; }
+
+.ami-info { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 14px; color: var(--muted); }
+.ami-info b { color: var(--text); font-weight: 600; }
+
+.ami-form { display: flex; flex-direction: column; gap: 10px; }
+.fld { display: flex; flex-direction: column; gap: 5px; font-size: 13px; color: var(--muted); }
+.fld small { font-size: 12px; opacity: 0.85; }
+.fld input, .fld textarea { margin-top: 2px; }
+textarea {
+  width: 100%; font: inherit; font-size: 16px; color: var(--text); resize: vertical;
+  background: #141233; border: 1.5px solid var(--line); border-radius: 12px; padding: 12px 14px; outline: none;
+}
+textarea:focus { border-color: var(--accent2); }
+input[type='date'] { color-scheme: dark; }
+.check { display: flex; gap: 10px; align-items: flex-start; font-size: 14px; }
+.check input { width: 22px; height: 22px; flex: none; margin-top: 2px; accent-color: var(--accent2); }
+.check span { display: flex; flex-direction: column; gap: 2px; }
+.check small { color: var(--muted); }
+.code-in { font-size: 28px; letter-spacing: 10px; text-align: center; font-weight: 700; }
+.ami-login { display: flex; flex-direction: column; gap: 12px; }
+
+.chip { display: inline-block; font-size: 12px; padding: 3px 9px; border-radius: 99px; background: var(--panel2); color: var(--text); white-space: nowrap; }
+.chip.ok, .chip.st-drawn { background: rgba(31,185,116,0.18); color: #7ff0bd; }
+.chip.wait, .chip.st-draft { background: rgba(255,182,72,0.16); color: var(--accent2); }
+.chip.st-open { background: rgba(52,120,246,0.2); color: #9cc0ff; }
+.chip.st-revealed { background: rgba(255,79,139,0.2); color: #ff9cbf; }
+
+.ami-progress { list-style: none; display: flex; gap: 6px; padding: 0; margin: 4px 0 8px; }
+.ami-progress li { flex: 1; text-align: center; font-size: 12.5px; padding: 7px 4px; border-radius: 10px; background: var(--panel2); color: var(--muted); }
+.ami-progress li.done { background: rgba(31,185,116,0.18); color: #7ff0bd; }
+.ami-progress li.now { background: var(--grad); color: #1b0f1f; font-weight: 600; }
+
+.ami-people { list-style: none; padding: 0; margin: 4px 0 10px; display: flex; flex-direction: column; gap: 8px; }
+.ami-people li { display: grid; grid-template-columns: 1fr auto; gap: 6px 8px; align-items: center; background: rgba(255,255,255,0.03); border: 1px solid var(--line); border-radius: 12px; padding: 9px 10px; }
+.ami-people li.ok { border-color: rgba(31,185,116,0.35); }
+.ami-people .who { min-width: 0; display: flex; flex-direction: column; }
+.ami-people .who small { color: var(--muted); font-size: 12px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ami-people .tags { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 4px; }
+.ami-people .acts { grid-row: 1; grid-column: 2; display: flex; gap: 4px; }
+.mini-btn { width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--line); background: var(--panel2); }
+.ami-bulk summary { cursor: pointer; color: var(--muted); font-size: 14px; padding: 4px 0; }
+.ami-bulk[open] { display: flex; flex-direction: column; gap: 8px; }
+.ami-settings summary { cursor: pointer; font-weight: 600; }
+.ami-settings:not([open]) { gap: 0; }
+.ami-rules summary { cursor: pointer; font-weight: 600; }
+.ami-rules[open] summary { margin-bottom: 10px; }
+.ami-links { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
+.ami-links a { display: flex; flex-direction: column; padding: 10px 12px; border-radius: 12px; background: var(--panel2); color: var(--text); text-decoration: none; }
+.ami-links small { color: var(--muted); }
+.ami-tabs { grid-template-columns: 1fr 1fr; }
+.ami-tabs button { font-size: 15px; padding: 11px 6px; }
+
+.ami-card.gift { border-color: rgba(255,182,72,0.4); }
+.ami-card.reveal { text-align: center; border-color: rgba(255,79,139,0.5); }
+.ami-big { font-size: 26px; font-weight: 700; margin: 4px 0; text-align: center; }
+.ami-wish { background: rgba(255,255,255,0.04); border-radius: 12px; padding: 10px 12px; margin: 8px 0; line-height: 1.45; white-space: pre-wrap; }
+.ami-chat { list-style: none; padding: 0; margin: 0 0 10px; display: flex; flex-direction: column; gap: 6px; max-height: 320px; overflow-y: auto; }
+.ami-chat li { max-width: 85%; align-self: flex-start; background: var(--panel2); border-radius: 14px 14px 14px 4px; padding: 8px 11px; }
+.ami-chat li.mine { align-self: flex-end; background: rgba(255,79,139,0.18); border-radius: 14px 14px 4px 14px; }
+.ami-chat p { margin: 0; white-space: pre-wrap; line-height: 1.4; }
+.ami-chat small { color: var(--muted); font-size: 11px; }
+.ami-compose { display: flex; gap: 8px; align-items: flex-end; }
+.ami-compose textarea { flex: 1; min-width: 0; }
+.ami-clues { list-style: none; padding: 0; margin: 0 0 10px; display: flex; flex-direction: column; gap: 6px; }
+.ami-clues li { display: flex; gap: 10px; align-items: center; padding: 9px 11px; border-radius: 12px; background: rgba(56,189,248,0.12); }
+.ami-clues li.perso { background: rgba(255,182,72,0.13); }
+.ami-clues li.locked { background: rgba(255,255,255,0.04); color: var(--muted); }
+.ami-clues p { margin: 0; line-height: 1.35; }
+.ami-question { display: flex; flex-direction: column; gap: 10px; background: rgba(255,255,255,0.04); border: 1px solid var(--line); border-radius: 14px; padding: 12px; margin: 6px 0 10px; }
+.ami-question .q { margin: 0; font-size: 18px; font-weight: 500; line-height: 1.35; }
+.ami-question .secs { font-weight: 700; color: var(--accent2); }
+.ami-timer { height: 6px; border-radius: 3px; background: rgba(255,255,255,0.08); overflow: hidden; }
+.ami-timer i { display: block; height: 100%; background: var(--grad); transform-origin: left; transition: transform 0.25s linear; }
+.ami-guess { display: flex; flex-direction: column; gap: 8px; }
+.ami-found { background: rgba(31,185,116,0.16); border: 1px solid rgba(31,185,116,0.4); border-radius: 12px; padding: 10px 12px; margin-bottom: 8px; font-weight: 600; }
+.ami-kpis { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 10px; }
+.ami-kpis div { background: var(--panel2); border-radius: 12px; padding: 10px 6px; text-align: center; font-size: 12px; color: var(--muted); display: flex; flex-direction: column; }
+.ami-kpis b { font-size: 22px; color: var(--text); }
+.ami-rank { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.ami-rank li { display: grid; grid-template-columns: 30px 1fr auto auto; gap: 8px; align-items: center; padding: 8px 10px; border-radius: 12px; background: rgba(255,255,255,0.04); }
+.ami-rank .r { font-size: 18px; }
+.ami-rank .b i { font-style: normal; margin-left: 2px; }
+.ami-pairs { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.ami-pairs li { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; padding: 8px 10px; border-radius: 12px; background: rgba(255,255,255,0.04); font-size: 14px; }
+.ami-pairs li b:last-child { text-align: right; }
+@media (max-width: 380px) { .row2 { grid-template-columns: 1fr; } }

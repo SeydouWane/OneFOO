@@ -176,6 +176,21 @@ class MemoryStore {
   async remove(code) {
     this.map.delete(code);
   }
+  /** Document JSON versionné (Ami invisible) : { v, d } ou null. */
+  async loadDoc(key) {
+    const e = (this.docs || (this.docs = new Map())).get(key);
+    if (!e || e.exp < Date.now()) return null;
+    return { v: Number(e.v), d: JSON.parse(e.d) };
+  }
+  /** Écriture compare-and-set : échoue si la version a changé depuis la lecture. */
+  async saveDoc(key, data, version, expected, ttl) {
+    const docs = this.docs || (this.docs = new Map());
+    const e = docs.get(key);
+    const cur = e && e.exp >= Date.now() ? e.v : '0';
+    if (cur !== String(expected)) return false;
+    docs.set(key, { v: String(version), d: JSON.stringify(data), exp: Date.now() + ttl * 1000 });
+    return true;
+  }
 }
 
 class UpstashStore {
@@ -231,6 +246,15 @@ class UpstashStore {
   }
   async remove(code) {
     await this.cmd(['DEL', PREFIX + code]);
+  }
+  async loadDoc(key) {
+    const [v, d] = (await this.cmd(['HMGET', key, 'v', 'd'])) || [];
+    if (!v || !d) return null;
+    return { v: Number(v), d: JSON.parse(d) };
+  }
+  async saveDoc(key, data, version, expected, ttl) {
+    const r = await this.cmd(['EVAL', CAS_SCRIPT, '1', key, String(expected), String(version), JSON.stringify(data), String(ttl)]);
+    return Number(r) === 1;
   }
   async pushSignal(code, to, msg) {
     await this.cmd(['EVAL', SIG_PUSH_SCRIPT, '1', sigKey(code, to), JSON.stringify(msg), String(SIG_TTL_SECONDS)]);

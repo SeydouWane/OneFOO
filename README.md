@@ -92,6 +92,9 @@ api/account.js, admin.js   fonctions Vercel /api/account (comptes, classements) 
 src/api.js                 API : créer / rejoindre / jouer / rafraîchir
 src/account.js             comptes, sessions, points, classements (Redis : ensembles triés)
 src/admin.js               statistiques et liste des joueurs pour l'admin
+src/ami.js, ami-mails.js   Ami invisible : événements, codes e-mail, tirage, indices, révélation (route /api/ami)
+src/mail.js                envoi des e-mails (Brevo ou Resend ; boîte de test en local)
+public/ami.html, js/ami.js page /ami (organisateur et participants)
 src/games.js               registre des jeux (type de salon -> logique du jeu)
 src/store.js               stockage : Upstash Redis (Vercel) ou mémoire (local)
 local-server.js            serveur de développement local (reproduit Vercel)
@@ -191,6 +194,41 @@ de parties par mois.
 - Le micro nécessite https (fonctionne sur le site en ligne, pas via `http://192.168.x.x` en local).
 - Tous les joueurs d'un salon doivent avoir la même version de la page (rechargée après une mise à jour) pour s'entendre.
 - Un salon inactif est supprimé de la base au bout de 2 h.
+
+## Ami invisible (entreprises)
+
+Page `/ami` : un organisateur crée l'Ami invisible de son entreprise (nom, jour J, budget minimum et maximum, message
+d'invitation), confirme son adresse avec un code reçu par e-mail, puis inscrit ses collègues (prénom, nom, e-mail,
+service — un par un ou en collant une liste depuis un tableur).
+- Chaque collègue reçoit une invitation avec un **code à 6 chiffres** : il confirme que c'est bien lui, note ses envies,
+  ce qu'il n'aime pas et 3 indices sur lui-même. Une nouvelle connexion (autre téléphone) se fait aussi par code e-mail.
+- **Tirage** (au moins 3 confirmés) : un seul grand cercle, personne ne se tire et deux personnes ne se tirent jamais
+  l'une l'autre. Chacun reçoit par e-mail le nom de son protégé ; l'organisateur ne voit pas les paires.
+- Jusqu'au jour J : **petits mots anonymes** (et réponses) dans l'espace de chacun, avec un e-mail de notification au plus
+  toutes les 3 h ; **jeu du détective** : chaque bonne réponse à une question du Génie en herbe de niveau 5 (45 s,
+  4 propositions) débloque un indice sur son propre ami invisible (les siens, puis des indices automatiques : nombre de
+  lettres du prénom, service, initiales). Mauvaise réponse : nouvelle question 15 min plus tard. 3 essais pour le
+  démasquer : 100 points, −10 par indice, −25 par mauvais essai.
+- **Jour J** : l'organisateur révèle ; chacun reçoit un e-mail, les paires et le classement s'affichent ; les amis restés
+  invisibles gagnent un bonus de discrétion (+30).
+
+### Envoi des e-mails
+
+Sans fournisseur d'e-mails, l'Ami invisible ne peut pas fonctionner en ligne (les codes ne partiraient pas). Le plus simple,
+gratuit jusqu'à 300 e-mails par jour et sans nom de domaine : **Brevo**.
+1. Créez un compte sur brevo.com, puis *Expéditeurs, domaines et IP dédiées → Expéditeurs → Ajouter un expéditeur* :
+   l'adresse qui enverra les e-mails (Brevo y envoie un lien de validation).
+2. *SMTP & API → Clés API → Générer une clé*.
+3. Dans Vercel (*Settings → Environment Variables*), ajoutez puis redéployez :
+
+```
+BREVO_API_KEY=xkeysib-...          # la clé API (secrète)
+MAIL_FROM_EMAIL=adresse@validee.sn  # l'expéditeur validé dans Brevo
+MAIL_FROM_NAME=OneFOO · Ami invisible   # facultatif
+```
+
+Alternative avec un nom de domaine : `RESEND_API_KEY` (Resend) + `MAIL_FROM_EMAIL` sur ce domaine. En local, sans clé,
+les e-mails sont gardés dans une boîte de test : `GET /api/ami?outbox=1`.
 
 ## Questions du Génie en herbe
 

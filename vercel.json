@@ -5,7 +5,9 @@
   "regions": ["cdg1"],
   "rewrites": [
     { "source": "/r/:code", "destination": "/index.html" },
-    { "source": "/admin", "destination": "/admin.html" }
+    { "source": "/admin", "destination": "/admin.html" },
+    { "source": "/ami", "destination": "/ami.html" },
+    { "source": "/ami/:id", "destination": "/ami.html" }
   ],
   "headers": [
     {
