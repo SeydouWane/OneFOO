@@ -59,6 +59,62 @@ async function sendHttp(cfg, m) {
   }
 }
 
+/** Nature d'un échec d'envoi (sans jamais renvoyer d'identifiant). */
+function classify(err) {
+  const s = String((err && (err.response || err.message)) || '');
+  if (/534|Application-specific password required/i.test(s)) return 'apppass';
+  if (/535|BadCredentials|Username and Password not accepted|Invalid login|authentication failed/i.test(s)) return 'auth';
+  if (/^(brevo|resend) 40[13]\b/i.test(s)) return 'auth';
+  if (/ETIMEDOUT|ECONNREFUSED|ENOTFOUND|ECONNRESET|EAI_AGAIN|timeout|getaddrinfo/i.test(s)) return 'network';
+  return 'other';
+}
+
+/** Explication en français d'un état de l'envoi d'e-mails. */
+function explain(status, provider) {
+  const gmail = provider === 'gmail';
+  switch (status) {
+    case 'ok':
+      return 'Envoi d’e-mails opérationnel.';
+    case 'none':
+      return 'Aucun service d’envoi n’est configuré : ajoutez GMAIL_USER et GMAIL_APP_PASSWORD dans Vercel, puis redéployez.';
+    case 'apppass':
+    case 'auth':
+      return gmail || provider === 'smtp'
+        ? 'Gmail refuse le mot de passe : GMAIL_APP_PASSWORD doit être un mot de passe d’application de 16 lettres (créé sur myaccount.google.com/apppasswords, validation en deux étapes activée), et non le mot de passe de votre compte Gmail.'
+        : 'La clé d’envoi d’e-mails est refusée : vérifiez-la dans Vercel.';
+    case 'network':
+      return 'Le serveur d’envoi d’e-mails ne répond pas : réessayez dans quelques minutes.';
+    default:
+      return 'L’envoi d’e-mails a échoué pour une raison inattendue.';
+  }
+}
+
+/** Vérifie la connexion au service d'envoi, sans envoyer d'e-mail. */
+async function check(env = process.env) {
+  const cfg = config(env);
+  if (!cfg) return { ok: false, provider: null, status: 'none' };
+  if (cfg.provider === 'outbox') return { ok: true, provider: 'outbox', status: 'ok', from: cfg.from.email };
+  try {
+    if (cfg.smtp) {
+      const t = state.createTransport(Object.assign({ connectionTimeout: 10000, greetingTimeout: 10000, socketTimeout: 15000 }, cfg.smtp));
+      try {
+        await t.verify();
+      } finally {
+        if (t.close) t.close();
+      }
+    } else if (cfg.provider === 'brevo') {
+      const r = await state.fetch('https://api.brevo.com/v3/account', { headers: { 'api-key': cfg.key, accept: 'application/json' } });
+      if (!r.ok) throw new Error(`brevo ${r.status}`);
+    } else {
+      const r = await state.fetch('https://api.resend.com/domains', { headers: { Authorization: `Bearer ${cfg.key}` } });
+      if (!r.ok) throw new Error(`resend ${r.status}`);
+    }
+    return { ok: true, provider: cfg.provider, status: 'ok', from: cfg.from.email };
+  } catch (err) {
+    return { ok: false, provider: cfg.provider, status: classify(err), from: cfg.from.email };
+  }
+}
+
 /**
  * Envoie une liste d'e-mails { to, name?, subject, html, text }.
  * SMTP (Gmail…) : quelques connexions réutilisées ; API (Brevo, Resend) : paquets de 8 en parallèle.
@@ -75,6 +131,7 @@ async function sendMails(list) {
   }
   const failed = [];
   let sent = 0;
+  let reason = null;
   let one;
   let transport = null;
   if (cfg.smtp) {
@@ -96,6 +153,7 @@ async function sendMails(list) {
         if (r.status === 'fulfilled') sent++;
         else {
           failed.push(part[k].to);
+          if (!reason) reason = classify(r.reason);
           console.error('[mail]', cfg.provider, r.reason && (r.reason.response || r.reason.message));
         }
       });
@@ -103,7 +161,7 @@ async function sendMails(list) {
   } finally {
     if (transport && transport.close) transport.close();
   }
-  return { sent, failed };
+  return { sent, failed, reason, provider: cfg.provider };
 }
 
-module.exports = { sendMails, config, state };
+module.exports = { sendMails, config, check, explain, classify, state };

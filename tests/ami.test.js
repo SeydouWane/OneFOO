@@ -188,7 +188,11 @@ const mailsTo = (to) => Mail.state.outbox.filter((m) => m.to === to);
       return {
         sendMail: async (m) => {
           if (m.to.address === 'refuse@teranga.sn') throw new Error('550 adresse inconnue');
+          if (m.to.address === 'mauvais-mdp@teranga.sn') throw Object.assign(new Error('Invalid login'), { response: '535-5.7.8 Username and Password not accepted.' });
           sentMails.push(m);
+        },
+        verify: async () => {
+          throw Object.assign(new Error('Invalid login'), { response: '534-5.7.9 Application-specific password required.' });
         },
         close: () => (closed = true),
       };
@@ -204,6 +208,13 @@ const mailsTo = (to) => Mail.state.outbox.filter((m) => m.to === to);
     assert.ok(opts.host === 'smtp.gmail.com' && opts.port === 465 && opts.secure && opts.auth.pass === 'abcdefghijklmnop', 'connexion Gmail sécurisée, mot de passe d’application sans espaces');
     assert.strictEqual(sentMails[0].from.address, 'organisateur.test@gmail.com', 'expéditeur = l’adresse Gmail');
     assert.ok(r.sent === 1 && r.failed[0] === 'refuse@teranga.sn' && closed, 'échec signalé, connexion fermée');
+    // mot de passe Gmail ordinaire au lieu d'un mot de passe d'application : diagnostic clair
+    const bad = await Mail.sendMails([{ to: 'mauvais-mdp@teranga.sn', name: 'Test', subject: 'x', html: 'x', text: 'x' }]);
+    assert.strictEqual(bad.reason, 'auth', 'identifiants refusés reconnus');
+    const chk = await Mail.check();
+    assert.ok(!chk.ok && chk.status === 'apppass', 'vérification sans envoi : mot de passe d’application exigé');
+    assert.match(Mail.explain(chk.status, chk.provider), /mot de passe d’application de 16 lettres/);
+    assert.ok(!JSON.stringify(chk).includes('abcdefghijklmnop'), 'le mot de passe n’apparaît jamais dans le diagnostic');
     delete process.env.GMAIL_USER;
     delete process.env.GMAIL_APP_PASSWORD;
     Mail.state.createTransport = realCreate;

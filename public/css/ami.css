@@ -104,3 +104,5 @@ input[type='date'] { color-scheme: dark; }
 .ami-pairs li { display: grid; grid-template-columns: 1fr auto 1fr; gap: 8px; align-items: center; padding: 8px 10px; border-radius: 12px; background: rgba(255,255,255,0.04); font-size: 14px; }
 .ami-pairs li b:last-child { text-align: right; }
 @media (max-width: 380px) { .row2 { grid-template-columns: 1fr; } }
+.mail-alert { border-color: rgba(255,182,72,0.55); background: linear-gradient(180deg, rgba(255,182,72,0.12), rgba(255,182,72,0.04)), var(--panel); }
+.mail-alert p { margin: 6px 0 0; color: var(--muted); font-size: 14px; line-height: 1.5; }

@@ -65,6 +65,8 @@ const full = (p) => `${p.prenom} ${p.nom}`.trim();
 const newId = () => crypto.randomBytes(9).toString('base64url');
 const newPid = () => 'p' + crypto.randomBytes(5).toString('hex');
 const newCode = () => String(crypto.randomInt(0, 1e6)).padStart(6, '0');
+/** Message clair quand l'envoi échoue à cause de la configuration (mot de passe Gmail refusé…). */
+const mailError = (r, fallback) => (r && ['auth', 'apppass', 'network'].includes(r.reason) ? Mail.explain(r.reason, r.provider) : fallback);
 
 // ------------------------------------------------------------------ lecture / écriture
 async function loadEvent(st, id) {
@@ -323,7 +325,7 @@ async function create(st, req, body, now) {
     const code = issueCode(ev, email, ORG_CODE_MS, now);
     if (!(await st.saveDoc(K.ev(ev.id), ev, 1, 0, TTL))) continue;
     const r = await Mail.sendMails([T.codeMail(ev, email, prenom, code, link(baseUrl(req), ev))]);
-    if (r.failed.length) throw fail('L’e-mail de confirmation n’a pas pu partir. Vérifiez votre adresse et réessayez.');
+    if (r.failed.length) throw fail(mailError(r, 'L’e-mail de confirmation n’a pas pu partir. Vérifiez votre adresse et réessayez.'));
     return { ok: true, id: ev.id, email };
   }
   throw fail('Impossible de créer l’événement, réessayez.');
@@ -356,7 +358,7 @@ async function requestCode(st, req, body, now) {
   }).then(({ out }) => {
     if (out.notFound) throw fail('Cette adresse n’est pas inscrite à cet Ami invisible. Demandez à l’organisateur de vous ajouter.');
     if (out.wait) throw fail('Un code vient d’être envoyé : patientez une minute avant d’en demander un autre.');
-    if (out.mailResult && out.mailResult.failed.length) throw fail('L’e-mail n’a pas pu partir. Vérifiez l’adresse ou réessayez plus tard.');
+    if (out.mailResult && out.mailResult.failed.length) throw fail(mailError(out.mailResult, 'L’e-mail n’a pas pu partir. Vérifiez l’adresse ou réessayez plus tard.'));
   });
   return { ok: true };
 }
@@ -633,6 +635,13 @@ const handler = wrap(async (req, res) => {
     const q = query(req);
     // boîte de test (serveur local sans fournisseur d'e-mails uniquement)
     if (q.outbox && Mail.config() && Mail.config().provider === 'outbox') return send(res, 200, { ok: true, outbox: Mail.state.outbox.slice(-60) });
+    // diagnostic de l'envoi d'e-mails (connexion vérifiée sans rien envoyer ; résultat gardé 1 min pour ne pas insister auprès de Gmail)
+    if (q.mailcheck) {
+      const cached = await st.redis('GET', 'onefoo:ami:mailcheck');
+      const r = cached ? JSON.parse(cached) : await Mail.check();
+      if (!cached) await st.redis('SET', 'onefoo:ami:mailcheck', JSON.stringify(r), 'EX', 60);
+      return send(res, 200, { ok: true, mail: { ok: r.ok, provider: r.provider, status: r.status, from: r.from || null, message: Mail.explain(r.status, r.provider) } });
+    }
     const ev = await loadEvent(st, String(q.id || ''));
     if (!ev) throw fail('Cet Ami invisible n’existe pas (ou plus).');
     const email = await sessionEmail(st, req, ev.id);
@@ -663,7 +672,10 @@ const handler = wrap(async (req, res) => {
   if (out.added !== undefined) Object.assign(extra, { added: out.added, skipped: out.skipped });
   if (out.sentTo !== undefined) extra.sentTo = out.sentTo;
   if (out.result) extra.result = out.result;
-  if (out.mailResult && out.mailResult.failed.length) extra.mailFailed = out.mailResult.failed;
+  if (out.mailResult && out.mailResult.failed.length) {
+    extra.mailFailed = out.mailResult.failed;
+    extra.mailError = mailError(out.mailResult, null);
+  }
   return send(res, 200, { ok: true, ...extra, mail: true, serverNow: now, ...views(ev, email, null, now) });
 });
 
