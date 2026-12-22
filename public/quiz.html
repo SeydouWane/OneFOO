@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#100f24">
+  <title>Quiz Éclair · OneFOO</title>
+  <meta name="description" content="Quiz Éclair : le quiz en direct entre amis, en classe ou en entreprise. Un code à 6 chiffres, chacun répond sur son téléphone, le plus rapide gagne. Quiz prêts à jouer, éditeur de quiz, défis, musique et micro de l'animateur.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="OneFOO">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Quiz Éclair · OneFOO">
+  <meta property="og:description" content="Un code, des téléphones, et le plus rapide gagne ! Quiz en direct ou en défi, gratuit et sans inscription.">
+  <meta property="og:image" content="https://onefoo.vercel.app/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="/css/theme.css">
+  <link rel="stylesheet" href="/css/quiz.css">
+  <meta name="author" content="Papa Seydou WANE">
+</head>
+<body>
+  <main class="page qz" id="view" aria-live="polite">
+    <p class="hint">Chargement…</p>
+  </main>
+  <div class="page qz qz-foot"><footer class="site-foot compact"><p class="credit">Créé par <a href="https://seydouwane.github.io/portfolio-seydou/index.html" target="_blank" rel="noopener">Papa Seydou WANE</a></p></footer></div>
+  <div class="qz-float" id="qzFloat" aria-hidden="true"></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <script src="/js/quiz/shared.js"></script>
+  <script src="/js/quiz/sound.js"></script>
+  <script src="/js/quiz/voice.js"></script>
+  <script src="/js/quiz/app.js"></script>
+</body>
+</html>

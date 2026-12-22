@@ -2,23 +2,62 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "outputDirectory": "public",
-  "regions": ["cdg1"],
+  "regions": [
+    "cdg1"
+  ],
   "functions": {
-    "api/ami.js": { "maxDuration": 60 }
+    "api/ami.js": {
+      "maxDuration": 60
+    },
+    "api/quiz.js": {
+      "maxDuration": 60
+    }
   },
   "rewrites": [
-    { "source": "/r/:code", "destination": "/index.html" },
-    { "source": "/admin", "destination": "/admin.html" },
-    { "source": "/ami", "destination": "/ami.html" },
-    { "source": "/ami/:id", "destination": "/ami.html" }
+    {
+      "source": "/r/:code",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/admin.html"
+    },
+    {
+      "source": "/ami",
+      "destination": "/ami.html"
+    },
+    {
+      "source": "/ami/:id",
+      "destination": "/ami.html"
+    },
+    {
+      "source": "/quiz",
+      "destination": "/quiz.html"
+    },
+    {
+      "source": "/quiz/:pin",
+      "destination": "/quiz.html"
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "same-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "same-origin"
+        }
       ]
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/quiz?cron=1",
+      "schedule": "0 7 * * *"
     }
   ]
 }

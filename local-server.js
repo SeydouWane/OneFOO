@@ -11,6 +11,7 @@ const apiHandler = require('./src/api');
 const accountHandler = require('./src/account');
 const adminHandler = require('./src/admin');
 const amiHandler = require('./src/ami');
+const quizHandler = require('./src/quiz');
 
 const PORT = Number(process.env.PORT) || 3000;
 const PUBLIC_DIR = path.join(__dirname, 'public');
@@ -25,6 +26,8 @@ app.all('/api/admin', express.json({ limit: '16kb' }), (req, res) => adminHandle
 app.get('/admin', (req, res) => res.sendFile(path.join(PUBLIC_DIR, 'admin.html')));
 app.all('/api/ami', express.json({ limit: '128kb' }), (req, res) => amiHandler(req, res));
 app.get(['/ami', '/ami/:id'], (req, res) => res.sendFile(path.join(PUBLIC_DIR, 'ami.html')));
+app.all('/api/quiz', express.json({ limit: '128kb' }), (req, res) => quizHandler(req, res));
+app.get(['/quiz', '/quiz/:pin'], (req, res) => res.sendFile(path.join(PUBLIC_DIR, 'quiz.html')));
 
 /** Adresses IPv4 du réseau local (recalculées à chaque appel : l'IP Wi-Fi peut changer). */
 function lanAddresses() {

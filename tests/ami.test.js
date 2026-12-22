@@ -212,6 +212,10 @@ const mailsTo = (to) => Mail.state.outbox.filter((m) => m.to === to);
     ]);
     assert.ok(opts.host === 'smtp.gmail.com' && opts.port === 465 && opts.secure && opts.auth.pass === 'abcdefghijklmnop', 'connexion Gmail sécurisée, mot de passe d’application sans espaces');
     assert.strictEqual(sentMails[0].from.address, 'organisateur.test@gmail.com', 'expéditeur = l’adresse Gmail');
+    assert.strictEqual(sentMails[0].from.name, 'OneFOO · Ami invisible', 'nom d’expéditeur par défaut');
+    await Mail.sendMails([{ to: 'awa@teranga.sn', subject: 'Quiz', html: 'x', text: 'x', fromName: 'OneFOO · Quiz Éclair' }]);
+    assert.strictEqual(sentMails.at(-1).from.name, 'OneFOO · Quiz Éclair', 'nom d’expéditeur propre au message');
+    assert.strictEqual(sentMails.at(-1).from.address, 'organisateur.test@gmail.com', 'même adresse d’envoi');
     assert.ok(r.sent === 1 && r.failed[0] === 'refuse@teranga.sn' && closed, 'échec signalé, connexion fermée');
     // mot de passe Gmail ordinaire au lieu d'un mot de passe d'application : diagnostic clair
     const bad = await Mail.sendMails([{ to: 'mauvais-mdp@teranga.sn', name: 'Test', subject: 'x', html: 'x', text: 'x' }]);

@@ -41,13 +41,13 @@ async function sendHttp(cfg, m) {
     r = await state.fetch('https://api.brevo.com/v3/smtp/email', {
       method: 'POST',
       headers: { 'api-key': cfg.key, 'Content-Type': 'application/json', accept: 'application/json' },
-      body: JSON.stringify({ sender: cfg.from, to: [m.name ? { email: m.to, name: m.name } : { email: m.to }], subject: m.subject, htmlContent: m.html, textContent: m.text }),
+      body: JSON.stringify({ sender: m.fromName ? { email: cfg.from.email, name: m.fromName } : cfg.from, to: [m.name ? { email: m.to, name: m.name } : { email: m.to }], subject: m.subject, htmlContent: m.html, textContent: m.text }),
     });
   } else {
     r = await state.fetch('https://api.resend.com/emails', {
       method: 'POST',
       headers: { Authorization: `Bearer ${cfg.key}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ from: `${cfg.from.name} <${cfg.from.email}>`, to: [m.to], subject: m.subject, html: m.html, text: m.text }),
+      body: JSON.stringify({ from: `${m.fromName || cfg.from.name} <${cfg.from.email}>`, to: [m.to], subject: m.subject, html: m.html, text: m.text }),
     });
   }
   if (!r.ok) {
@@ -116,7 +116,7 @@ async function check(env = process.env) {
 }
 
 /**
- * Envoie une liste d'e-mails { to, name?, subject, html, text }.
+ * Envoie une liste d'e-mails { to, name?, subject, html, text, fromName? } (fromName : nom d'expéditeur propre à ce message).
  * SMTP (Gmail…) : quelques connexions réutilisées ; API (Brevo, Resend) : paquets de 8 en parallèle.
  * @returns {Promise<{sent:number, failed:string[]}>}
  */
@@ -138,7 +138,7 @@ async function sendMails(list) {
     transport = state.createTransport(Object.assign({ pool: true, maxConnections: 3, maxMessages: 200, connectionTimeout: 15000, greetingTimeout: 15000, socketTimeout: 30000 }, cfg.smtp));
     one = (m) =>
       transport.sendMail({
-        from: { name: cfg.from.name, address: cfg.from.email },
+        from: { name: m.fromName || cfg.from.name, address: cfg.from.email },
         to: m.name ? { name: m.name, address: m.to } : m.to,
         subject: m.subject,
         html: m.html,

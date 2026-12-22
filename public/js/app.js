@@ -1613,12 +1613,17 @@
   $('#joinBtn').addEventListener('click', () => joinRoom(codeInput.value));
   // Accueil : rejoindre directement avec un code, quel que soit le jeu
   const homeCode = $('#homeCode');
-  homeCode.addEventListener('input', () => (homeCode.value = homeCode.value.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 5)));
+  // 5 caractères : salon de jeu ; 6 chiffres : partie de Quiz Éclair
+  homeCode.addEventListener('input', () => {
+    const v = homeCode.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+    homeCode.value = /^\d+$/.test(v) ? v.slice(0, 6) : v.slice(0, 5);
+  });
   $('#homeJoinForm').addEventListener('submit', (e) => {
     e.preventDefault();
+    if (/^\d{6}$/.test(homeCode.value)) return (location.href = '/quiz/' + homeCode.value);
     if (homeCode.value.length < 4) {
       shake(homeCode);
-      return toast('Entrez le code à 5 caractères reçu de votre ami.');
+      return toast('Entrez le code reçu : 5 caractères (jeux) ou 6 chiffres (Quiz Éclair).');
     }
     joinRoom(homeCode.value);
   });

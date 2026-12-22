@@ -44,6 +44,8 @@ class MiniRedis {
   constructor() {
     this.kv = new Map();
     this.z = new Map();
+    this.h = new Map(); // hashes (Quiz Éclair : réponses, joueurs d'un défi)
+    this.l = new Map(); // listes (réactions)
     this.exp = new Map();
   }
   alive(k) {
@@ -51,10 +53,26 @@ class MiniRedis {
     if (e && e < Date.now()) {
       this.kv.delete(k);
       this.z.delete(k);
+      this.h.delete(k);
+      this.l.delete(k);
       this.exp.delete(k);
       return false;
     }
-    return this.kv.has(k) || this.z.has(k);
+    return this.kv.has(k) || this.z.has(k) || this.h.has(k) || this.l.has(k);
+  }
+  hash(k, create) {
+    if (!this.alive(k)) {
+      if (!create) return new Map();
+      this.h.set(k, new Map());
+    }
+    return this.h.get(k) || new Map();
+  }
+  list(k, create) {
+    if (!this.alive(k)) {
+      if (!create) return [];
+      this.l.set(k, []);
+    }
+    return this.l.get(k) || [];
   }
   zsorted(k) {
     const z = this.alive(k) ? this.z.get(k) || new Map() : new Map();
@@ -81,7 +99,63 @@ class MiniRedis {
         return 'OK';
       }
       case 'DEL':
-        return a.reduce((n, k) => n + (this.kv.delete(k) || this.z.delete(k) ? 1 : 0), 0);
+        return a.reduce((n, k) => n + ([this.kv, this.z, this.h, this.l].map((m) => m.delete(k)).some(Boolean) ? 1 : 0), 0);
+      case 'HSET': {
+        const hm = this.hash(a[0], true);
+        let added = 0;
+        for (let i = 1; i + 1 < a.length; i += 2) {
+          if (!hm.has(a[i])) added++;
+          hm.set(a[i], String(a[i + 1]));
+        }
+        return added;
+      }
+      case 'HSETNX': {
+        const hm = this.hash(a[0], true);
+        if (hm.has(a[1])) return 0;
+        hm.set(a[1], String(a[2]));
+        return 1;
+      }
+      case 'HGET':
+        return this.hash(a[0]).get(a[1]) ?? null;
+      case 'HMGET': {
+        const hm = this.hash(a[0]);
+        return a.slice(1).map((f) => hm.get(f) ?? null);
+      }
+      case 'HGETALL':
+        return [...this.hash(a[0]).entries()].flat();
+      case 'HLEN':
+        return this.hash(a[0]).size;
+      case 'HDEL': {
+        const hm = this.hash(a[0]);
+        return a.slice(1).reduce((n, f) => n + (hm.delete(f) ? 1 : 0), 0);
+      }
+      case 'LPUSH': {
+        const ls = this.list(a[0], true);
+        for (const v of a.slice(1)) ls.unshift(String(v));
+        return ls.length;
+      }
+      case 'LRANGE': {
+        const ls = this.list(a[0]);
+        const end = Number(a[2]) < 0 ? ls.length + Number(a[2]) : Number(a[2]);
+        return ls.slice(Number(a[1]), end + 1);
+      }
+      case 'LTRIM': {
+        const ls = this.list(a[0]);
+        const end = Number(a[2]) < 0 ? ls.length + Number(a[2]) : Number(a[2]);
+        if (this.l.has(a[0])) this.l.set(a[0], ls.slice(Number(a[1]), end + 1));
+        return 'OK';
+      }
+      case 'ZRANGEBYSCORE': {
+        const [k, min, max, ...rest] = a;
+        const lo = min === '-inf' ? -Infinity : Number(min);
+        const hi = max === '+inf' ? Infinity : Number(max);
+        let out = this.zsorted(k)
+          .reverse()
+          .filter(([, v]) => v >= lo && v <= hi)
+          .map(([m]) => m);
+        if (String(rest[0] || '').toUpperCase() === 'LIMIT') out = out.slice(Number(rest[1]), Number(rest[1]) + Number(rest[2]));
+        return out;
+      }
       case 'MGET':
         return a.map((k) => (this.alive(k) ? this.kv.get(k) ?? null : null));
       case 'INCRBY': {
@@ -182,6 +256,10 @@ class MemoryStore {
     if (!e || e.exp < Date.now()) return null;
     return { v: Number(e.v), d: JSON.parse(e.d) };
   }
+  /** Plusieurs documents d'un coup (null pour ceux qui n'existent pas). */
+  async loadDocs(keys) {
+    return Promise.all(keys.map((k) => this.loadDoc(k)));
+  }
   /** Écriture compare-and-set : échoue si la version a changé depuis la lecture. */
   async saveDoc(key, data, version, expected, ttl) {
     const docs = this.docs || (this.docs = new Map());
@@ -251,6 +329,11 @@ class UpstashStore {
     const [v, d] = (await this.cmd(['HMGET', key, 'v', 'd'])) || [];
     if (!v || !d) return null;
     return { v: Number(v), d: JSON.parse(d) };
+  }
+  async loadDocs(keys) {
+    if (!keys.length) return [];
+    const rows = await this.pipeline(keys.map((k) => ['HMGET', k, 'v', 'd']));
+    return rows.map((r) => (r && r[0] && r[1] ? { v: Number(r[0]), d: JSON.parse(r[1]) } : null));
   }
   async saveDoc(key, data, version, expected, ttl) {
     const r = await this.cmd(['EVAL', CAS_SCRIPT, '1', key, String(expected), String(version), JSON.stringify(data), String(ttl)]);

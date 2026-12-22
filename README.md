@@ -38,6 +38,9 @@ Lettres & langue, Arts-musique-cinéma, Technologie, Maths & logique et Psychote
   l'autre équipe ; entre les questions, tout le monde s'entend.
 - Les questions déjà posées ne reviennent pas tout de suite (mémoire du téléphone en solo, du salon entre amis).
 
+Quiz en direct : **Quiz Éclair** (page `/quiz`) — un animateur lance un quiz, chacun le rejoint sur son téléphone avec
+un code à 6 chiffres et répond le plus vite possible (voir la section « Quiz Éclair » plus bas).
+
 ## Fonctionnalités
 
 - **Contre le système** : à chaque victoire, le système monte d'un niveau (Débutant → Apprenti → Joueur → Confirmé → Expert → Maître → Légende).
@@ -93,6 +96,9 @@ src/api.js                 API : créer / rejoindre / jouer / rafraîchir
 src/account.js             comptes, sessions, points, classements (Redis : ensembles triés)
 src/admin.js               statistiques et liste des joueurs pour l'admin
 src/ami.js, ami-mails.js   Ami invisible : événements, codes e-mail, tirage, indices, révélation (route /api/ami)
+src/quiz.js, quiz-mails.js Quiz Éclair : quiz personnels, parties en direct, défis, e-mails (route /api/quiz)
+src/sfu.js                 micro : sessions Cloudflare Realtime (partagé par les salons et le quiz)
+public/quiz.html, js/quiz/  page /quiz (accueil, éditeur, partie) ; shared.js (règles), sound.js (musique, effets, voix), voice.js (micro)
 src/mail.js                envoi des e-mails (Brevo ou Resend ; boîte de test en local)
 public/ami.html, js/ami.js page /ami (organisateur et participants)
 src/games.js               registre des jeux (type de salon -> logique du jeu)
@@ -194,6 +200,32 @@ de parties par mois.
 - Le micro nécessite https (fonctionne sur le site en ligne, pas via `http://192.168.x.x` en local).
 - Tous les joueurs d'un salon doivent avoir la même version de la page (rechargée après une mise à jour) pour s'entendre.
 - Un salon inactif est supprimé de la base au bout de 2 h.
+
+## Quiz Éclair
+
+Page `/quiz` (aussi accessible depuis l'accueil : tuile, bouton du haut, ou en tapant le code à 6 chiffres).
+- **Quiz prêts à jouer** tirés des 2 000 questions du Génie en herbe (culture générale, logique, Sénégal, Afrique, cartes
+  et drapeaux, et chaque thème), au niveau choisi (ou progressif), 5 à 20 questions, la dernière compte double.
+- **Mes quiz** : éditeur (choix multiples avec une ou plusieurs bonnes réponses, vrai ou faux, réponse à écrire avec
+  orthographes acceptées, image, temps de 5 à 120 s, points normaux, doubles ou sans points), import de questions du
+  Génie en herbe, brouillon gardé sur le téléphone. Un lien reçu par e-mail permet de le retrouver sur un autre appareil.
+- **En direct** : l'animateur affiche le code (grand écran ou téléphone), les joueurs rejoignent sans compte. Points selon
+  la rapidité (1 000 à 500, ×2 pour une question double) et bonus de série ; révélation avec la répartition des réponses,
+  classement avec les remontées, podium et trophées, résultats en tableur. Enchaînement manuel ou automatique,
+  l'animateur peut aussi jouer, retirer un joueur, et les joueurs envoient des réactions.
+- **Défi** : chacun joue quand il veut jusqu'à la date limite (1 h à 7 jours), chronométré par le serveur, classement en
+  direct ; **Seul** : on s'entraîne puis on défie ses amis sur le même quiz (24 h).
+- **Audio** : musique d'ambiance originale et compte à rebours, effets sonores, questions lues à voix haute, micro de
+  l'animateur (toujours disponible) et micros des joueurs si l'animateur les ouvre (6 à la fois, coupés pendant les
+  questions). Chaque téléphone règle ses sons avec la barre du haut.
+- **E-mails** (même service que l'Ami invisible, expéditeur « OneFOO · Quiz Éclair ») : lien du quiz, défi lancé,
+  compte rendu à l'animateur (classement, réussite par question), classement final aux joueurs du défi qui le demandent.
+  Les adresses ne sont jamais montrées aux autres joueurs.
+- Tenue de charge sans serveur permanent : l'état public d'une partie est mis en cache 1 s par le CDN de Vercel
+  (une seule lecture Redis par seconde quel que soit le nombre de joueurs), chaque réponse est une écriture courte.
+  150 joueurs en direct, 500 par défi. Une tâche planifiée (une fois par jour) clôt les défis échus et envoie les
+  comptes rendus ; ils partent aussi dès que quelqu'un ouvre le défi après la date limite. Facultatif : `CRON_SECRET`
+  dans Vercel pour protéger cette tâche.
 
 ## Ami invisible (entreprises)
 
