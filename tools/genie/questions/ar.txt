@@ -119,3 +119,120 @@
 5|Quel acteur et réalisateur britannique a créé le personnage de Charlot ?|Charlie Chaplin;Chaplin|Buster Keaton|Harold Lloyd|Stan Laurel
 5|Quelle chanteuse sud-africaine a rendu célèbre « Pata Pata » ?|Miriam Makeba;Makeba|Brenda Fassie|Yvonne Chaka Chaka|Lira
 5|Quel film sénégalais de 1992 de Djibril Diop Mambéty adapte une pièce de Dürrenmatt ?|Hyènes|Touki Bouki|Le Franc|La Petite Vendeuse de Soleil
+
+# ---------------------------------------------------------------- ajouts (décembre 2026)
+1|Quel instrument à cordes se joue en grattant ou en pinçant six cordes ?|La guitare;guitare|Le violon|La harpe|Le banjo
+1|Quel ensemble de tambours et de cymbales se joue avec des baguettes ?|La batterie;batterie|Le xylophone|Le tambourin|Le gong
+1|Comment appelle-t-on un groupe de trois musiciens ?|Un trio;trio|Un duo|Un quatuor|Un quintette
+1|Comment appelle-t-on la personne qui dirige un orchestre ?|Le chef d'orchestre;chef d'orchestre|Le compositeur|Le soliste|Le metteur en scène
+1|Comment appelle-t-on une peinture ou un dessin qui représente le visage d'une personne ?|Un portrait;portrait|Un paysage|Une nature morte|Une caricature
+1|Quelle couleur obtient-on en mélangeant du rouge et du jaune ?|L'orange;orange|Le violet|Le vert|Le marron
+1|Quel art japonais consiste à plier du papier sans le couper ?|L'origami;origami|Le kirigami|L'ikebana|La calligraphie
+1|Quel cowboy en jouet est le héros de « Toy Story » ?|Woody|Buzz l'Éclair|Lucky Luke|Rex
+1|Quel ogre vert est le héros d'un film d'animation de DreamWorks ?|Shrek|Hulk|Grinch|Fiona
+1|Quel super-héros milliardaire porte une armure rouge et or ?|Iron Man;Tony Stark|Captain America|Thor|Batman
+1|Quel super-héros protège la ville de Gotham City ?|Batman|Superman|Spider-Man|Flash
+1|Quel super-héros vient de la planète Krypton ?|Superman|Batman|Thor|Hulk
+1|Quel arc monumental se dresse en haut des Champs-Élysées, à Paris ?|L'Arc de triomphe;Arc de triomphe|La Grande Arche|L'arc du Carrousel|La porte Saint-Denis
+1|Quel grand amphithéâtre antique est un symbole de Rome ?|Le Colisée;Colisée;Colisee|Le Panthéon|Le Forum|Le Circus Maximus
+1|Quelle danse brésilienne fait vibrer le carnaval de Rio ?|La samba;samba|La salsa|Le tango|La lambada
+1|Comment appelle-t-on la danse classique pratiquée sur des pointes ?|Le ballet;ballet;danse classique|Le hip-hop|Le flamenco|La valse
+1|Quelle saga de films a pour héros Luke Skywalker ?|Star Wars;La Guerre des étoiles|Star Trek|Harry Potter|Le Seigneur des anneaux
+1|Combien de notes compte la gamme do, ré, mi, fa, sol, la, si ?|7;sept|5|6|8
+1|Quel artiste de rue britannique reste anonyme malgré sa célébrité ?|Banksy|Basquiat|Keith Haring|Invader
+2|Quel instrument à cordes, plus grand que le violon, se joue assis, posé entre les jambes ?|Le violoncelle;violoncelle|L'alto|La contrebasse|La viole
+2|Quel instrument en cuivre possède une coulisse ?|Le trombone;trombone|La trompette|Le cor|Le tuba
+2|Comment appelle-t-on la vitesse à laquelle on joue un morceau de musique ?|Le tempo;tempo|Le rythme|La mesure|La nuance
+2|Comment appelle-t-on un tableau représentant des fruits, des fleurs ou des objets ?|Une nature morte;nature morte|Un portrait|Un paysage|Une fresque
+2|Quelle statue grecque sans bras est exposée au Louvre ?|La Vénus de Milo;Vénus de Milo;Venus de Milo|La Victoire de Samothrace|Le Discobole|La Joconde
+2|Quel opéra en forme de voiles domine le port de Sydney ?|L'opéra de Sydney;opéra de Sydney;Sydney Opera House|La Scala|Le Palais Garnier|Le Royal Albert Hall
+2|Quel film Pixar raconte l'histoire d'un rat qui rêve d'être chef à Paris ?|Ratatouille|Le Monde de Nemo|Là-haut|Coco
+2|Quelle héroïne polynésienne de Disney traverse l'océan avec le demi-dieu Maui ?|Vaiana;Moana|Mulan|Pocahontas|Raiponce
+2|Quel magicien gris guide les héros du « Seigneur des anneaux » ?|Gandalf|Saroumane|Dumbledore|Merlin
+2|Quel acteur américain joue Forrest Gump ?|Tom Hanks;Hanks|Tom Cruise|Brad Pitt|Robin Williams
+2|Quelle actrice a joué Hermione dans les films « Harry Potter » ?|Emma Watson;Watson|Emma Stone|Keira Knightley|Natalie Portman
+2|Quelle chanteuse barbadienne a chanté « Umbrella » ?|Rihanna|Beyoncé|Shakira|Nicki Minaj
+2|Quelle chanteuse américaine a chanté « Shake It Off » ?|Taylor Swift;Swift|Katy Perry|Lady Gaga|Ariana Grande
+2|Quel groupe sud-coréen de K-pop a chanté « Dynamite » en 2020 ?|BTS|Blackpink|EXO|Big Bang
+2|Quelle chanteuse franco-malienne a chanté « Djadja » ?|Aya Nakamura;Nakamura|Angèle|Rokia Traoré|Fatoumata Diawara
+2|Quel chanteur belge a chanté « Alors on danse » et « Papaoutai » ?|Stromae|Angèle|Jacques Brel|Maître Gims
+2|Comment s'appellent les récompenses annuelles du cinéma français ?|Les César;César;Césars|Les Oscars|Les Molières|Les Victoires
+2|Quelle danse de rue née à New York est devenue discipline olympique en 2024 ?|Le breaking;breakdance;break dance;breaking|Le hip-hop|La danse contemporaine|Le moonwalk
+2|Quelle danse populaire est originaire de Cuba ?|La salsa;salsa|La samba|Le tango|La valse
+3|Qui a peint « La Liberté guidant le peuple » ?|Eugène Delacroix;Delacroix|Jacques-Louis David|Théodore Géricault|Gustave Courbet
+3|Quel peintre impressionniste est célèbre pour ses danseuses de l'Opéra ?|Edgar Degas;Degas|Claude Monet|Auguste Renoir|Paul Cézanne
+3|Dans quelle ville se trouve le musée du Prado ?|Madrid|Barcelone|Séville|Lisbonne
+3|Quel musée parisien est installé dans une ancienne gare ?|Le musée d'Orsay;Orsay;musée d'Orsay|Le Louvre|Le Centre Pompidou|Le Grand Palais
+3|Quel centre culturel parisien a ses tuyaux colorés à l'extérieur ?|Le Centre Pompidou;Centre Pompidou;Beaubourg|Le musée d'Orsay|La Villette|Le Grand Palais
+3|Quel réalisateur américain a réalisé « Pulp Fiction » ?|Quentin Tarantino;Tarantino|Martin Scorsese|Steven Spielberg|David Fincher
+3|Quel réalisateur a réalisé « Psychose » et « Les Oiseaux » ?|Alfred Hitchcock;Hitchcock|Stanley Kubrick|Orson Welles|Billy Wilder
+3|Quel film sud-coréen a été le premier film non anglophone à remporter l'Oscar du meilleur film, en 2020 ?|Parasite|Old Boy|Squid Game|Burning
+3|Quel acteur a enfin remporté l'Oscar en 2016 pour « The Revenant » ?|Leonardo DiCaprio;DiCaprio|Brad Pitt|Matt Damon|Tom Hardy
+3|Quel acteur américain a incarné le roi T'Challa dans « Black Panther » ?|Chadwick Boseman;Boseman|Michael B. Jordan|Denzel Washington|Idris Elba
+3|Quel festival de cinéma attribue le Lion d'or ?|La Mostra de Venise;Mostra de Venise;Venise|Le Festival de Cannes|La Berlinale|Le Festival de Toronto
+3|Quel chanteur congolais a dirigé le groupe Quartier Latin ?|Koffi Olomidé;Koffi Olomide;Koffi|Papa Wemba|Fally Ipupa|Werrason
+3|Quelle chanteuse capverdienne, qui chantait pieds nus, a interprété « Sodade » ?|Cesária Évora;Cesaria Evora;Évora|Mayra Andrade|Lura|Sara Tavares
+3|Quel chanteur et pianiste aveugle américain était surnommé « The Genius » ?|Ray Charles|Stevie Wonder|Nat King Cole|Little Richard
+3|Quel chanteur français a chanté « La Bohème » et « Emmenez-moi » ?|Charles Aznavour;Aznavour|Jacques Brel|Georges Brassens|Serge Gainsbourg
+3|Quel chanteur nigérian a chanté le tube planétaire « Calm Down » en 2022 ?|Rema|Wizkid|Davido|Burna Boy
+3|Quelle note de musique dure quatre temps ?|La ronde;ronde|La blanche|La noire|La croche
+3|Quel signe placé devant une note l'élève d'un demi-ton ?|Le dièse;dièse;diese|Le bémol|Le bécarre|Le soupir
+3|Quel signe placé devant une note l'abaisse d'un demi-ton ?|Le bémol;bémol;bemol|Le dièse|Le bécarre|La pause
+3|Comment appelle-t-on la voix de femme la plus aiguë ?|Soprano;la soprano|Alto|Mezzo-soprano|Contralto
+4|Qui a peint « Le Déjeuner sur l'herbe », qui a fait scandale en 1863 ?|Édouard Manet;Manet;Edouard Manet|Claude Monet|Gustave Courbet|Auguste Renoir
+4|Quel peintre espagnol a peint « Les Ménines » ?|Diego Vélasquez;Vélasquez;Velazquez|Francisco de Goya|Le Greco|Bartolomé Murillo
+4|Quel peintre autrichien a peint « Le Baiser », couvert de feuilles d'or ?|Gustav Klimt;Klimt|Egon Schiele|Oskar Kokoschka|Alfons Mucha
+4|Quel peintre de la Renaissance a peint « L'École d'Athènes » au Vatican ?|Raphaël;Raphael;Raffaello|Michel-Ange|Titien|Le Caravage
+4|Quel peintre américain projetait la peinture sur la toile, technique du « dripping » ?|Jackson Pollock;Pollock|Mark Rothko|Andy Warhol|Roy Lichtenstein
+4|Quel artiste japonais a réalisé l'estampe « La Grande Vague de Kanagawa » ?|Hokusai;Katsushika Hokusai|Hiroshige|Utamaro|Sesshū
+4|Quel peintre néerlandais composait avec des lignes noires et des couleurs primaires ?|Piet Mondrian;Mondrian|Vincent van Gogh|Rembrandt|Kandinsky
+4|Quel sculpteur suisse est célèbre pour ses silhouettes filiformes comme « L'Homme qui marche » ?|Alberto Giacometti;Giacometti|Auguste Rodin|Constantin Brâncuşi|Henry Moore
+4|Quel architecte franco-suisse a conçu la Cité radieuse de Marseille ?|Le Corbusier;Corbusier|Jean Nouvel|Auguste Perret|Gustave Eiffel
+4|Dans quelle ville se trouve le Rijksmuseum ?|Amsterdam|Rotterdam|Bruxelles|Anvers
+4|Dans quelle ville se trouve la galerie des Offices ?|Florence|Rome|Venise|Milan
+4|Dans quelle ville se trouve le musée de l'Ermitage ?|Saint-Pétersbourg;Saint Petersbourg|Moscou|Kiev|Varsovie
+4|Quel réalisateur a réalisé la trilogie « Le Parrain » ?|Francis Ford Coppola;Coppola|Martin Scorsese|Brian De Palma|Sergio Leone
+4|Quelle actrice kényane a remporté l'Oscar en 2014 pour « 12 Years a Slave » ?|Lupita Nyong'o;Nyong'o;Lupita Nyongo|Viola Davis|Danai Gurira|Octavia Spencer
+4|Quel festival de cinéma attribue l'Ours d'or ?|La Berlinale;Berlinale;festival de Berlin|La Mostra de Venise|Le Festival de Cannes|Le festival de Sundance
+4|Quel compositeur français a écrit « Clair de lune » ?|Claude Debussy;Debussy|Erik Satie|Maurice Ravel|Gabriel Fauré
+4|Quel compositeur allemand a écrit « La Chevauchée des Walkyries » ?|Richard Wagner;Wagner|Johannes Brahms|Richard Strauss|Robert Schumann
+4|Quel compositeur français a écrit l'opéra « Carmen » ?|Georges Bizet;Bizet|Jules Massenet|Charles Gounod|Hector Berlioz
+4|Quel chanteur ivoirien a lancé la mode du coupé-décalé au début des années 2000 ?|Douk Saga;Douk|DJ Arafat|Magic System|Serge Beynaud
+4|Quel chanteur congolais a chanté « Eloko Oyo » ?|Fally Ipupa;Fally|Koffi Olomidé|Ferré Gola|Werrason
+4|Quelle note de musique dure un demi-temps ?|La croche;croche|La noire|La double croche|La blanche
+4|Comment appelle-t-on la voix d'homme la plus grave ?|La basse;basse|Le ténor|Le baryton|Le contre-ténor
+4|Quel luth à cordes pincées accompagne les griots wolofs ?|Le xalam;xalam;khalam|La kora|Le ngoni|Le balafon
+4|Quel instrument à lamelles métalliques se joue avec les pouces, notamment au Zimbabwe ?|La mbira;mbira;sanza|Le balafon|Le djembé|Le xalam
+5|Quel compositeur italien a écrit l'opéra « Le Barbier de Séville » ?|Gioachino Rossini;Rossini|Giuseppe Verdi|Giacomo Puccini|Vincenzo Bellini
+5|Quel compositeur italien a écrit « Madame Butterfly » et « Tosca » ?|Giacomo Puccini;Puccini|Giuseppe Verdi|Gioachino Rossini|Pietro Mascagni
+5|Quel compositeur autrichien a écrit la valse « Le Beau Danube bleu » ?|Johann Strauss fils;Johann Strauss;Strauss|Franz Schubert|Joseph Haydn|Franz Liszt
+5|Quel compositeur, né en Allemagne et installé à Londres, a écrit « Le Messie » ?|Georg Friedrich Haendel;Haendel;Händel|Henry Purcell|Joseph Haydn|Georg Philipp Telemann
+5|Quel peintre a peint « Le Radeau de La Méduse » ?|Théodore Géricault;Géricault;Gericault|Eugène Delacroix|Jacques-Louis David|Ingres
+5|Quel peintre espagnol a peint « Tres de mayo » sur les fusillades de 1808 ?|Francisco de Goya;Goya|Diego Vélasquez|Pablo Picasso|Joan Miró
+5|Quelle architecte irako-britannique a été la première femme à recevoir le prix Pritzker ?|Zaha Hadid;Hadid|Kazuyo Sejima|Odile Decq|Norma Merrick Sklarek
+5|Quel violon à une corde est joué par les femmes touarègues ?|L'imzad;imzad|Le riti|Le kamanche|Le goje
+5|Quel peintre russe est considéré comme un pionnier de l'art abstrait ?|Vassily Kandinsky;Kandinsky|Kasimir Malevitch|Marc Chagall|Ilya Répine
+5|Quel peintre russe a peint le « Carré blanc sur fond blanc » ?|Kasimir Malevitch;Malevitch|Vassily Kandinsky|Marc Chagall|Alexandre Rodtchenko
+5|Quel réalisateur japonais a réalisé « Les Sept Samouraïs » ?|Akira Kurosawa;Kurosawa|Yasujirō Ozu|Hayao Miyazaki|Takeshi Kitano
+5|Quel réalisateur italien a réalisé « La dolce vita » ?|Federico Fellini;Fellini|Roberto Rossellini|Luchino Visconti|Sergio Leone
+5|Quel réalisateur suédois a réalisé « Le Septième Sceau » ?|Ingmar Bergman;Bergman|Lars von Trier|Carl Theodor Dreyer|Roy Andersson
+5|Quel style architectural médiéval est connu pour ses voûtes en ogive et ses vitraux ?|Le gothique;gothique|Le roman|Le baroque|Le néoclassique
+5|Quel mouvement artistique du XVIIe siècle se caractérise par l'exubérance et le mouvement ?|Le baroque;baroque|Le classicisme|Le gothique|Le romantisme
+5|Quel peintre mexicain a réalisé de grandes fresques murales et a épousé Frida Kahlo ?|Diego Rivera;Rivera|David Alfaro Siqueiros|José Clemente Orozco|Rufino Tamayo
+
+1|Quel éléphanteau de Disney vole grâce à ses très grandes oreilles ?|Dumbo|Babar|Bambi|Jumbo
+1|Quelle famille jaune de Springfield est la vedette d'un célèbre dessin animé ?|Les Simpson;Simpson;les Simpsons|Les Pierrafeu|Les Griffin|Les Indestructibles
+2|Quelle poupée mannequin américaine a été lancée en 1959 ?|Barbie|Bratz|Polly Pocket|Poupette
+2|Quel film du studio Ghibli met en scène un gros esprit de la forêt tout doux ?|Mon voisin Totoro;Totoro|Le Voyage de Chihiro|Princesse Mononoké|Ponyo
+3|Quel chanteur américain a chanté « Purple Rain » ?|Prince|Michael Jackson|Lionel Richie|Stevie Wonder
+3|Quel chanteur et pianiste britannique a chanté « Rocket Man » ?|Elton John|Freddie Mercury|David Bowie|Phil Collins
+3|Quel groupe de rock irlandais est mené par le chanteur Bono ?|U2|Coldplay|Oasis|The Cranberries
+3|Quel rappeur canadien a chanté « Hotline Bling » ?|Drake|The Weeknd|Kanye West|Jay-Z
+3|Quel compositeur américain a écrit les musiques de « Star Wars » et des « Dents de la mer » ?|John Williams;Williams|Hans Zimmer|Ennio Morricone|Howard Shore
+3|Quel réalisateur néo-zélandais a porté « Le Seigneur des anneaux » au cinéma ?|Peter Jackson;Jackson|James Cameron|Ridley Scott|Taika Waititi
+3|Quel acteur britannique a incarné James Bond de 2006 à 2021 ?|Daniel Craig;Craig|Pierce Brosnan|Sean Connery|Roger Moore
+4|Quel compositeur allemand a signé les musiques du « Roi lion » et de « Gladiator » ?|Hans Zimmer;Zimmer|John Williams|Ennio Morricone|Alan Menken
+4|Quel acteur et réalisateur français a signé « Bienvenue chez les Ch'tis » ?|Dany Boon;Boon|Kad Merad|Jamel Debbouze|Gad Elmaleh
+4|Quel compositeur italien a écrit la musique du « Bon, la Brute et le Truand » ?|Ennio Morricone;Morricone|Nino Rota|Hans Zimmer|John Williams
+5|Quel architecte américano-canadien a conçu le musée Guggenheim de Bilbao ?|Frank Gehry;Gehry|Renzo Piano|Norman Foster|Jean Nouvel
+5|Quel groupe britannique de hard rock a joué « Smoke on the Water » ?|Deep Purple|Led Zeppelin|Black Sabbath|The Who

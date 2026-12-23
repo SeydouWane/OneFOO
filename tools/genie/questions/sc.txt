@@ -139,3 +139,114 @@
 5|Quelle est la plus grande lune du système solaire ?|Ganymède;Ganymede|Titan|Callisto|Io
 5|Quel élément chimique a pour symbole W ?|Le tungstène;tungstène;tungstene;wolfram|Le xénon|Le vanadium|Le tellure
 5|Quelle unité mesure l'intensité du courant électrique ?|L'ampère;ampère;ampere|Le volt|L'ohm|Le watt
+
+# ---------------------------------------------------------------- ajouts (décembre 2026)
+1|Quel organe nous permet de penser et commande tout le corps ?|Le cerveau;cerveau|Le cœur|Le foie|L'estomac
+1|À quelle température l'eau gèle-t-elle ?|0 °C;0;zéro degré;0 degré|100 °C|10 °C|4 °C
+1|Quel est le plus lourd des animaux terrestres ?|L'éléphant d'Afrique;éléphant;éléphant d'Afrique|L'hippopotame|Le rhinocéros blanc|La girafe
+1|Comment appelle-t-on le petit de la grenouille ?|Le têtard;têtard;tetard|La larve|Le crapaud|L'alevin
+1|Comment appelle-t-on le petit de la vache ?|Le veau;veau|Le poulain|L'agneau|Le chevreau
+1|Quel sens est lié au nez ?|L'odorat;odorat|Le goût|L'ouïe|Le toucher
+1|Quelle partie de la plante capte la lumière du soleil ?|La feuille;feuille;feuilles|La racine|La tige|La graine
+1|Quel insecte se transforme en papillon ?|La chenille;chenille|La fourmi|La coccinelle|Le criquet
+1|Quel métal est attiré par un aimant ?|Le fer;fer|L'or|L'aluminium|Le cuivre
+1|Quel animal marin possède huit bras munis de ventouses ?|La pieuvre;pieuvre;poulpe|La méduse|Le calmar|L'étoile de mer
+1|Quel instrument mesure la température ?|Le thermomètre;thermomètre;thermometre|Le baromètre|La balance|Le chronomètre
+1|Quels organes permettent aux poissons de respirer dans l'eau ?|Les branchies;branchies|Les poumons|Les nageoires|Les écailles
+1|Quel animal d'Australie se déplace en sautant et porte son petit dans une poche ?|Le kangourou;kangourou|Le koala|L'ornithorynque|Le wombat
+1|~Combien de temps la Terre met-elle pour faire le tour du Soleil ?|Environ 365 jours|Environ 30 jours|Environ 24 heures|Environ 10 ans
+1|Combien de couleurs compte-t-on traditionnellement dans l'arc-en-ciel ?|7;sept|5|6|9
+1|De quoi un animal carnivore se nourrit-il ?|De viande;viande;de la viande|De plantes|De fruits|De graines
+1|Quel est l'état de l'eau lorsqu'elle devient de la glace ?|Solide;l'état solide;état solide|Liquide|Gazeux|Vapeur
+1|Combien d'heures compte une journée ?|24;vingt-quatre|12|20|36
+1|Quel grand dinosaure carnivore porte un nom qui signifie « roi des lézards tyrans » ?|Le tyrannosaure;tyrannosaure;T. rex;Tyrannosaurus|Le diplodocus|Le tricératops|Le vélociraptor
+1|Quelle étoile semble rester fixe et indique le nord ?|L'étoile Polaire;étoile Polaire;Polaire|Sirius|L'étoile du Berger|Bételgeuse
+2|Quel est le symbole chimique de l'or ?|Au|Or|Ag|Go
+2|Comment appelle-t-on la science qui étudie les astres ?|L'astronomie;astronomie|La géographie|La géologie|La météorologie
+2|Comment appelle-t-on la science qui étudie les êtres vivants ?|La biologie;biologie|La géologie|La physique|La chimie
+2|Comment appelle-t-on un animal qui mange à la fois des plantes et de la viande ?|Un omnivore;omnivore|Un herbivore|Un carnivore|Un insectivore
+2|Comment appelle-t-on un animal actif surtout la nuit ?|Nocturne;un animal nocturne|Diurne|Crépusculaire|Migrateur
+2|Comment appelle-t-on le changement de peau d'un serpent ?|La mue;mue|La métamorphose|L'éclosion|L'hibernation
+2|Quelle vitamine la peau fabrique-t-elle grâce au soleil ?|La vitamine D;vitamine D;D|La vitamine C|La vitamine A|La vitamine B12
+2|Quel insecte transmet le paludisme ?|Le moustique;moustique;anophèle;moustique anophèle|La mouche tsé-tsé|La puce|La tique
+2|Comment appelle-t-on le passage de l'eau liquide à l'état de vapeur ?|L'évaporation;évaporation;vaporisation|La condensation|La fusion|La solidification
+2|Comment appelle-t-on les animaux qui possèdent une colonne vertébrale ?|Les vertébrés;vertébrés;vertebres|Les mollusques|Les arthropodes|Les cnidaires
+2|Quelle est la plus petite unité vivante d'un organisme ?|La cellule;cellule|L'atome|La molécule|Le tissu
+2|Comment appelle-t-on la couche de gaz qui entoure la Terre ?|L'atmosphère;atmosphère;atmosphere|La lithosphère|L'hydrosphère|La biosphère
+2|Comment appelle-t-on la vague géante provoquée par un séisme sous la mer ?|Un tsunami;tsunami;raz-de-marée|Un cyclone|Une marée noire|Un mascaret
+2|Comment appelle-t-on les cellules du système nerveux ?|Les neurones;neurones;neurone|Les globules|Les plaquettes|Les hormones
+2|Quel pigment vert permet aux plantes de capter la lumière ?|La chlorophylle;chlorophylle|La mélanine|Le carotène|L'hémoglobine
+2|Comment appelle-t-on le transport du pollen d'une fleur à une autre ?|La pollinisation;pollinisation|La germination|La photosynthèse|La fécondation
+2|Quel phénomène, renforcé par certains gaz, réchauffe la Terre ?|L'effet de serre;effet de serre|La couche d'ozone|L'érosion|La convection
+2|Quelle maladie contagieuse, fréquente chez l'enfant, provoque des boutons qui démangent ?|La varicelle;varicelle|La rougeole|La rubéole|Les oreillons
+2|Quelle planète possède une immense tempête appelée la Grande Tache rouge ?|Jupiter|Mars|Saturne|Neptune
+2|Quel virus a provoqué la pandémie de Covid-19 ?|Le SARS-CoV-2;SARS-CoV-2;coronavirus|Le VIH|Le virus Ebola|Le virus H1N1
+3|Quel est le symbole chimique du fer ?|Fe|Fr|Fi|F
+3|Quelle est la formule chimique du dioxyde de carbone ?|CO2|CO|C2O|O2C
+3|Quel groupe sanguin est appelé « donneur universel » ?|O négatif;O-;O negatif|AB positif|A positif|B négatif
+3|Quelle unité mesure la puissance électrique ?|Le watt;watt;W|Le volt|L'ampère|L'ohm
+3|Quelle unité mesure la tension électrique ?|Le volt;volt;V|Le watt|Le joule|Le newton
+3|Quelle unité mesure l'intensité d'un son ?|Le décibel;décibel;dB|Le hertz|Le lux|Le pascal
+3|Quelle grande galaxie spirale est la plus proche de la Voie lactée ?|La galaxie d'Andromède;Andromède;Andromede|Le Grand Nuage de Magellan|La galaxie du Triangle|La galaxie du Sombrero
+3|Quelle comète revient près du Soleil environ tous les 76 ans ?|La comète de Halley;Halley;comète de Halley|La comète Hale-Bopp|La comète Shoemaker-Levy|La comète de Encke
+3|Quel est le plus grand poisson du monde ?|Le requin-baleine;requin baleine|Le grand requin blanc|L'espadon|Le thon rouge
+3|Quel petit oiseau est capable de voler en marche arrière ?|Le colibri;colibri;oiseau-mouche|Le moineau|L'hirondelle|Le martin-pêcheur
+3|Quelle particule du noyau de l'atome porte une charge positive ?|Le proton;proton|Le neutron|L'électron|Le neutrino
+3|Quelle particule du noyau de l'atome n'a pas de charge électrique ?|Le neutron;neutron|Le proton|L'électron|Le quark
+3|Quel élément chimique est le plus abondant dans l'Univers ?|L'hydrogène;hydrogène;hydrogene;H|L'hélium|L'oxygène|Le carbone
+3|Quel élément chimique de symbole C est la base de la chimie du vivant ?|Le carbone;carbone|Le calcium|Le chlore|Le cuivre
+3|Quelle partie de la cellule contient l'ADN chez les animaux et les plantes ?|Le noyau;noyau|La membrane|Le cytoplasme|La paroi
+3|Quel physicien britannique, auteur d'« Une brève histoire du temps », a étudié les trous noirs ?|Stephen Hawking;Hawking|Isaac Newton|Paul Dirac|Peter Higgs
+3|Quel robot de la NASA explore le cratère Jezero sur Mars depuis 2021 ?|Perseverance|Curiosity|Opportunity|Spirit
+3|Comment appelle-t-on l'explosion très lumineuse d'une étoile en fin de vie ?|Une supernova;supernova|Une nébuleuse|Une comète|Un pulsar
+3|Quelle unité de distance correspond au trajet de la lumière en un an ?|L'année-lumière;année-lumière;annee lumiere|Le parsec|L'unité astronomique|Le mille marin
+3|Quelle maladie peut être causée par un manque de fer dans le sang ?|L'anémie;anémie;anemie|Le diabète|Le scorbut|L'asthme
+3|Quel organe l'hépatite touche-t-elle ?|Le foie;foie|Les poumons|Les reins|Le cœur
+3|Quel nerf transmet les images de l'œil au cerveau ?|Le nerf optique;nerf optique|Le nerf auditif|Le nerf sciatique|Le nerf vague
+3|Quel arbre de Californie est le plus haut du monde ?|Le séquoia;séquoia;sequoia|Le baobab|L'eucalyptus|Le chêne
+3|Quel félin est le seul à vivre en groupe, appelé une troupe ?|Le lion;lion|Le tigre|Le guépard|Le léopard
+3|Quel animal marin peut faire repousser un bras perdu ?|L'étoile de mer;étoile de mer|L'oursin|Le crabe|La méduse
+3|Comment appelle-t-on l'ensemble formé par les êtres vivants et leur milieu ?|Un écosystème;écosystème;ecosysteme|Une espèce|Une population|Un biotope
+3|Quel gaz à effet de serre est notamment produit par la digestion des vaches ?|Le méthane;méthane;methane;CH4|L'ozone|L'hydrogène|L'argon
+3|Comment appelle-t-on l'énergie tirée de la chaleur du sous-sol ?|La géothermie;géothermie;énergie géothermique|La biomasse|L'énergie marémotrice|L'hydroélectricité
+4|Quelle unité mesure la fréquence ?|Le hertz;hertz;Hz|Le décibel|Le watt|Le lumen
+4|Quel groupe sanguin est appelé « receveur universel » ?|AB positif;AB+;AB|O négatif|A négatif|B positif
+4|Quelle planète tourne couchée sur le côté, avec un axe presque horizontal ?|Uranus|Neptune|Saturne|Vénus
+4|Quel physicien français a découvert la radioactivité en 1896 ?|Henri Becquerel;Becquerel|Pierre Curie|Paul Langevin|André-Marie Ampère
+4|Quel astronome allemand a énoncé les lois du mouvement des planètes ?|Johannes Kepler;Kepler|Tycho Brahe|Copernic|Galilée
+4|Quelle sonde est devenue en 2012 le premier objet humain à quitter l'héliosphère ?|Voyager 1|Pioneer 10|New Horizons|Voyager 2
+4|Quel volcan de Mars est la plus haute montagne connue du système solaire ?|Olympus Mons;Olympus|Ascraeus Mons|Le Mauna Kea|L'Everest
+4|Quelle est l'étoile la plus brillante du ciel nocturne ?|Sirius|L'étoile Polaire|Bételgeuse|Véga
+4|Dans quelle constellation se trouve l'étoile Polaire ?|La Petite Ourse;Petite Ourse|La Grande Ourse|Orion|Cassiopée
+4|Quelle couche de l'atmosphère est la plus proche du sol ?|La troposphère;troposphère;troposphere|La stratosphère|La mésosphère|La thermosphère
+4|Quelle roche volcanique sombre se forme par le refroidissement rapide de la lave ?|Le basalte;basalte|Le granite|Le calcaire|Le marbre
+4|À la fin de quelle période les dinosaures non aviens ont-ils disparu ?|Le Crétacé;Crétacé;Cretace|Le Jurassique|Le Trias|Le Permien
+4|~Quelle est la vitesse approximative du son dans l'air ?|Environ 340 m/s|Environ 34 m/s|Environ 3 400 m/s|Environ 300 000 km/s
+4|Quel élément chimique a pour symbole Na ?|Le sodium;sodium|L'azote|Le néon|Le nickel
+4|Quel élément chimique a pour symbole Pb ?|Le plomb;plomb|Le phosphore|Le platine|Le potassium
+4|Quelle maladie le vaccin BCG protège-t-il ?|La tuberculose;tuberculose|La rougeole|La polio|Le tétanos
+4|Quelle maladie virale est transmise par le moustique tigre et provoque une forte fièvre ?|La dengue;dengue|Le paludisme|La peste|Le choléra
+4|Quelle partie de l'œil agit comme une lentille pour faire la mise au point ?|Le cristallin;cristallin|La rétine|La pupille|La cornée
+4|Quel est le plus gros muscle du corps humain ?|Le grand fessier;grand fessier;fessier|Le biceps|Le quadriceps|Le cœur
+4|Dans quels organites de la cellule végétale se déroule la photosynthèse ?|Les chloroplastes;chloroplastes;chloroplaste|Les mitochondries|Les ribosomes|Les vacuoles
+4|Quel oiseau de mer possède la plus grande envergure d'ailes ?|L'albatros;albatros;albatros hurleur|Le pélican|Le goéland|Le condor
+4|Quel mammifère a la plus longue gestation, environ 22 mois ?|L'éléphant;éléphant;elephant|La baleine bleue|La girafe|Le rhinocéros
+5|Quel naturaliste suédois a créé la nomenclature à deux noms latins des espèces ?|Carl von Linné;Linné;Linne;Linnaeus|Buffon|Lamarck|Cuvier
+5|Quel naturaliste français a proposé une théorie de l'évolution dès 1809 ?|Jean-Baptiste de Lamarck;Lamarck|Georges Cuvier|Buffon|Étienne Geoffroy Saint-Hilaire
+5|Quel médecin américain a mis au point le premier vaccin injectable contre la polio ?|Jonas Salk;Salk|Albert Sabin|Edward Jenner|Robert Koch
+5|Quelle chimiste britannique a réalisé le célèbre « cliché 51 » de l'ADN ?|Rosalind Franklin;Franklin|Dorothy Hodgkin|Marie Curie|Barbara McClintock
+5|Quel satellite de Jupiter est le corps le plus volcanique du système solaire ?|Io|Europe|Callisto|Ganymède
+5|Quelle enzyme de la salive commence la digestion de l'amidon ?|L'amylase;amylase|La pepsine|La lipase|La trypsine
+5|Comment appelle-t-on la division d'une cellule en deux cellules identiques ?|La mitose;mitose|La méiose|La fécondation|L'apoptose
+5|Combien de vertèbres cervicales l'être humain possède-t-il ?|7;sept|5|12|33
+5|Quel physicien danois a proposé en 1913 un modèle de l'atome à orbites ?|Niels Bohr;Bohr|Werner Heisenberg|Erwin Schrödinger|Enrico Fermi
+5|Quelle particule, prévue en 1964, a été détectée au CERN en 2012 ?|Le boson de Higgs;boson de Higgs;Higgs|Le neutrino|Le quark top|Le graviton
+5|Quel gaz noble est le plus abondant dans l'air ?|L'argon;argon|Le néon|L'hélium|Le krypton
+5|Comment appelle-t-on l'unité de mesure de la radioactivité ?|Le becquerel;becquerel;Bq|Le sievert|Le gray|Le curie
+5|Quelle hormone, produite par les surrénales, prépare le corps à réagir au danger ?|L'adrénaline;adrénaline;adrenaline;épinéphrine|L'insuline|La mélatonine|La thyroxine
+5|Quelle hormone, sécrétée la nuit, règle le cycle du sommeil ?|La mélatonine;mélatonine;melatonine|L'adrénaline|Le cortisol|L'insuline
+5|Comment appelle-t-on la partie du cerveau qui règle la faim, la soif et la température ?|L'hypothalamus;hypothalamus|Le cervelet|L'hippocampe|Le bulbe rachidien
+5|Quelle structure du cerveau joue un rôle clé dans la mémoire ?|L'hippocampe;hippocampe|Le cervelet|L'hypothalamus|L'amygdale
+5|~Quel est le nom scientifique du chimpanzé ?|Pan troglodytes|Homo erectus|Gorilla gorilla|Pongo pygmaeus
+5|Quel physicien autrichien a imaginé une célèbre expérience de pensée avec un chat ?|Erwin Schrödinger;Schrödinger;Schrodinger|Werner Heisenberg|Wolfgang Pauli|Ludwig Boltzmann
+5|Quel nom donne-t-on à la limite d'un trou noir au-delà de laquelle rien ne s'échappe ?|L'horizon des événements;horizon des événements;horizon|La singularité|Le disque d'accrétion|La photosphère

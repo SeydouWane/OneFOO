@@ -124,3 +124,200 @@
 5|Quel pays est en surbrillance sur la carte ?|Le Cap-Vert;Cap-Vert;Cap Vert;Cabo Verde|Les Comores|Sao Tomé-et-Principe|Les Seychelles|@carte:af:CV
 5|À quel pays appartient ce drapeau ?|Le Kenya;Kenya|Le Soudan du Sud|L'Ouganda|Le Malawi|@drapeau:KE
 5|À quel pays appartient ce drapeau ?|Le Niger;Niger|L'Inde|La Côte d'Ivoire|L'Irlande|@drapeau:NE
+
+# ---------------------------------------------------------------- ajouts (décembre 2026)
+1|Quelle est la capitale du Ghana ?|Accra|Kumasi|Lomé|Abuja
+1|Quelle est la capitale du Niger ?|Niamey|Agadez|Zinder|Bamako
+1|Quelle est la capitale du Togo ?|Lomé;Lome|Cotonou|Accra|Kara
+1|Quelle est la capitale de l'Algérie ?|Alger|Oran|Constantine|Tunis
+1|Quelle est la capitale de la Tunisie ?|Tunis|Sfax|Sousse|Alger
+1|Quelle est la capitale du Cameroun ?|Yaoundé;Yaounde|Douala|Garoua|Bafoussam
+1|Quelle est la capitale du Gabon ?|Libreville|Port-Gentil|Franceville|Malabo
+1|Quelle ville est la capitale économique de la Côte d'Ivoire ?|Abidjan|Bouaké|San-Pédro|Korhogo
+1|Quel animal d'Afrique est le plus haut du monde ?|La girafe;girafe|L'éléphant|L'autruche|Le chameau
+1|Quel animal rayé noir et blanc vit en troupeaux dans la savane ?|Le zèbre;zèbre;zebre|L'okapi|Le gnou|L'antilope
+1|Quel animal, dont le nom signifie « cheval de rivière », passe ses journées dans l'eau ?|L'hippopotame;hippopotame|Le rhinocéros|Le crocodile|Le lamantin
+1|Quel petit renard du Sahara est reconnaissable à ses très grandes oreilles ?|Le fennec;fennec|Le chacal|Le caracal|La gerboise
+1|Quel plat de semoule de blé est emblématique du Maghreb ?|Le couscous;couscous|Le tajine|La chorba|La pastilla
+1|Quel attaquant égyptien de Liverpool est surnommé le « Pharaon » ?|Mohamed Salah;Salah;Mo Salah|Riyad Mahrez|Sadio Mané|Achraf Hakimi
+1|Quel parti Nelson Mandela a-t-il dirigé ?|L'ANC;ANC;Congrès national africain|L'Inkatha|Le Parti national|L'UNITA
+1|Quel pays est en surbrillance sur la carte ?|Le Sénégal;Sénégal;Senegal|La Mauritanie|La Gambie|La Guinée|@carte:af:SN
+1|Quel pays est en surbrillance sur la carte ?|Le Maroc;Maroc|L'Algérie|La Tunisie|La Mauritanie|@carte:af:MA
+2|Quel pays est en surbrillance sur la carte ?|La Libye;Libye|L'Égypte|Le Tchad|Le Soudan|@carte:af:LY
+1|Quel pays est en surbrillance sur la carte ?|Le Kenya;Kenya|La Tanzanie|L'Ouganda|La Somalie|@carte:af:KE
+2|À quel pays appartient ce drapeau ?|L'Égypte;Egypte|Le Soudan|La Jordanie|Le Koweït|@drapeau:EG
+2|À quel pays appartient ce drapeau ?|La Tunisie;Tunisie|La Turquie|Le Maroc|L'Algérie|@drapeau:TN
+2|Quelle est la capitale de l'Angola ?|Luanda|Maputo|Huambo|Kinshasa
+2|Quelle est la capitale de l'Ouganda ?|Kampala|Entebbe|Kigali|Nairobi
+2|Quelle est la capitale du Rwanda ?|Kigali|Butare|Kampala|Gitega
+2|Quelle est la capitale du Zimbabwe ?|Harare|Bulawayo|Lusaka|Gaborone
+2|Quelle est la capitale de la Zambie ?|Lusaka|Ndola|Harare|Lilongwe
+2|Quelle est la capitale du Tchad ?|N'Djamena;Ndjamena;N'Djaména|Moundou|Abéché|Bangui
+2|Quelle est la capitale de Madagascar ?|Antananarivo;Tananarive|Toamasina|Mahajanga|Antsirabe
+2|Quelle est la capitale de la Guinée-Bissau ?|Bissau|Bafatá|Conakry|Banjul
+2|Quelle est la capitale de la Gambie ?|Banjul|Serekunda|Bissau|Brikama
+2|Quelle ville est la capitale économique du Maroc ?|Casablanca|Marrakech|Tanger|Fès
+2|Quelle ville marocaine est surnommée la « ville rouge » ?|Marrakech|Fès|Meknès|Agadir
+2|Quelle ville égyptienne, fondée par Alexandre le Grand, avait un phare célèbre ?|Alexandrie|Louxor|Assouan|Port-Saïd
+2|Quel pays est surnommé le « pays des mille collines » ?|Le Rwanda;Rwanda|Le Burundi|L'Ouganda|Le Malawi
+2|Quel pays occupe la pointe de la Corne de l'Afrique ?|La Somalie;Somalie|L'Érythrée|Le Kenya|Le Soudan
+2|Combien de pays africains sont membres de l'ONU ?|54;cinquante-quatre|48|52|56
+2|Dans quel pays se trouve le Kilimandjaro ?|La Tanzanie;Tanzanie|Le Kenya|L'Ouganda|L'Éthiopie
+2|Quel est le deuxième plus long fleuve d'Afrique ?|Le Congo;Congo;fleuve Congo|Le Niger|Le Zambèze|L'Orange
+2|Quelle chaîne de montagnes traverse le Maroc, l'Algérie et la Tunisie ?|L'Atlas;Atlas|Le Hoggar|Le Rif|Le Tibesti
+2|Quel parc tanzanien est célèbre pour la grande migration des gnous ?|Le Serengeti;Serengeti|Le Kruger|L'Etosha|Le Virunga
+2|Quelle île de Tanzanie est célèbre pour ses épices et sa vieille ville de Stone Town ?|Zanzibar|Pemba|Mafia|Lamu
+2|Quel nom portait la RD Congo de 1971 à 1997 ?|Le Zaïre;Zaïre;Zaire|La Rhodésie|Le Katanga|L'Oubangui
+2|Quel peuple nomade du Sahara est surnommé les « hommes bleus » ?|Les Touaregs;Touareg;Touaregs|Les Peuls|Les Berbères du Rif|Les Toubous
+2|Quel peuple d'Afrique de l'Est est célèbre pour ses guerriers drapés de rouge ?|Les Masaï;Masaï;Massaï;Maasai|Les Zoulous|Les Touaregs|Les Himbas
+2|Quel est le surnom de l'équipe de football du Nigeria ?|Les Super Eagles;Super Eagles|Les Black Stars|Les Léopards|Les Étalons
+2|Quel est le surnom de l'équipe de football du Maroc ?|Les Lions de l'Atlas;Lions de l'Atlas|Les Fennecs|Les Pharaons|Les Aigles de Carthage
+2|Quel est le surnom de l'équipe de football de Côte d'Ivoire ?|Les Éléphants;Éléphants;Elephants|Les Écureuils|Les Étalons|Les Panthères
+2|Quel est le surnom de l'équipe de football d'Égypte ?|Les Pharaons;Pharaons|Les Fennecs|Les Aigles|Les Faucons
+2|Quel pays a remporté le plus de Coupes d'Afrique des nations ?|L'Égypte;Egypte|Le Cameroun|Le Ghana|Le Nigeria
+2|Quel attaquant ivoirien, légende de Chelsea, a été deux fois Ballon d'or africain ?|Didier Drogba;Drogba|Yaya Touré|Samuel Eto'o|Emmanuel Adebayor
+2|Quel pays est le premier producteur mondial de cacao ?|La Côte d'Ivoire;Côte d'Ivoire;Cote d'Ivoire|Le Ghana|Le Brésil|Le Cameroun
+2|Quelle boisson est originaire des hauts plateaux d'Éthiopie ?|Le café;café|Le thé|Le cacao|Le maté
+2|Quel tissu imprimé à la cire est très porté en Afrique de l'Ouest ?|Le wax;wax|Le bogolan|Le kente|Le bazin
+2|Quel plat de riz à la tomate est au cœur d'une rivalité entre le Nigeria et le Ghana ?|Le riz jollof;jollof;riz jollof;jollof rice|Le riz gras|Le thiéboudienne|Le waakye
+2|Quel plat ivoirien est fait de semoule de manioc fermentée ?|L'attiéké;attiéké;attieke|Le foutou|Le garba|L'alloco
+2|Quel genre musical nigérian est porté par Burna Boy et Wizkid ?|L'afrobeats;afrobeats;afrobeat|Le highlife|Le coupé-décalé|Le zouglou
+2|Quels primates ne vivent naturellement qu'à Madagascar ?|Les lémuriens;lémuriens;lemuriens;lémurien|Les ouistitis|Les gibbons|Les mandrills
+2|Quel pays est en surbrillance sur la carte ?|Le Ghana;Ghana|Le Togo|La Côte d'Ivoire|Le Burkina Faso|@carte:af:GH
+2|Quel pays est en surbrillance sur la carte ?|La Tanzanie;Tanzanie|Le Kenya|Le Mozambique|La Zambie|@carte:af:TZ
+2|Quel pays est en surbrillance sur la carte ?|La Mauritanie;Mauritanie|Le Mali|Le Maroc|Le Sénégal|@carte:af:MR
+2|Quel pays est en surbrillance sur la carte ?|Le Niger;Niger|Le Mali|Le Tchad|Le Nigeria|@carte:af:NE
+2|Quel pays est en surbrillance sur la carte ?|L'Angola;Angola|La Namibie|La Zambie|La RD Congo|@carte:af:AO
+2|À quel pays appartient ce drapeau ?|La Guinée;Guinée;Guinee|Le Mali|Le Sénégal|Le Cameroun|@drapeau:GN
+2|À quel pays appartient ce drapeau ?|L'Éthiopie;Ethiopie|Le Ghana|Le Bénin|La Bolivie|@drapeau:ET
+2|À quel pays appartient ce drapeau ?|Le Gabon;Gabon|Le Rwanda|La Sierra Leone|Le Tchad|@drapeau:GA
+2|À quel pays appartient ce drapeau ?|Le Bénin;Benin|Le Togo|Le Ghana|Madagascar|@drapeau:BJ
+2|À quel pays appartient ce drapeau ?|La RD Congo;RD Congo;RDC;République démocratique du Congo|Le Congo|La Tanzanie|La Namibie|@drapeau:CD
+2|À quel pays appartient ce drapeau ?|La Tanzanie;Tanzanie|La RD Congo|La Namibie|Les Seychelles|@drapeau:TZ
+3|Quelle est la capitale du Mozambique ?|Maputo|Beira|Luanda|Lilongwe
+3|Quelle est la capitale de la Somalie ?|Mogadiscio;Mogadishu|Hargeisa|Djibouti|Asmara
+3|Quelle est la capitale de la Centrafrique ?|Bangui|Bria|Yaoundé|N'Djamena
+3|Quelle est la capitale de la Namibie ?|Windhoek|Walvis Bay|Gaborone|Swakopmund
+3|Quelle est la capitale de la Sierra Leone ?|Freetown|Bo|Monrovia|Conakry
+3|Quelle est la capitale du Liberia ?|Monrovia|Freetown|Buchanan|Yamoussoukro
+3|Quelle est la capitale de la Libye ?|Tripoli|Benghazi|Syrte|Tunis
+3|Quelle est la capitale du Soudan ?|Khartoum|Omdurman|Port-Soudan|Djouba
+3|Quelle ville est la capitale économique du Cameroun ?|Douala|Yaoundé|Garoua|Kribi
+3|Quelle ville est la capitale économique du Bénin ?|Cotonou|Porto-Novo|Parakou|Ouidah
+3|Quelle ville a été la capitale du Nigeria avant Abuja ?|Lagos|Ibadan|Kano|Port Harcourt
+3|Quelle ville sud-africaine accueille le Parlement ?|Le Cap;Cap;Cape Town|Johannesburg|Durban|Bloemfontein
+3|Combien de capitales l'Afrique du Sud compte-t-elle ?|3;trois|1|2|4
+3|Quel nom porte le Swaziland depuis 2018 ?|L'Eswatini;Eswatini|Le Lesotho|Le Zoulouland|Le Ngwane
+3|Quel ancien nom portait le Ghana sous la colonisation britannique ?|La Côte-de-l'Or;Côte-de-l'Or;Gold Coast;Côte de l'Or|La Côte-d'Ivoire|La Côte des Esclaves|La Haute-Volta
+3|Quel ancien nom portait le Zimbabwe ?|La Rhodésie du Sud;Rhodésie du Sud;Rhodésie|Le Nyassaland|Le Bechuanaland|Le Tanganyika
+3|Quel pays s'appelait autrefois l'Abyssinie ?|L'Éthiopie;Ethiopie|L'Érythrée|La Somalie|Le Soudan
+3|Quel est le plus petit pays d'Afrique par la superficie ?|Les Seychelles;Seychelles|Maurice|Sao Tomé-et-Principe|Les Comores
+3|Quel désert côtier longe l'océan Atlantique en Namibie ?|Le Namib;Namib|Le Kalahari|Le Karoo|L'Ogaden
+3|Quel fleuve forme les chutes Victoria ?|Le Zambèze;Zambèze;Zambeze|Le Limpopo|Le Congo|L'Orange
+3|Quel barrage égyptien a créé le lac Nasser ?|Le barrage d'Assouan;Assouan;haut barrage d'Assouan|Le barrage de la Renaissance|Le barrage de Kariba|Le barrage d'Akosombo
+3|Comment appelle-t-on la grande fracture géologique qui traverse l'Afrique de l'Est ?|La vallée du Rift;Rift;Grand Rift|La dorsale atlantique|La faille de San Andreas|Le bouclier africain
+3|Quel bras de mer sépare Madagascar du continent africain ?|Le canal du Mozambique;canal du Mozambique|Le golfe d'Aden|Le golfe de Guinée|Le détroit de Bab-el-Mandeb
+3|Quel désert couvre la plus grande partie du Botswana ?|Le Kalahari;Kalahari|Le Namib|Le Sahara|Le Ténéré
+3|Quelle réserve kényane prolonge le parc du Serengeti ?|Le Masai Mara;Masai Mara;Maasai Mara|L'Amboseli|Le Tsavo|Le Ngorongoro
+3|Quel est le plus grand parc national d'Afrique du Sud ?|Le parc Kruger;Kruger;parc national Kruger|L'Etosha|Le Serengeti|Le Hwange
+3|~Lequel de ces animaux ne fait PAS partie des « Big Five » ?|La girafe|Le lion|L'éléphant|Le buffle
+3|Quel dirigeant a gouverné la Libye de 1969 à 2011 ?|Mouammar Kadhafi;Kadhafi;Kadafi|Hosni Moubarak|Ben Ali|Idriss Ier
+3|En quelle année Nelson Mandela est-il devenu président de l'Afrique du Sud ?|1994|1990|1999|1989
+3|Sur quelle île Nelson Mandela a-t-il été emprisonné pendant 18 ans ?|Robben Island;Robben|Gorée|Zanzibar|Sainte-Hélène
+3|Quelle guerre s'est achevée en 1962 avec les accords d'Évian ?|La guerre d'Algérie;guerre d'Algérie;guerre d'indépendance algérienne|La guerre d'Indochine|La guerre du Rif|La guerre du Biafra
+3|Qui fut le premier président du Kenya indépendant ?|Jomo Kenyatta;Kenyatta|Daniel arap Moi|Mwai Kibaki|Tom Mboya
+3|Quel dirigeant a gouverné le Zimbabwe de 1980 à 2017 ?|Robert Mugabe;Mugabe|Joshua Nkomo|Emmerson Mnangagwa|Ian Smith
+3|Quel empereur d'Éthiopie a été renversé en 1974 ?|Haïlé Sélassié;Haile Selassie;Hailé Sélassié|Ménélik II|Mengistu|Tewodros II
+3|Quel chef malinké a combattu les troupes françaises à la fin du XIXe siècle ?|Samory Touré;Samory;Samori Touré|Soundiata Keïta|Béhanzin|El Hadj Omar
+3|Quel chanteur malien, surnommé la « voix d'or de l'Afrique », a chanté « Madan » ?|Salif Keïta;Salif Keita|Ali Farka Touré|Habib Koité|Toumani Diabaté
+3|Quel chanteur ivoirien de reggae a chanté « Brigadier Sabari » ?|Alpha Blondy;Blondy|Tiken Jah Fakoly|Ismaël Isaac|Magic System
+3|Quel écrivain nigérian a écrit « Le monde s'effondre » en 1958 ?|Chinua Achebe;Achebe|Wole Soyinka|Ben Okri|Chimamanda Ngozi Adichie
+3|Comment s'appelle l'équipe de football du Ghana ?|Les Black Stars;Black Stars|Les Super Eagles|Les Étalons|Les Écureuils
+3|Quel est le surnom de l'équipe de football de Tunisie ?|Les Aigles de Carthage;Aigles de Carthage|Les Lions de l'Atlas|Les Fennecs|Les Pharaons
+3|Quel est le surnom de l'équipe de football d'Afrique du Sud ?|Bafana Bafana;Bafana|Les Springboks|Les Chipolopolo|Les Warriors
+3|Quel pays est en surbrillance sur la carte ?|Le Soudan;Soudan|Le Soudan du Sud|L'Égypte|Le Tchad|@carte:af:SD
+3|Quel pays est en surbrillance sur la carte ?|La Namibie;Namibie|Le Botswana|L'Angola|L'Afrique du Sud|@carte:af:NA
+3|Quel pays est en surbrillance sur la carte ?|Le Burkina Faso;Burkina Faso;Burkina|Le Mali|Le Niger|Le Ghana|@carte:af:BF
+3|Quel pays est en surbrillance sur la carte ?|La Guinée;Guinée;Guinee|La Sierra Leone|Le Liberia|La Guinée-Bissau|@carte:af:GN
+3|Quel pays est en surbrillance sur la carte ?|La Tunisie;Tunisie|La Libye|L'Algérie|Le Maroc|@carte:af:TN
+3|Quel pays est en surbrillance sur la carte ?|L'Ouganda;Ouganda;Uganda|Le Kenya|Le Rwanda|Le Soudan du Sud|@carte:af:UG
+3|À quel pays appartient ce drapeau ?|Le Togo;Togo|Le Liberia|Le Ghana|Le Bénin|@drapeau:TG
+3|À quel pays appartient ce drapeau ?|Le Liberia;Liberia|Le Togo|Les États-Unis|La Malaisie|@drapeau:LR
+3|À quel pays appartient ce drapeau ?|La Somalie;Somalie|Le Vietnam|Djibouti|L'Érythrée|@drapeau:SO
+3|À quel pays appartient ce drapeau ?|L'Ouganda;Ouganda;Uganda|Le Kenya|Le Malawi|Le Soudan du Sud|@drapeau:UG
+3|À quel pays appartient ce drapeau ?|Le Mozambique;Mozambique|L'Angola|Le Zimbabwe|La Zambie|@drapeau:MZ
+3|À quel pays appartient ce drapeau ?|Le Cap-Vert;Cap-Vert;Cap Vert;Cabo Verde|Les Comores|Le Liberia|Sao Tomé-et-Principe|@drapeau:CV
+4|Quelle est la capitale du Botswana ?|Gaborone|Francistown|Windhoek|Maseru
+4|Quelle est la capitale du Soudan du Sud ?|Djouba;Juba|Malakal|Wau|Khartoum
+4|Quelle est la capitale de Djibouti ?|Djibouti|Tadjourah|Asmara|Berbera
+4|Quelle ville tanzanienne était la capitale avant Dodoma ?|Dar es Salam;Dar es Salaam;Dar-es-Salaam|Arusha|Mwanza|Zanzibar
+4|Quel nom portait Kinshasa à l'époque coloniale ?|Léopoldville;Leopoldville|Stanleyville|Élisabethville|Brazzaville
+4|Quel est le plus vaste pays d'Afrique de l'Ouest ?|Le Niger;Niger|Le Mali|La Mauritanie|Le Nigeria
+4|Quel lac est le plus profond d'Afrique ?|Le lac Tanganyika;Tanganyika|Le lac Victoria|Le lac Malawi|Le lac Kivu
+4|Quel lac artificiel du Ghana est l'un des plus grands du monde ?|Le lac Volta;Volta|Le lac Kariba|Le lac Nasser|Le lac Kainji
+4|Quel volcan est le plus haut sommet d'Afrique de l'Ouest et du Centre ?|Le mont Cameroun;mont Cameroun|Le mont Nimba|Le pic Toussidé|Le mont Kenya
+4|Quel est le deuxième plus haut sommet d'Afrique ?|Le mont Kenya;Kenya|Le Kilimandjaro|Le Ruwenzori|Le Ras Dashen
+4|Quel massif du Sahara algérien est le pays des Touaregs Kel Ahaggar ?|Le Hoggar;Hoggar;Ahaggar|Le Tibesti|L'Aïr|L'Adrar des Ifoghas
+4|Quel pays possède le plus grand nombre de pyramides au monde ?|Le Soudan;Soudan|L'Égypte|Le Mexique|L'Éthiopie
+4|Quelle ancienne cité de pierre a donné son nom à un pays d'Afrique australe ?|Le Grand Zimbabwe;Grand Zimbabwe;Zimbabwe|Mapungubwe|Aksoum|Kilwa
+4|Quel est le plus ancien des grands empires d'Afrique de l'Ouest ?|L'empire du Ghana;Ghana;empire du Ghana;Wagadou|L'empire du Mali|L'empire songhaï|Le Kanem-Bornou
+4|Quel roi du Dahomey a résisté aux Français avant d'être exilé en 1894 ?|Béhanzin;Behanzin|Ghézo|Glélé|Agoli-Agbo
+4|Quel militant a fondé le PAIGC pour l'indépendance de la Guinée-Bissau et du Cap-Vert ?|Amílcar Cabral;Amilcar Cabral;Cabral|Agostinho Neto|Samora Machel|Luís Cabral
+4|Quel président sud-africain a succédé à Nelson Mandela en 1999 ?|Thabo Mbeki;Mbeki|Jacob Zuma|Cyril Ramaphosa|Kgalema Motlanthe
+4|Quel président sud-africain a négocié avec Mandela la fin de l'apartheid ?|Frederik de Klerk;de Klerk;F. W. de Klerk|Pieter Botha|Hendrik Verwoerd|John Vorster
+4|Quel président égyptien a reçu le prix Nobel de la paix en 1978 ?|Anouar el-Sadate;Sadate;el-Sadate|Gamal Abdel Nasser|Hosni Moubarak|Mohamed el-Baradei
+4|Quel Égyptien a été secrétaire général de l'ONU de 1992 à 1996 ?|Boutros Boutros-Ghali;Boutros-Ghali|Kofi Annan|Mohamed el-Baradei|Amr Moussa
+4|Quelle Nigériane est devenue en 2021 la première femme à diriger l'OMC ?|Ngozi Okonjo-Iweala;Okonjo-Iweala|Amina Mohammed|Chimamanda Ngozi Adichie|Dora Akunyili
+4|Quel Éthiopien est devenu en 2017 directeur général de l'OMS ?|Tedros Adhanom Ghebreyesus;Tedros;Tedros Adhanom|Abiy Ahmed|Haile Gebrselassie|Meles Zenawi
+4|Quel gynécologue congolais a reçu le prix Nobel de la paix 2018 ?|Denis Mukwege;Mukwege|Jean-Jacques Muyembe|Félix Tshisekedi|Patrice Lumumba
+4|Quel Premier ministre éthiopien a reçu le prix Nobel de la paix en 2019 ?|Abiy Ahmed;Abiy|Meles Zenawi|Hailemariam Desalegn|Sahle-Work Zewde
+4|Quel écrivain égyptien a reçu le prix Nobel de littérature en 1988 ?|Naguib Mahfouz;Mahfouz|Taha Hussein|Alaa al-Aswany|Tawfiq al-Hakim
+4|Quel genre musical sud-africain, né dans les townships, a conquis le monde dans les années 2020 ?|L'amapiano;amapiano|Le kwaito|Le mbaqanga|Le gqom
+4|Quel athlète éthiopien a été champion olympique du 10 000 m en 1996 et en 2000 ?|Haile Gebrselassie;Gebrselassie|Kenenisa Bekele|Abebe Bikila|Miruts Yifter
+4|Quel pays est le premier producteur de diamants d'Afrique, en valeur ?|Le Botswana;Botswana|L'Afrique du Sud|La RD Congo|L'Angola
+4|Quel métal utilisé dans les batteries la RD Congo produit-elle plus que tout autre pays ?|Le cobalt;cobalt|Le lithium|Le nickel|Le zinc
+4|Quel peuple d'Afrique australe parle des langues à clics et vit dans le Kalahari ?|Les San;San;Bochimans;Bushmen|Les Zoulous|Les Himbas|Les Xhosas
+4|Quel est le surnom de l'équipe de football de RD Congo ?|Les Léopards;Léopards;Leopards|Les Diables rouges|Les Panthères|Les Fauves
+4|Quel est le surnom de l'équipe de football du Burkina Faso ?|Les Étalons;Étalons;Etalons|Les Éperviers|Les Écureuils|Les Aigles
+4|Quel pays est en surbrillance sur la carte ?|Le Zimbabwe;Zimbabwe|La Zambie|Le Mozambique|Le Botswana|@carte:af:ZW
+4|Quel pays est en surbrillance sur la carte ?|La Zambie;Zambie|Le Zimbabwe|Le Malawi|L'Angola|@carte:af:ZM
+4|Quel pays est en surbrillance sur la carte ?|Le Botswana;Botswana|La Namibie|Le Zimbabwe|La Zambie|@carte:af:BW
+4|Quel pays est en surbrillance sur la carte ?|Le Soudan du Sud;Soudan du Sud|Le Soudan|La Centrafrique|L'Ouganda|@carte:af:SS
+4|Quel pays est en surbrillance sur la carte ?|La Somalie;Somalie|L'Éthiopie|Le Kenya|Djibouti|@carte:af:SO
+4|Quel pays est en surbrillance sur la carte ?|La Centrafrique;Centrafrique;République centrafricaine;RCA|Le Tchad|Le Cameroun|Le Soudan du Sud|@carte:af:CF
+4|À quel pays appartient ce drapeau ?|La Libye;Libye|L'Algérie|La Tunisie|Le Soudan|@drapeau:LY
+4|À quel pays appartient ce drapeau ?|L'Angola;Angola|Le Mozambique|Le Zimbabwe|La Zambie|@drapeau:AO
+4|À quel pays appartient ce drapeau ?|Le Zimbabwe;Zimbabwe|La Zambie|L'Ouganda|Le Malawi|@drapeau:ZW
+4|À quel pays appartient ce drapeau ?|La Mauritanie;Mauritanie|Le Pakistan|L'Algérie|Les Comores|@drapeau:MR
+4|À quel pays appartient ce drapeau ?|La Sierra Leone;Sierra Leone|Le Gabon|Le Rwanda|Le Botswana|@drapeau:SL
+4|À quel pays appartient ce drapeau ?|Le Tchad;Tchad|La Colombie|La Guinée|Le Mali|@drapeau:TD
+5|Quelle est la capitale du Lesotho ?|Maseru|Mbabane|Gaborone|Lobamba
+5|Quelle est la capitale des Comores ?|Moroni|Mutsamudu|Victoria|Port-Louis
+5|Quelle est la capitale de Maurice ?|Port-Louis;Port Louis|Curepipe|Moroni|Victoria
+5|Quelle est la capitale de Sao Tomé-et-Principe ?|São Tomé;Sao Tomé;Sao Tome|Santo António|Malabo|Praia
+5|Quelle est la monnaie de l'Éthiopie ?|Le birr;birr|Le nakfa|Le shilling|Le dinar
+5|Quelle est la monnaie du Botswana ?|Le pula;pula|Le rand|Le kwacha|Le loti
+5|Quelle est la monnaie du Ghana ?|Le cedi;cedi|Le naira|Le dalasi|Le leone
+5|Quel massif montagneux du nord du Tchad abrite le pic Emi Koussi ?|Le Tibesti;Tibesti|Le Hoggar|L'Ennedi|L'Aïr
+5|Quelle chaîne de montagnes s'étend en Afrique du Sud et au Lesotho ?|Le Drakensberg;Drakensberg|Le Ruwenzori|L'Atlas|Les monts Mitumba
+5|Quel volcan de RD Congo possède l'un des plus grands lacs de lave du monde ?|Le Nyiragongo;Nyiragongo|Le Karisimbi|L'Ol Doinyo Lengaï|Le Nyamuragira
+5|Quel massif volcanique, partagé entre trois pays, abrite les gorilles de montagne ?|Les Virunga;Virunga|Le Ruwenzori|Le mont Elgon|Le Kahuzi-Biega
+5|Quel souverain songhaï a fait un célèbre pèlerinage à La Mecque en 1496 ?|Askia Mohammed;Askia;Askia Mohamed|Sonni Ali Ber|Mansa Moussa|Kankan Moussa
+5|Quel fut le premier président du Cameroun indépendant ?|Ahmadou Ahidjo;Ahidjo|Paul Biya|Ruben Um Nyobè|Félix-Roland Moumié
+5|Quel président a dirigé la Zambie de son indépendance, en 1964, jusqu'en 1991 ?|Kenneth Kaunda;Kaunda|Frederick Chiluba|Levy Mwanawasa|Hastings Banda
+5|Qui fut le premier président du Mozambique indépendant ?|Samora Machel;Machel|Joaquim Chissano|Eduardo Mondlane|Armando Guebuza
+5|Qui fut le premier président de l'Angola indépendant ?|Agostinho Neto;Neto|José Eduardo dos Santos|Jonas Savimbi|Holden Roberto
+5|Quel président a dirigé le Togo de 1967 à 2005 ?|Gnassingbé Eyadéma;Eyadéma;Eyadema|Sylvanus Olympio|Faure Gnassingbé|Nicolas Grunitzky
+5|Quel pays est en surbrillance sur la carte ?|Le Togo;Togo|Le Bénin|Le Ghana|Le Burkina Faso|@carte:af:TG
+5|Quel pays est en surbrillance sur la carte ?|La Sierra Leone;Sierra Leone|Le Liberia|La Guinée|La Guinée-Bissau|@carte:af:SL
+5|Quel pays est en surbrillance sur la carte ?|Le Liberia;Liberia|La Sierra Leone|La Côte d'Ivoire|La Guinée|@carte:af:LR
+5|Quel pays est en surbrillance sur la carte ?|Le Congo;Congo;Congo-Brazzaville;République du Congo|Le Gabon|La RD Congo|Le Cameroun|@carte:af:CG
+5|À quel pays appartient ce drapeau ?|Le Botswana;Botswana|La Sierra Leone|Le Gabon|L'Argentine|@drapeau:BW
+5|À quel pays appartient ce drapeau ?|La Namibie;Namibie|Les Seychelles|La Tanzanie|L'Afrique du Sud|@drapeau:NA
+5|À quel pays appartient ce drapeau ?|La Zambie;Zambie|Le Zimbabwe|L'Angola|Le Mozambique|@drapeau:ZM
+5|À quel pays appartient ce drapeau ?|Le Malawi;Malawi|Le Kenya|L'Ouganda|Le Soudan du Sud|@drapeau:MW
+5|À quel pays appartient ce drapeau ?|La Gambie;Gambie|La Sierra Leone|Le Botswana|Le Gabon|@drapeau:GM
+5|À quel pays appartient ce drapeau ?|La Guinée-Bissau;Guinée-Bissau;Guinee Bissau|Le Ghana|Le Cap-Vert|Le Mali|@drapeau:GW
+5|À quel pays appartient ce drapeau ?|La Centrafrique;Centrafrique;République centrafricaine;RCA|Le Cameroun|Le Congo|Le Gabon|@drapeau:CF
+5|À quel pays appartient ce drapeau ?|Les Seychelles;Seychelles|Maurice|Les Comores|La Namibie|@drapeau:SC
+5|À quel pays appartient ce drapeau ?|Maurice;île Maurice|Les Seychelles|Madagascar|Le Gabon|@drapeau:MU

@@ -21,9 +21,9 @@ le jeu porte un autre nom), **Awalé** (règle abapa : semis, prises à 2-3 grai
 et **Dames** internationales 10×10 (prise obligatoire et majoritaire, dames volantes, promotion en fin de coup).
 Contre le système, l'IA calcule de plus en plus de coups à l'avance à chaque niveau, et commence aux niveaux élevés.
 
-Jeu de quiz : **Génie en herbe** — 2 000 questions réparties en 5 niveaux de 400 questions, 13 thèmes :
-Sénégal (207), Afrique (125), Histoire, Géographie, Sciences & nature, Sport, Religions, Politique & institutions,
-Lettres & langue, Arts-musique-cinéma, Technologie, Maths & logique et Psychotechnique (413), dont 86 questions sur image
+Jeu de quiz : **Génie en herbe** — 4 000 questions réparties en 5 niveaux de 800 questions, 13 thèmes :
+Sénégal (453), Afrique (320), Histoire, Géographie, Sciences & nature, Sport, Religions, Politique & institutions,
+Lettres & langue, Arts-musique-cinéma, Technologie, Maths & logique et Psychotechnique (807), dont 220 questions sur image
 (drapeaux, pays d'Afrique ou du monde, régions et villes du Sénégal sur une carte).
 - **Contre le système** (son équipe de 1 à 3 bots ; à chaque victoire, questions plus dures et équipe plus forte),
   **entraînement seul** (niveau et thème au choix) ou **entre amis** : deux équipes (Lions / Baobabs) ou chacun pour soi,
@@ -86,7 +86,7 @@ public/js/morpion/rooms.js   Morpion : salons                                   
 public/js/aligne4|awale|dames/engine.js, rooms.js  autres jeux à 2 (règles + IA, salons)      }
 public/js/<jeu>/ui.js      affichage de chaque jeu à 2 (plateau, textes, règles), côté navigateur
 public/js/genie/            Génie en herbe : moteur (manches, réponses écrites), banque, salons, affichage
-public/data/genie/          les 2 000 questions (5 fichiers JSON) et les cartes SVG
+public/data/genie/          les 4 000 questions (5 fichiers JSON) et les cartes SVG
 tools/genie/                sources texte des questions, générateur psychotechnique, contrôle, cartes
 public/js/core/qr.js       QR codes d'invitation, générés sur le téléphone (aucun service extérieur)
 public/js/core/countries.js  pays, indicatifs et validation des numéros (partagé navigateur + serveur)
@@ -210,7 +210,7 @@ de parties par mois.
 ## Quiz Éclair
 
 Page `/quiz` (aussi accessible depuis l'accueil : tuile, bouton du haut, ou en tapant le code à 6 chiffres).
-- **Quiz prêts à jouer** tirés des 2 000 questions du Génie en herbe (culture générale, logique, Sénégal, Afrique, cartes
+- **Quiz prêts à jouer** tirés des 4 000 questions du Génie en herbe (culture générale, logique, Sénégal, Afrique, cartes
   et drapeaux, et chaque thème), au niveau choisi (ou progressif), 5 à 20 questions, la dernière compte double.
 - **Mes quiz** : éditeur (choix multiples avec une ou plusieurs bonnes réponses, vrai ou faux, réponse à écrire avec
   orthographes acceptées, image, temps de 5 à 120 s, points normaux, doubles ou sans points), import de questions du
@@ -297,7 +297,7 @@ niveau|question|bonne réponse;autre orthographe acceptée|mauvaise 1|mauvaise 2
 
 `~` devant la question = QCM seulement. Images : `@drapeau:XX`, `@carte:af:XX`, `@carte:monde:XX`, `@carte:sn:<région>`,
 `@ville:<ville du Sénégal>`. Après modification : `npm run genie` (recalcule les questions psychotechniques pour garder
-400 questions par niveau, vérifie tout — doublons, mauvaises réponses qui passeraient pour bonnes — puis écrit
+800 questions par niveau, vérifie tout — doublons, mauvaises réponses qui passeraient pour bonnes — puis écrit
 `public/data/genie/niveau-1.json` … `niveau-5.json`). Les questions psychotechniques sont générées par
 `tools/genie/psycho.js` (réponses calculées, donc exactes) : ne modifiez pas `ps.txt` à la main.
 

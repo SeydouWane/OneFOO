@@ -122,3 +122,128 @@
 5|Quel écrivain tanzanien a reçu le prix Nobel de littérature en 2021 ?|Abdulrazak Gurnah;Gurnah|Ngũgĩ wa Thiong'o|Wole Soyinka|Nadine Gordimer
 5|Quel est le temps du verbe dans « que nous fussions » ?|Le subjonctif imparfait;subjonctif imparfait|Le passé simple|Le conditionnel passé|Le plus-que-parfait
 5|Quelle Sud-Africaine a reçu le prix Nobel de littérature en 1991 ?|Nadine Gordimer;Gordimer|Doris Lessing|Toni Morrison|Bessie Head
+
+# ---------------------------------------------------------------- ajouts (décembre 2026)
+1|Quel est le contraire de « rapide » ?|Lent;lente|Vite|Pressé|Léger
+1|Quel est le contraire de « ouvrir » ?|Fermer|Pousser|Entrer|Tirer
+1|~Quel est le pluriel de « journal » ?|Journaux|Journals|Journales|Journeaux
+1|~Quel est le féminin de « lion » ?|Lionne|Lione|Lionesse|Lionnette
+1|Quel pantin de bois voit son nez s'allonger quand il ment ?|Pinocchio|Gepetto|Guignol|Polichinelle
+1|Comment s'appelle le chien blanc de Tintin ?|Milou|Idéfix|Rantanplan|Pluto
+1|Quel ami gaulois d'Astérix transporte un menhir ?|Obélix;Obelix|Panoramix|Abraracourcix|Assurancetourix
+1|Quel jeune sorcier porte une cicatrice en forme d'éclair sur le front ?|Harry Potter;Harry|Ron Weasley|Merlin|Gandalf
+1|Quel conte met en scène une fillette, sa grand-mère et un loup ?|Le Petit Chaperon rouge;Petit Chaperon rouge|Les Trois Petits Cochons|Hansel et Gretel|Boucle d'or
+1|Quelle héroïne de conte perd une pantoufle de verre au bal ?|Cendrillon|Blanche-Neige|La Belle au bois dormant|Raiponce
+1|Quelle princesse de conte vit chez sept nains ?|Blanche-Neige;Blanche Neige|Cendrillon|Raiponce|La Petite Sirène
+1|Dans la fable de La Fontaine, quel animal a chanté tout l'été ?|La cigale;cigale|La fourmi|Le corbeau|Le grillon
+1|Dans la fable « Le Lièvre et la Tortue », qui gagne la course ?|La tortue;tortue|Le lièvre|Le renard|Personne
+1|Comment appelle-t-on un court récit qui se termine par une morale ?|Une fable;fable|Un roman|Une ode|Un sonnet
+1|Comment appelle-t-on le livre qui donne la définition des mots ?|Le dictionnaire;dictionnaire|L'encyclopédie|L'atlas|Le manuel
+1|Comment appelle-t-on un mot qui désigne une personne, un animal ou une chose ?|Un nom;nom|Un verbe|Un adjectif|Un adverbe
+1|Comment appelle-t-on un mot qui donne une qualité au nom, comme « joli » ?|Un adjectif;adjectif|Un verbe|Un pronom|Un adverbe
+1|Comment dit-on « bonjour » en espagnol ?|Hola|Hello|Ciao|Hallo
+1|Comment dit-on « merci » en espagnol ?|Gracias|Grazie|Danke|Obrigado
+1|~Que signifie « faire la grasse matinée » ?|Dormir tard le matin|Manger beaucoup le matin|Se lever très tôt|Travailler toute la matinée
+1|~Que signifie « avoir une mémoire d'éléphant » ?|Avoir une très bonne mémoire|Oublier très vite|Être très lourd|Avoir de grandes oreilles
+1|~Quels amants de Vérone sont les héros d'une tragédie de Shakespeare ?|Roméo et Juliette|Tristan et Iseult|Antoine et Cléopâtre|Paul et Virginie
+2|~Quel est le pluriel de « travail » ?|Travaux|Travails|Travailles|Travauxs
+2|Quel est le féminin de « héros » ?|Héroïne;heroine|Hérose|Héroesse|Héraute
+2|~Quel est le féminin de « comte » ?|Comtesse|Comtine|Comté|Contesse
+2|Quel druide prépare la potion magique dans « Astérix » ?|Panoramix|Obélix|Abraracourcix|Agecanonix
+2|Quel capitaine barbu et colérique est l'ami de Tintin ?|Le capitaine Haddock;Haddock|Le professeur Tournesol|Dupont|Rastapopoulos
+2|Qui a créé le personnage de Tintin ?|Hergé;Herge|Goscinny|Franquin|Uderzo
+2|Quels petits personnages bleus ont été créés par Peyo ?|Les Schtroumpfs;Schtroumpfs|Les Minions|Les Barbapapa|Les Razmoket
+2|Dans quelle école de sorcellerie Harry Potter étudie-t-il ?|Poudlard;Hogwarts|Beauxbâtons|Durmstrang|Pré-au-Lard
+2|Quel chevalier imaginé par Cervantès combat des moulins à vent ?|Don Quichotte;Don Quijote|Sancho Panza|Lancelot|Roland
+2|Quel prince du Danemark dit « Être ou ne pas être » chez Shakespeare ?|Hamlet|Macbeth|Othello|Le roi Lear
+2|Quel sonneur de cloches bossu est le héros de « Notre-Dame de Paris » ?|Quasimodo|Frollo|Gavroche|Phœbus
+2|Quel ancien bagnard est le héros des « Misérables » ?|Jean Valjean;Valjean|Javert|Thénardier|Marius
+2|Quel jeune Gascon est le héros des « Trois Mousquetaires » ?|D'Artagnan;Artagnan|Athos|Porthos|Aramis
+2|Quel détective belge à moustache a été créé par Agatha Christie ?|Hercule Poirot;Poirot|Sherlock Holmes|Jules Maigret|Miss Marple
+2|Comment s'appelle le fidèle compagnon de Sherlock Holmes ?|Le docteur Watson;Watson;docteur Watson|Moriarty|Lestrade|Mycroft
+2|Quel « gentleman cambrioleur » a été créé par Maurice Leblanc ?|Arsène Lupin;Lupin|Fantômas|Rocambole|Rouletabille
+2|Quelle conteuse raconte des histoires au sultan pendant les « Mille et Une Nuits » ?|Shéhérazade;Scheherazade;Shahrazad|Jasmine|Aladdin|Sindbad
+2|Quel manga d'Akira Toriyama met en scène Son Goku ?|Dragon Ball;Dragon Ball Z|Naruto|One Piece|Pokémon
+2|Quel manga raconte les aventures du pirate au chapeau de paille Monkey D. Luffy ?|One Piece|Naruto|Dragon Ball|Bleach
+2|À quel temps est conjugué « j'ai mangé » ?|Le passé composé;passé composé|L'imparfait|Le passé simple|Le plus-que-parfait
+2|À quel mode est le verbe dans « Mange ta soupe ! » ?|L'impératif;impératif;imperatif|L'indicatif|Le subjonctif|L'infinitif
+2|Comment appelle-t-on un groupe de vers dans un poème ?|Une strophe;strophe|Un paragraphe|Un couplet de prose|Une rime
+2|Comment appelle-t-on le récit de la vie d'une personne écrit par quelqu'un d'autre ?|Une biographie;biographie|Une autobiographie|Un journal intime|Des mémoires
+2|Comment dit-on « merci » en allemand ?|Danke|Bitte|Gracias|Tak
+2|Comment dit-on « merci » en arabe ?|Choukrane;shukran;choukran|Salam|Inchallah|Yalla
+2|~Que signifie « donner sa langue au chat » ?|Renoncer à trouver une réponse|Trop parler|Garder un secret|Mentir à quelqu'un
+2|~Que signifie « avoir le cœur sur la main » ?|Être très généreux|Être malade du cœur|Être amoureux|Être très courageux
+2|~Que signifie « jeter l'éponge » ?|Abandonner|Faire le ménage|Se mettre en colère|Recommencer
+2|~Que signifie « prendre ses jambes à son cou » ?|S'enfuir en courant|Faire de la gymnastique|Tomber par terre|Se reposer
+2|Quelle est la langue officielle du Nigeria ?|L'anglais;anglais|Le haoussa|Le yoruba|Le français
+3|~Quel est le pluriel de « ciel » au sens poétique ou religieux ?|Cieux|Ciels|Cielx|Ciaux
+3|Quel est le fidèle écuyer de Don Quichotte ?|Sancho Panza;Sancho|Rossinante|Dulcinée|Cardenio
+3|Quelle petite orpheline est maltraitée par les Thénardier dans « Les Misérables » ?|Cosette|Éponine|Fantine|Esmeralda
+3|Quel capitaine commande le sous-marin Nautilus chez Jules Verne ?|Le capitaine Nemo;Nemo|Le capitaine Fracasse|Le capitaine Achab|Le capitaine Crochet
+3|Quel gentleman anglais fait le tour du monde en quatre-vingts jours ?|Phileas Fogg;Fogg|Passepartout|Michel Strogoff|Robur
+3|Qui a écrit « Le Rouge et le Noir » ?|Stendhal|Balzac|Flaubert|Zola
+3|Qui a écrit « Le Père Goriot » ?|Honoré de Balzac;Balzac|Stendhal|Victor Hugo|Émile Zola
+3|Qui a écrit la tragédie « Phèdre » ?|Jean Racine;Racine|Pierre Corneille|Molière|Voltaire
+3|Qui a écrit « Bel-Ami » ?|Guy de Maupassant;Maupassant|Émile Zola|Gustave Flaubert|Alphonse Daudet
+3|Qui a écrit la pièce « Cyrano de Bergerac » ?|Edmond Rostand;Rostand|Molière|Alfred de Musset|Victor Hugo
+3|Qui a écrit « Les Aventures de Tom Sawyer » ?|Mark Twain;Twain|Charles Dickens|Jack London|Herman Melville
+3|Qui a écrit « Le Vieil Homme et la Mer » ?|Ernest Hemingway;Hemingway|John Steinbeck|William Faulkner|Jack London
+3|Qui a écrit « Frankenstein » ?|Mary Shelley;Shelley|Bram Stoker|Edgar Allan Poe|Emily Brontë
+3|Qui a écrit « Dracula » ?|Bram Stoker;Stoker|Mary Shelley|Edgar Allan Poe|Oscar Wilde
+3|Quel écrivain brésilien a écrit « L'Alchimiste » ?|Paulo Coelho;Coelho|Jorge Amado|Gabriel García Márquez|Mario Vargas Llosa
+3|À quel temps est conjugué « il mangea » ?|Le passé simple;passé simple|Le passé composé|L'imparfait|Le futur antérieur
+3|À quel mode est le verbe dans « Il faut que je parte » ?|Le subjonctif;subjonctif|L'indicatif|Le conditionnel|L'impératif
+3|À quel mode est le verbe dans « J'aimerais voyager » ?|Le conditionnel;conditionnel|Le subjonctif|L'impératif|L'indicatif
+3|Combien de syllabes compte un alexandrin ?|12;douze|10|8|14
+3|Comment appelle-t-on une image qui rapproche deux réalités sans mot de comparaison ?|Une métaphore;métaphore;metaphore|Une comparaison|Une litote|Une périphrase
+3|Comment appelle-t-on un mot qui se lit de la même façon dans les deux sens, comme « radar » ?|Un palindrome;palindrome|Une anagramme|Un homonyme|Un acronyme
+3|Comment appelle-t-on un mot obtenu en mélangeant les lettres d'un autre, comme « chien » et « niche » ?|Une anagramme;anagramme|Un palindrome|Un synonyme|Un paronyme
+3|Comment appelle-t-on un auteur de pièces de théâtre ?|Un dramaturge;dramaturge|Un romancier|Un poète|Un essayiste
+3|Comment appelle-t-on le texte placé au début d'un livre pour le présenter ?|La préface;préface;avant-propos|L'épilogue|La postface|Le sommaire
+3|Comment dit-on « bonjour » en japonais ?|Konnichiwa;Konnichi wa|Arigato|Sayonara|Ni hao
+3|~Que signifie « appeler un chat un chat » ?|Dire les choses franchement|Aimer les animaux|Se tromper de nom|Parler à voix basse
+3|~Que signifie « mettre son grain de sel » ?|Donner son avis sans y être invité|Bien assaisonner un plat|Faire des économies|Gâcher une fête
+3|~Que signifie « tirer les vers du nez » à quelqu'un ?|Le faire parler pour obtenir une information|Le soigner|Se moquer de lui|Le pousser à mentir
+3|~Que signifie « se serrer la ceinture » ?|Se priver, faire des économies|Faire du sport|Bien s'habiller|Manger beaucoup
+4|Qui a écrit « Gargantua » ?|François Rabelais;Rabelais|Michel de Montaigne|François Villon|Pierre de Ronsard
+4|Qui a écrit les « Essais » au XVIe siècle ?|Michel de Montaigne;Montaigne|Rabelais|Pascal|Descartes
+4|Qui a écrit « Le Deuxième Sexe » ?|Simone de Beauvoir;Beauvoir|Marguerite Duras|Simone Veil|George Sand
+4|Qui a écrit la pièce « Huis clos » ?|Jean-Paul Sartre;Sartre|Albert Camus|Jean Anouilh|Jean Genet
+4|Qui a écrit le roman « Bonjour tristesse », publié à 18 ans ?|Françoise Sagan;Sagan|Marguerite Duras|Colette|Annie Ernaux
+4|Quelle écrivaine a été en 1980 la première femme élue à l'Académie française ?|Marguerite Yourcenar;Yourcenar|Simone de Beauvoir|Marguerite Duras|Colette
+4|Qui a écrit « Moby Dick » ?|Herman Melville;Melville|Jack London|Mark Twain|Nathaniel Hawthorne
+4|Qui a écrit « Les Voyages de Gulliver » ?|Jonathan Swift;Swift|Daniel Defoe|Lewis Carroll|Jules Verne
+4|Qui a écrit « La Métamorphose », où un homme se réveille transformé en insecte ?|Franz Kafka;Kafka|Thomas Mann|Hermann Hesse|Stefan Zweig
+4|Quel écrivain allemand a écrit « Faust » ?|Johann Wolfgang von Goethe;Goethe|Friedrich Schiller|Thomas Mann|Heinrich Heine
+4|Qui a écrit « Les Aventures de Pinocchio » ?|Carlo Collodi;Collodi|Hans Christian Andersen|Les frères Grimm|Charles Perrault
+4|Quel auteur italien a écrit le roman « Le Nom de la rose » ?|Umberto Eco;Eco|Italo Calvino|Alberto Moravia|Primo Levi
+4|Qui a écrit le roman d'anticipation « Le Meilleur des mondes » ?|Aldous Huxley;Huxley|George Orwell|H. G. Wells|Ray Bradbury
+4|Qui a écrit « Fahrenheit 451 » ?|Ray Bradbury;Bradbury|Isaac Asimov|Aldous Huxley|Philip K. Dick
+4|Quel écrivain ivoirien a écrit le recueil de contes « Le Pagne noir » ?|Bernard Dadié;Dadié;Dadie|Ahmadou Kourouma|Amadou Koné|Véronique Tadjo
+4|Comment appelle-t-on un vers de huit syllabes ?|Un octosyllabe;octosyllabe|Un alexandrin|Un décasyllabe|Un hexamètre
+4|Comment appelle-t-on la répétition d'un même son de consonne, comme « Pour qui sont ces serpents qui sifflent » ?|Une allitération;allitération;alliteration|Une assonance|Une anaphore|Une rime
+4|Comment appelle-t-on la figure qui prête des traits humains à une chose ou à un animal ?|La personnification;personnification|La métonymie|L'antithèse|L'euphémisme
+4|Quel personnage de Molière, faux dévot, trompe Orgon ?|Tartuffe|Harpagon|Alceste|Sganarelle
+4|Quel est le nom du gaffeur créé par Franquin ?|Gaston Lagaffe;Gaston|Spirou|Fantasio|Marsupilami
+4|Combien de langues nationales officielles la Suisse compte-t-elle ?|4;quatre|2|3|5
+4|Quel prix littéraire français est décerné par un jury exclusivement féminin ?|Le prix Femina;Femina|Le prix Renaudot|Le prix Médicis|Le prix Interallié
+4|Quel prestigieux prix littéraire britannique récompense chaque année un roman ?|Le Booker Prize;Booker Prize;Booker|Le prix Pulitzer|Le prix Goncourt|Le prix Cervantès
+4|~Que signifie « vendre la peau de l'ours avant de l'avoir tué » ?|Se réjouir trop tôt d'un succès incertain|Faire une bonne affaire|Chasser sans permis|Trahir un ami
+4|~Que signifie « être né avec une cuillère d'argent dans la bouche » ?|Être né dans une famille riche|Être très gourmand|Parler avec élégance|Être né prématurément
+5|Qui a écrit « Les Liaisons dangereuses » ?|Choderlos de Laclos;Laclos|Marivaux|Beaumarchais|Rousseau
+5|Qui a écrit « Les Hauts de Hurlevent » ?|Emily Brontë;Emily Bronte|Charlotte Brontë|Jane Austen|Mary Shelley
+5|Qui a écrit « Jane Eyre » ?|Charlotte Brontë;Charlotte Bronte|Emily Brontë|Jane Austen|George Eliot
+5|Quel écrivain irlandais a écrit « Ulysse », publié à Paris en 1922 ?|James Joyce;Joyce|Oscar Wilde|Samuel Beckett|W. B. Yeats
+5|Qui a écrit « Les Raisins de la colère » ?|John Steinbeck;Steinbeck|Ernest Hemingway|William Faulkner|F. Scott Fitzgerald
+5|Qui a écrit « Gatsby le Magnifique » ?|F. Scott Fitzgerald;Fitzgerald;Scott Fitzgerald|Ernest Hemingway|John Steinbeck|Truman Capote
+5|Quel poète libanais a écrit « Le Prophète » en 1923 ?|Khalil Gibran;Gibran|Amin Maalouf|Adonis|Mahmoud Darwich
+5|Quelle romancière suisse a créé l'héroïne Heidi ?|Johanna Spyri;Spyri|Selma Lagerlöf|Astrid Lindgren|Comtesse de Ségur
+5|Quel écrivain malien a écrit « L'Étrange Destin de Wangrin » ?|Amadou Hampâté Bâ;Hampâté Bâ;Hampate Ba|Seydou Badian|Yambo Ouologuem|Massa Makan Diabaté
+5|Quel écrivain malien a écrit « Le Devoir de violence », prix Renaudot 1968 ?|Yambo Ouologuem;Ouologuem|Amadou Hampâté Bâ|Seydou Badian|Moussa Konaté
+5|Quel écrivain sénégalais a écrit « Murambi, le livre des ossements » sur le génocide rwandais ?|Boubacar Boris Diop;Boris Diop|Cheikh Hamidou Kane|Abasse Ndione|Felwine Sarr
+5|Quel prix récompense le meilleur album au festival de la bande dessinée d'Angoulême ?|Le Fauve d'or;Fauve d'or|Le Grand Prix|L'Alph-Art|Le Lion d'or
+5|Comment appelle-t-on la répétition d'un même son de voyelle dans un vers ?|Une assonance;assonance|Une allitération|Une paronomase|Une rime riche
+5|Comment appelle-t-on une figure qui atténue une réalité pénible, comme « il nous a quittés » ?|Un euphémisme;euphémisme;euphemisme|Une hyperbole|Une litote|Une antiphrase
+5|Comment appelle-t-on un mot qui a un sens proche d'un autre mais une forme légèrement différente, comme « éruption » et « irruption » ?|Un paronyme;paronyme|Un homonyme|Un synonyme|Un antonyme
+5|Quel poète du XVe siècle a écrit « La Ballade des pendus » ?|François Villon;Villon|Clément Marot|Pierre de Ronsard|Joachim du Bellay
+5|Quel poète de la Pléiade a écrit « Mignonne, allons voir si la rose » ?|Pierre de Ronsard;Ronsard|Joachim du Bellay|Clément Marot|François Villon

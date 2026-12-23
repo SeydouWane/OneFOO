@@ -2,7 +2,7 @@
 /**
  * Quiz Éclair — une seule route /api/quiz.
  *  - quiz personnels (éditeur) : enregistrés pour l'appareil qui les crée, lien de modification envoyable par e-mail ;
- *  - quiz prêts à jouer : tirés des 2 000 questions du Génie en herbe (thème, niveau, nombre de questions) ;
+ *  - quiz prêts à jouer : tirés des 4 000 questions du Génie en herbe (thème, niveau, nombre de questions) ;
  *  - partie en direct : code PIN à 6 chiffres, l'animateur fait avancer les questions, points selon la rapidité ;
  *  - défi : chacun joue à son rythme jusqu'à une date limite ; compte rendu par e-mail à la fin.
  *

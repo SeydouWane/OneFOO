@@ -125,3 +125,119 @@
 5|En quelle année l'apartheid a-t-il pris fin avec les premières élections multiraciales en Afrique du Sud ?|1994|1990|1985|2000
 5|Quel empire d'Asie centrale a été fondé par Tamerlan au XIVe siècle ?|L'Empire timouride;timouride;Timourides|L'Empire mongol|L'Empire safavide|L'Empire moghol
 2|Quelle guerre de 1914-1918 était surnommée la « Grande Guerre » ?|La Première Guerre mondiale;Première Guerre mondiale;guerre de 14-18;14-18|La Seconde Guerre mondiale|La guerre franco-prussienne|La guerre de Crimée
+
+# ---------------------------------------------------------------- ajouts (décembre 2026)
+1|En quelle année Christophe Colomb a-t-il atteint l'Amérique ?|1492|1515|1453|1789
+1|Quelle reine a régné sur le Royaume-Uni de 1952 à 2022 ?|Élisabeth II;Elisabeth II;Elizabeth II|Victoria|Marie Stuart|Anne
+1|Quel roi de France a été guillotiné en 1793 ?|Louis XVI;Louis 16|Louis XIV|Henri IV|Charles X
+1|Quelle ville antique, selon la légende, a été prise grâce à un cheval de bois ?|Troie|Sparte|Carthage|Babylone
+1|Quelle prison parisienne a été prise d'assaut le 14 juillet 1789 ?|La Bastille;Bastille|La Conciergerie|Le Louvre|Les Tuileries
+1|Quel pays a utilisé la bombe atomique pour la première fois, en 1945 ?|Les États-Unis;États-Unis;Etats-Unis;USA|L'URSS|L'Allemagne|Le Royaume-Uni
+1|Comment appelle-t-on la guerre mondiale qui s'est déroulée de 1939 à 1945 ?|La Seconde Guerre mondiale;Seconde Guerre mondiale;Deuxième Guerre mondiale|La guerre froide|La Grande Guerre|La guerre de Cent Ans
+1|Quel pays a été divisé entre la RFA et la RDA de 1949 à 1990 ?|L'Allemagne;Allemagne|L'Autriche|La Pologne|La Corée
+1|Quelle invention de Gutenberg a révolutionné la diffusion des livres vers 1450 ?|L'imprimerie;imprimerie;presse à imprimer|Le papier|La machine à écrire|L'encre
+1|Quel dirigeant romain a été assassiné aux ides de mars, en 44 av. J.-C. ?|Jules César;César;Cesar|Néron|Auguste|Caligula
+1|En quelle année ont eu lieu les attentats du 11 septembre à New York ?|2001|1999|2003|2005
+1|Sur quelle île Napoléon Bonaparte est-il né ?|La Corse;Corse|La Sardaigne|L'île d'Elbe|Sainte-Hélène
+1|Dans quel château Louis XIV a-t-il installé la cour en 1682 ?|Le château de Versailles;Versailles|Le château de Chambord|Le Louvre|Le château de Fontainebleau
+1|Comment appelle-t-on les expéditions militaires chrétiennes vers Jérusalem au Moyen Âge ?|Les croisades;croisades;croisade|Les invasions barbares|Les conquistadors|Les guerres de Religion
+1|Quelle catastrophe nucléaire a eu lieu en 1986 en Ukraine ?|Tchernobyl;Tchernobyl;Chernobyl|Fukushima|Three Mile Island|Hiroshima
+1|Quelle déclaration les colonies américaines ont-elles adoptée le 4 juillet 1776 ?|La Déclaration d'indépendance;Déclaration d'indépendance|La Constitution|La Grande Charte|Le Bill of Rights
+1|Quelle jeune fille juive a écrit un journal célèbre, caché à Amsterdam pendant la guerre ?|Anne Frank;Frank|Simone Veil|Edith Stein|Hannah Arendt
+1|Quel pays a attaqué la base américaine de Pearl Harbor en 1941 ?|Le Japon;Japon|L'Allemagne|L'Italie|L'URSS
+1|Quel pharaon a fait construire la plus grande pyramide de Gizeh ?|Khéops;Kheops;Khufu|Ramsès II|Toutânkhamon|Akhenaton
+1|Quel navire amiral Christophe Colomb commandait-il en 1492 ?|La Santa María;Santa María;Santa Maria|La Pinta|La Niña|Le Mayflower
+1|Quel peuple de l'Antiquité a inventé les Jeux olympiques ?|Les Grecs;Grecs|Les Romains|Les Égyptiens|Les Perses
+1|Sur quelle île Napoléon est-il mort en exil, en 1821 ?|Sainte-Hélène;Sainte Hélène|L'île d'Elbe|La Corse|Malte
+2|Dans quelle bataille Napoléon a-t-il été définitivement vaincu en 1815 ?|La bataille de Waterloo;Waterloo|Austerlitz|Trafalgar|Iéna
+2|En quelle année le mur de Berlin est-il tombé ?|1989|1991|1985|1961
+2|Quel empereur romain est accusé, selon la tradition, d'avoir laissé brûler Rome en 64 ?|Néron;Neron|Caligula|Tibère|Trajan
+2|Quelle centrale nucléaire japonaise a été gravement accidentée en 2011 ?|Fukushima;Fukushima Daiichi|Tchernobyl|Hiroshima|Kobe
+2|Quel dirigeant a succédé à Lénine à la tête de l'URSS ?|Joseph Staline;Staline|Léon Trotski|Nikita Khrouchtchev|Leonid Brejnev
+2|Quel dirigeant a mené la révolution cubaine de 1959 ?|Fidel Castro;Castro|Hugo Chávez|Augusto Pinochet|Simón Bolívar
+2|Quel révolutionnaire argentin, compagnon de Castro, est devenu une icône ?|Che Guevara;Ernesto Guevara;Guevara|Simón Bolívar|Emiliano Zapata|Pancho Villa
+2|Quel navigateur italien a donné son nom à l'Amérique ?|Amerigo Vespucci;Vespucci;Améric Vespuce|Christophe Colomb|Jean Cabot|Marco Polo
+2|Quelle reine a donné son nom à toute une époque du XIXe siècle britannique ?|La reine Victoria;Victoria|Élisabeth Ire|Anne|Marie Tudor
+2|Quelle grande pandémie de grippe a frappé le monde en 1918-1919 ?|La grippe espagnole;grippe espagnole|La peste noire|Le choléra|La grippe aviaire
+2|Quelle guerre a opposé les États-Unis au Viêt Nam du Nord dans les années 1960 et 1970 ?|La guerre du Viêt Nam;guerre du Vietnam;Viêt Nam;Vietnam|La guerre de Corée|La guerre d'Indochine|La guerre du Golfe
+2|Quel conquistador espagnol a renversé l'Empire aztèque ?|Hernán Cortés;Cortés;Cortes;Hernan Cortes|Francisco Pizarro|Christophe Colomb|Vasco de Gama
+2|Quel conquistador espagnol a conquis l'Empire inca ?|Francisco Pizarro;Pizarro|Hernán Cortés|Diego de Almagro|Francisco de Orellana
+2|Quelle pierre a permis de déchiffrer les hiéroglyphes égyptiens ?|La pierre de Rosette;pierre de Rosette;Rosette|La pierre noire|La stèle de Hammurabi|La table d'Abydos
+2|Quel roi de France a promulgué l'édit de Nantes en 1598 ?|Henri IV;Henri 4|Louis XIII|François Ier|Henri III
+2|Quel État a été proclamé en 1948 au Proche-Orient ?|Israël;Israel|La Jordanie|Le Liban|L'Irak
+2|Quel président américain a lancé le New Deal dans les années 1930 ?|Franklin D. Roosevelt;Roosevelt;Franklin Roosevelt;FDR|Herbert Hoover|Harry Truman|Theodore Roosevelt
+2|Quel tsar a fondé la ville de Saint-Pétersbourg en 1703 ?|Pierre le Grand;Pierre Ier|Ivan le Terrible|Nicolas II|Alexandre Ier
+3|Quelle était la capitale de l'Empire inca ?|Cuzco;Cusco|Lima|Machu Picchu|Quito
+3|Quel navigateur anglais a exploré l'Australie et la Nouvelle-Zélande au XVIIIe siècle ?|James Cook;Cook|Francis Drake|Abel Tasman|Walter Raleigh
+3|Quel explorateur norvégien a atteint le premier le pôle Sud, en 1911 ?|Roald Amundsen;Amundsen|Robert Scott|Ernest Shackleton|Fridtjof Nansen
+3|~Qui ont été les premiers à atteindre le sommet de l'Everest, en 1953 ?|Edmund Hillary et Tenzing Norgay|George Mallory et Andrew Irvine|Reinhold Messner et Peter Habeler|Maurice Herzog et Louis Lachenal
+3|Quelle reine d'Angleterre, fille d'Henri VIII, a régné de 1558 à 1603 ?|Élisabeth Ire;Elisabeth Ire;Elizabeth Ire;Élisabeth I|Marie Tudor|Victoria|Anne Boleyn
+3|Quel cardinal fut le principal ministre du roi Louis XIII ?|Richelieu;cardinal de Richelieu|Mazarin|Fleury|Colbert
+3|Sur quelle île Napoléon a-t-il été exilé une première fois, en 1814 ?|L'île d'Elbe;Elbe;île d'Elbe|Sainte-Hélène|La Corse|Malte
+3|À quel pays les États-Unis ont-ils acheté la Louisiane en 1803 ?|La France;France|L'Espagne|Le Royaume-Uni|Le Mexique
+3|À quel pays les États-Unis ont-ils acheté l'Alaska en 1867 ?|La Russie;Russie|Le Canada|Le Royaume-Uni|Le Danemark
+3|Quel roi spartiate est mort en défendant le défilé des Thermopyles ?|Léonidas;Leonidas|Périclès|Agamemnon|Lycurgue
+3|Quel tsar, le dernier de Russie, a été exécuté avec sa famille en 1918 ?|Nicolas II;Nicolas 2|Alexandre III|Pierre le Grand|Ivan le Terrible
+3|Quel plan américain a financé la reconstruction de l'Europe après 1945 ?|Le plan Marshall;plan Marshall;Marshall|Le plan Schuman|La doctrine Truman|Le New Deal
+3|En quelle année l'URSS a-t-elle été dissoute ?|1991|1989|1985|1993
+3|En quelle année l'Allemagne a-t-elle été réunifiée ?|1990|1989|1991|1995
+3|Quel procès a jugé les principaux dirigeants nazis en 1945-1946 ?|Le procès de Nuremberg;Nuremberg|Le procès de Tokyo|Le procès Eichmann|Le procès de Riom
+3|Quel empire a été fondé vers 1300 par Osman Ier ?|L'Empire ottoman;Empire ottoman;ottoman|L'Empire byzantin|L'Empire perse|L'Empire seldjoukide
+3|Quel navigateur portugais a découvert le Brésil en 1500 ?|Pedro Álvares Cabral;Cabral;Pedro Alvares Cabral|Vasco de Gama|Bartolomeu Dias|Fernand de Magellan
+3|Qui a été le premier Premier ministre de l'Inde indépendante ?|Jawaharlal Nehru;Nehru|Indira Gandhi|Mahatma Gandhi|Muhammad Ali Jinnah
+3|Quel est le surnom de Margaret Thatcher ?|La Dame de fer;Dame de fer|La Reine de cœur|La Lionne|La Dame blanche
+4|Quelle reine-pharaon d'Égypte a régné au XVe siècle av. J.-C. ?|Hatchepsout;Hatshepsout|Néfertiti|Cléopâtre|Néfertari
+4|Qui a déchiffré les hiéroglyphes égyptiens en 1822 ?|Jean-François Champollion;Champollion|Howard Carter|Auguste Mariette|Gaston Maspero
+4|Quel chef sioux a vaincu le général Custer à Little Bighorn en 1876 ?|Sitting Bull|Geronimo|Crazy Horse|Red Cloud
+4|Quel ministre de la Justice a porté l'abolition de la peine de mort en France en 1981 ?|Robert Badinter;Badinter|Simone Veil|François Mitterrand|Pierre Mendès France
+4|Quel général a pris le pouvoir au Chili par un coup d'État en 1973 ?|Augusto Pinochet;Pinochet|Salvador Allende|Juan Perón|Fulgencio Batista
+4|Quel président chilien a été renversé le 11 septembre 1973 ?|Salvador Allende;Allende|Augusto Pinochet|Eduardo Frei|Michelle Bachelet
+4|Quel empereur aztèque a accueilli Hernán Cortés en 1519 ?|Moctezuma II;Moctezuma;Montezuma|Cuauhtémoc|Atahualpa|Itzcoatl
+4|Comment appelle-t-on la flotte espagnole vaincue par l'Angleterre en 1588 ?|L'Invincible Armada;Invincible Armada;Armada|La Grande Flotte|L'Escadre royale|La flotte des Indes
+4|Quel massacre de protestants a eu lieu à Paris le 24 août 1572 ?|La Saint-Barthélemy;Saint-Barthélemy;Saint Barthelemy|Les Vêpres siciliennes|La Saint-Jean|Les dragonnades
+4|Quel pays a été le premier à accorder le droit de vote aux femmes, en 1893 ?|La Nouvelle-Zélande;Nouvelle-Zélande;Nouvelle Zelande|La Finlande|Les États-Unis|La France
+4|En quelle année les Françaises ont-elles obtenu le droit de vote ?|1944|1918|1936|1958
+4|Quelle civilisation a bâti les temples d'Angkor ?|Les Khmers;Khmers;empire khmer|Les Thaïs|Les Chams|Les Birmans
+4|Quel fleuve Jules César a-t-il franchi en 49 av. J.-C. en déclarant « Le sort en est jeté » ?|Le Rubicon;Rubicon|Le Tibre|Le Rhin|Le Pô
+4|Quelle dynastie a régné sur la Russie de 1613 à 1917 ?|Les Romanov;Romanov|Les Habsbourg|Les Rurikides|Les Hohenzollern
+4|Quelle impératrice de Russie, d'origine allemande, a régné de 1762 à 1796 ?|Catherine II;Catherine la Grande|Élisabeth Ire|Anne Ire|Marie-Thérèse
+4|Sur quelle place de Pékin des manifestations ont-elles été réprimées en juin 1989 ?|La place Tian'anmen;Tian'anmen;Tiananmen|La place Rouge|La place de la Paix|La place du Peuple
+4|Quelles guerres du XIXe siècle ont opposé la Chine au Royaume-Uni à propos d'une drogue ?|Les guerres de l'opium;guerres de l'opium;guerre de l'opium|La guerre des Boxers|La guerre des Taiping|La guerre sino-japonaise
+4|Quel roi d'Angleterre était surnommé « Cœur de Lion » ?|Richard Ier;Richard Cœur de Lion;Richard|Jean sans Terre|Henri II|Édouard Ier
+4|Quelle reine d'Espagne a financé le premier voyage de Christophe Colomb ?|Isabelle la Catholique;Isabelle Ire de Castille;Isabelle|Jeanne la Folle|Marie Tudor|Catherine d'Aragon
+4|Quel militant afro-américain a dit « By any means necessary » ?|Malcolm X|Martin Luther King|Frederick Douglass|Rosa Parks
+4|Quelle Soviétique est devenue en 1963 la première femme dans l'espace ?|Valentina Terechkova;Terechkova;Tereshkova|Svetlana Savitskaïa|Sally Ride|Laïka
+4|Quelle proclamation d'Abraham Lincoln a annoncé en 1863 la libération des esclaves ?|La proclamation d'émancipation;proclamation d'émancipation;émancipation|Le discours de Gettysburg|La doctrine Monroe|Le Bill of Rights
+5|Quel roi assyrien a rassemblé une immense bibliothèque à Ninive ?|Assurbanipal;Ashurbanipal|Sargon II|Nabuchodonosor II|Hammourabi
+5|Quel roi de Babylone a, selon la tradition, fait construire les jardins suspendus ?|Nabuchodonosor II;Nabuchodonosor|Hammourabi|Assurbanipal|Cyrus le Grand
+5|Quel pharaon a imposé le culte du dieu unique Aton ?|Akhenaton;Akhénaton;Amenhotep IV|Ramsès II|Khéphren|Thoutmôsis III
+5|Quelle guerre a opposé Athènes et Sparte de 431 à 404 av. J.-C. ?|La guerre du Péloponnèse;guerre du Péloponnèse;Péloponnèse|Les guerres médiques|La guerre de Troie|Les guerres puniques
+5|Quel empereur byzantin a fait rédiger un grand code de lois au VIe siècle ?|Justinien;Justinien Ier|Constantin|Théodose|Héraclius
+5|Quel congrès a redessiné la carte de l'Europe après la chute de Napoléon ?|Le congrès de Vienne;congrès de Vienne|Le congrès de Berlin|Le traité de Paris|Le traité d'Utrecht
+5|Quelle dynastie a régné sur la Chine de 1644 à 1912 ?|Les Qing;Qing|Les Ming|Les Han|Les Tang
+5|Quelle dynastie chinoise a fait construire la Cité interdite à Pékin ?|Les Ming;Ming|Les Qing|Les Yuan|Les Song
+5|Qui fut le dernier empereur de Chine, déposé en 1912 ?|Puyi;Pu Yi|Guangxu|Cixi|Sun Yat-sen
+5|Quel shogunat a gouverné le Japon de 1603 à 1868 ?|Le shogunat Tokugawa;Tokugawa|Le shogunat Ashikaga|Le shogunat de Kamakura|L'ère Meiji
+5|Quel soulèvement de soldats indiens contre la Compagnie britannique a éclaté en 1857 ?|La révolte des cipayes;révolte des cipayes;cipayes|La marche du sel|Le massacre d'Amritsar|La partition
+5|Quelle ancienne esclave a guidé des fugitifs par le « chemin de fer clandestin » ?|Harriet Tubman;Tubman|Sojourner Truth|Rosa Parks|Harriet Beecher Stowe
+5|Quel général sudiste a capitulé à Appomattox en 1865 ?|Robert E. Lee;Robert Lee;Lee|Ulysses Grant|Stonewall Jackson|Jefferson Davis
+5|Quel pape a appelé à la première croisade en 1095 ?|Urbain II;Urbain 2|Grégoire VII|Innocent III|Léon X
+5|Quelle reine celte a mené une révolte contre les Romains en Bretagne vers 60 ?|Boudicca;Boadicée|Cléopâtre|Zénobie|Brunehaut
+5|Quel roi a été couronné en 962 premier empereur du Saint-Empire romain germanique ?|Otton Ier;Otton le Grand;Otton|Charlemagne|Frédéric Barberousse|Charles Quint
+5|Quelle compagnie néerlandaise, fondée en 1602, dominait le commerce des épices ?|La Compagnie des Indes orientales;VOC;Compagnie néerlandaise des Indes orientales|La Compagnie de la baie d'Hudson|La Compagnie du Mississippi|La Hanse
+5|Quelle reine de Palmyre a défié l'Empire romain au IIIe siècle ?|Zénobie;Zenobie|Boudicca|Cléopâtre|Théodora
+5|Quelle impératrice byzantine, épouse de Justinien, a joué un grand rôle politique ?|Théodora;Theodora|Irène|Zoé|Hélène
+5|Quel empereur romain a fait construire un mur au nord de la Bretagne romaine ?|Hadrien|Trajan|Marc Aurèle|Dioclétien
+5|Quel chef gaulois a pillé Rome vers 390 av. J.-C. en lançant « Malheur aux vaincus » ?|Brennus|Vercingétorix|Ambiorix|Astérix
+5|Quelle bataille navale de 1805 a vu Nelson vaincre la flotte franco-espagnole ?|La bataille de Trafalgar;Trafalgar|La bataille d'Aboukir|La bataille de Lépante|La bataille de Salamine
+
+1|En quelle année la Seconde Guerre mondiale a-t-elle commencé ?|1939|1914|1941|1945
+1|~Quels jumeaux ont, selon la légende, fondé la ville de Rome ?|Romulus et Rémus|Castor et Pollux|Étéocle et Polynice|Apollon et Artémis
+2|Quel roi des Huns a envahi la Gaule en 451 ?|Attila|Alaric|Genséric|Gengis Khan
+2|Quel pays a envahi la Pologne le 1er septembre 1939 ?|L'Allemagne;Allemagne|L'URSS|L'Italie|L'Autriche
+3|Quelle reine d'Égypte était l'épouse du pharaon Akhenaton ?|Néfertiti;Nefertiti|Cléopâtre|Hatchepsout|Néfertari
+3|Quelle dynastie de rois de France a commencé avec Hugues Capet en 987 ?|Les Capétiens;Capétiens;Capetiens|Les Mérovingiens|Les Carolingiens|Les Bourbons
+3|Quel pharaon, qui a régné 66 ans, a fait bâtir les temples d'Abou Simbel ?|Ramsès II;Ramses II;Ramsès|Khéops|Toutânkhamon|Akhenaton
+4|Quel roi de France était surnommé « le Bien-Aimé » ?|Louis XV;Louis 15|Louis XIV|Louis XVI|Henri IV
+5|Quelle ville est devenue en 402 la capitale de l'Empire romain d'Occident ?|Ravenne|Milan|Rome|Trèves
+5|Quelle cité sumérienne était le royaume du héros légendaire Gilgamesh ?|Uruk|Ur|Babylone|Ninive

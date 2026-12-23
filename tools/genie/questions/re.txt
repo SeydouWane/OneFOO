@@ -124,3 +124,121 @@
 5|Comment s'appelle le texte sacré des sikhs ?|Le Guru Granth Sahib;Guru Granth Sahib;Adi Granth|La Bhagavad-Gita|Le Tripitaka|Les Upanishad
 5|Comment s'appelle le recueil des textes sacrés du bouddhisme ancien ?|Le Tipitaka;Tipitaka;Tripitaka|Le Guru Granth Sahib|Les Védas|Le Talmud
 5|Quel texte sacré hindou raconte le dialogue entre Krishna et Arjuna ?|La Bhagavad-Gita;Bhagavad Gita;Gita|Le Ramayana|Le Tipitaka|Les Upanishad
+
+# ---------------------------------------------------------------- ajouts (décembre 2026)
+1|Quelle partie de la Bible contient les Évangiles ?|Le Nouveau Testament;Nouveau Testament|L'Ancien Testament|La Torah|Les Psaumes
+1|Comment appelle-t-on le lieu de culte des chrétiens ?|L'église;église;eglise|La synagogue|La mosquée|La pagode
+1|Selon la Bible, quelle est la première femme ?|Ève;Eve|Marie|Sarah|Rébecca
+1|Selon la Bible, quel fils d'Adam et Ève a tué son frère Abel ?|Caïn;Cain|Seth|Esaü|Noé
+1|Quel géant philistin le jeune David a-t-il vaincu avec une fronde ?|Goliath|Samson|Hérode|Pharaon
+1|Quel est le principal symbole du christianisme ?|La croix;croix|Le croissant|L'étoile|La roue
+1|Quelle étoile à six branches est un symbole du judaïsme ?|L'étoile de David;étoile de David|L'étoile du Berger|L'étoile polaire|L'étoile de Bethléem
+1|Comment s'appelle la tour d'une mosquée, d'où l'on appelle à la prière ?|Le minaret;minaret|Le dôme|Le clocher|Le mihrab
+1|Quelle mer Moïse a-t-il ouverte pour laisser passer les Hébreux, selon la Bible ?|La mer Rouge;mer Rouge|La mer Morte|La Méditerranée|La mer de Galilée
+1|Quel sacrement chrétien fait entrer dans l'Église par l'eau ?|Le baptême;baptême;bapteme|Le mariage|La communion|La confirmation
+1|Quelle cathédrale parisienne, incendiée en 2019, a rouvert en décembre 2024 ?|Notre-Dame de Paris;Notre-Dame|Le Sacré-Cœur|La Sainte-Chapelle|Saint-Sulpice
+1|Quel dieu grec régnait sur la mer ?|Poséidon;Poseidon;Neptune|Zeus|Hadès|Apollon
+1|Quel dieu nordique au marteau est le dieu du tonnerre ?|Thor|Odin|Loki|Freyr
+1|Quel héros grec a accompli les douze travaux ?|Héraclès;Hercule;Heracles|Achille|Ulysse|Persée
+1|~Combien de jours dure en général le mois de ramadan ?|29 ou 30 jours|7 jours|40 jours|15 jours
+1|Quelle fête hindoue des lumières se célèbre à l'automne ?|Diwali;Divali;Deepavali|Holi|Navratri|Pongal
+1|Comment appelle-t-on une personne qui ne croit en aucun dieu ?|Un athée;athée;athee|Un croyant|Un prophète|Un moine
+2|Quel homme très fort perdait sa force si on lui coupait les cheveux, selon la Bible ?|Samson|Goliath|David|Salomon
+2|Quel est le dernier livre de la Bible ?|L'Apocalypse;Apocalypse|La Genèse|Les Actes des Apôtres|Les Psaumes
+2|Quel gouverneur romain a condamné Jésus à la crucifixion ?|Ponce Pilate;Pilate|Hérode|Caïphe|Auguste
+2|Dans quelle ville de Galilée Jésus a-t-il grandi ?|Nazareth|Bethléem|Jérusalem|Capharnaüm
+2|Quel apôtre, ancien persécuteur des chrétiens, s'est converti sur le chemin de Damas ?|Paul;saint Paul|Pierre|Jean|Matthieu
+2|Quel nom le Coran donne-t-il à Jésus ?|Issa;Isa;Aïssa|Moussa|Ibrahim|Yahya
+2|Quel jour les chrétiens commémorent-ils la mort de Jésus sur la croix ?|Le Vendredi saint;Vendredi saint|Le dimanche de Pâques|Le jeudi saint|Le mercredi des Cendres
+2|Comment appelle-t-on le responsable catholique d'un diocèse ?|L'évêque;évêque;eveque|Le curé|Le diacre|Le cardinal
+2|De quelle couleur est la fumée qui annonce l'élection d'un nouveau pape ?|Blanche;blanc;fumée blanche|Noire|Rouge|Grise
+2|Quelle branche du christianisme est majoritaire en Russie et en Grèce ?|L'orthodoxie;orthodoxie;Église orthodoxe;orthodoxe|Le catholicisme|Le protestantisme|L'anglicanisme
+2|Quelle religieuse a fondé les Missionnaires de la Charité à Calcutta ?|Mère Teresa;Mere Teresa;Teresa|Sœur Emmanuelle|Thérèse de Lisieux|Bernadette Soubirous
+2|Quelle ville des Pyrénées accueille chaque année des millions de pèlerins catholiques ?|Lourdes|Fatima|Lisieux|Rocamadour
+2|Comment appelle-t-on la croyance en un seul Dieu ?|Le monothéisme;monothéisme;monotheisme|Le polythéisme|L'animisme|L'athéisme
+2|Comment appelle-t-on la croyance en plusieurs dieux ?|Le polythéisme;polythéisme;polytheisme|Le monothéisme|Le panthéisme|L'agnosticisme
+2|Comment appelle-t-on le repas qui rompt le jeûne au coucher du soleil pendant le ramadan ?|L'iftar;iftar;ndogou;ndogu|Le suhur|Le méchoui|La zakat
+2|Quel dieu égyptien du Soleil était représenté avec une tête de faucon et un disque solaire ?|Râ;Ra;Rê|Anubis|Osiris|Thot
+2|Quelle déesse grecque de la sagesse a donné son nom à la ville d'Athènes ?|Athéna;Athena|Aphrodite|Héra|Artémis
+2|Quel dieu grec régnait sur les Enfers ?|Hadès;Hades;Pluton|Poséidon|Arès|Hermès
+2|Quelle basilique inachevée de Barcelone a été conçue par Antoni Gaudí ?|La Sagrada Família;Sagrada Familia|La cathédrale de Séville|La Mezquita|Notre-Dame-du-Pilier
+2|Quel édifice d'Istanbul a été basilique, puis mosquée, puis musée, puis de nouveau mosquée ?|Sainte-Sophie;Hagia Sophia;Aya Sofya|La mosquée bleue|La mosquée de Soliman|Le palais de Topkapi
+3|Quelle reine est venue rendre visite au roi Salomon, selon la Bible ?|La reine de Saba;reine de Saba;Saba;Balkis|Cléopâtre|Néfertiti|Esther
+3|~Quels sont les noms traditionnels des trois Rois mages ?|Gaspard, Melchior et Balthazar|Pierre, Paul et Jean|Abraham, Isaac et Jacob|Michel, Gabriel et Raphaël
+3|Comment s'appelle la fête juive du Nouvel An ?|Roch Hachana;Rosh Hashana;Roch ha-Chana|Yom Kippour|Pourim|Soukkot
+3|Quel jour de jeûne est le plus sacré du judaïsme ?|Yom Kippour;Yom Kippur|Roch Hachana|Pessa'h|Hanoukka
+3|Comment appelle-t-on la direction de la prière, vers la Kaaba ?|La qibla;qibla;kibla|Le mihrab|Le minbar|La sunna
+3|Comment appelle-t-on la prière collective du vendredi midi ?|La prière du joumoua;joumoua;jumu'a;joumou'a|La prière du fajr|Les tarawih|La prière de l'Aïd
+3|Comment s'appelle la première prière de la journée, à l'aube ?|Le fajr;fajr;sobh;subh|Le maghrib|L'icha|Le dohr
+3|Comment s'appelle le pèlerinage mineur à La Mecque, possible toute l'année ?|La omra;omra;umra|Le hajj|La ziyara|L'hégire
+3|Quel puits sacré de La Mecque fournit une eau bue par les pèlerins ?|Zamzam;Zemzem|Arafat|Mina|Safa
+3|Comment s'appelle le repas pris avant l'aube pendant le ramadan ?|Le suhur;suhur;sahur;xëd|L'iftar|Le ftour|La sadaqa
+3|Quelle semaine précède Pâques chez les chrétiens ?|La Semaine sainte;semaine sainte|L'Avent|Le carême|La Pentecôte
+3|Quel dimanche célèbre l'entrée de Jésus à Jérusalem ?|Le dimanche des Rameaux;Rameaux|Le dimanche de Pâques|Le dimanche de la Trinité|Le dimanche du Christ-Roi
+3|Comment s'appelle l'assemblée de cardinaux qui élit le pape ?|Le conclave;conclave|Le concile|Le synode|Le consistoire
+3|Dans quelle chapelle du Vatican se tient le conclave ?|La chapelle Sixtine;chapelle Sixtine;Sixtine|La basilique Saint-Pierre|La chapelle Pauline|Saint-Jean-de-Latran
+3|Quel pape a renoncé à sa charge en 2013 ?|Benoît XVI;Benoit XVI|Jean-Paul II|François|Paul VI
+3|Quelle ville d'Espagne est le but du pèlerinage du chemin de Saint-Jacques ?|Saint-Jacques-de-Compostelle;Compostelle;Santiago de Compostela|Séville|Tolède|Burgos
+3|Quelle fête hindoue du printemps se célèbre en se lançant des poudres colorées ?|Holi|Diwali|Navratri|Onam
+3|Comment appelle-t-on, en hindouisme et en bouddhisme, la loi qui lie les actes à leurs conséquences ?|Le karma;karma|Le nirvana|Le mantra|Le yoga
+3|Quel prince indien est devenu le Bouddha ?|Siddhartha Gautama;Siddhartha;Gautama|Ashoka|Rama|Krishna
+3|Comment appelle-t-on l'état de libération ultime dans le bouddhisme ?|Le nirvana;nirvana|Le karma|Le samsara|Le dharma
+3|Quelle religion a été fondée par Guru Nanak au XVe siècle ?|Le sikhisme;sikhisme|Le jaïnisme|Le bouddhisme|L'hindouisme
+3|Quel symbole chinois représente deux forces opposées et complémentaires ?|Le yin et le yang;yin et yang;yin-yang|Le dragon|Le lotus|La roue du dharma
+3|Quel dieu égyptien des morts avait une tête de chacal ?|Anubis|Horus|Râ|Seth
+3|Quel est le dieu suprême de la mythologie nordique ?|Odin;Wotan|Thor|Loki|Baldr
+3|Quelle déesse romaine de l'amour correspond à l'Aphrodite grecque ?|Vénus;Venus|Junon|Minerve|Diane
+4|Comment appelle-t-on la niche de la mosquée qui indique la direction de La Mecque ?|Le mihrab;mihrab|Le minbar|La qibla|Le minaret
+4|Quelle grotte, près de La Mecque, est le lieu de la première révélation du Coran ?|La grotte de Hira;Hira;grotte Hira|La grotte de Thawr|La grotte des Patriarches|La grotte de Lascaux
+4|Sur quel mont les pèlerins du hajj se rassemblent-ils le 9 dhou al-hijja ?|Le mont Arafat;Arafat;mont Arafa|Le mont Sinaï|Le mont Uhud|Le mont Nour
+4|Comment s'appelle l'état de sacralisation, avec une tenue blanche, des pèlerins à La Mecque ?|L'ihram;ihram|Le tawaf|Le sa'y|La qibla
+4|Combien de fois les pèlerins tournent-ils autour de la Kaaba lors du tawaf ?|7;sept|3|5|10
+4|Combien de rakats compte la prière du maghrib ?|3;trois|2|4|5
+4|Quel cousin et gendre du Prophète est devenu le quatrième calife ?|Ali;Ali ibn Abi Talib|Omar|Othman|Abou Bakr
+4|Quel compagnon du Prophète a été le deuxième calife ?|Omar;Umar;Omar ibn al-Khattab|Ali|Othman|Abou Bakr
+4|Combien de sacrements l'Église catholique reconnaît-elle ?|7;sept|3|5|10
+4|Quelle Église a pour chef spirituel l'archevêque de Cantorbéry ?|L'Église anglicane;anglicane;Église anglicane;anglicanisme|L'Église orthodoxe|L'Église luthérienne|L'Église copte
+4|Quels sont les plus anciens textes sacrés de l'hindouisme ?|Les Védas;Védas;Vedas|Les Upanishads|Le Ramayana|Le Mahabharata
+4|Comment appelle-t-on le cycle des naissances et des morts dans l'hindouisme ?|Le samsara;samsara|Le nirvana|Le karma|L'ahimsa
+4|Sous quel arbre Siddhartha a-t-il atteint l'Éveil ?|Un figuier;figuier;arbre de la Bodhi;bodhi|Un baobab|Un cerisier|Un banian
+4|Dans quelle ville du Pendjab se trouve le Temple d'or des sikhs ?|Amritsar|Lahore|New Delhi|Chandigarh
+4|Quel mouvement religieux né en Jamaïque vénère l'empereur Haïlé Sélassié ?|Le rastafarisme;rastafarisme;rastafari|Le vaudou|Le candomblé|Le baptisme
+4|Quelle mosquée d'Istanbul est surnommée la « Mosquée bleue » ?|La mosquée Sultan Ahmet;Sultan Ahmet;Sultanahmet|Sainte-Sophie|La mosquée de Soliman|La mosquée de Fatih
+4|Quelle immense basilique catholique a été bâtie à Yamoussoukro ?|Notre-Dame-de-la-Paix;Notre-Dame de la Paix|Notre-Dame d'Afrique|Saint-Paul d'Abidjan|La cathédrale du Souvenir africain
+4|Quelle ville d'Éthiopie est célèbre pour ses églises taillées dans le roc ?|Lalibela|Aksoum|Gondar|Harar
+4|Quel sanctuaire à coupole dorée domine l'esplanade des Mosquées à Jérusalem ?|Le Dôme du Rocher;Dôme du Rocher;Qubbat al-Sakhra|La mosquée al-Aqsa|Le Saint-Sépulcre|Le mur des Lamentations
+4|Comment appelle-t-on le chapelet musulman utilisé pour le dhikr ?|Le tasbih;tasbih;misbaha;chapelet|Le kamis|Le tapis de prière|Le turban
+5|Comment appelle-t-on la chaire de la mosquée, d'où l'imam prononce le prêche ?|Le minbar;minbar|Le mihrab|La qibla|La koubba
+5|Quelle est la plus courte sourate du Coran ?|Al-Kawthar;Kawthar;Al Kawthar|Al-Fatiha|Al-Ikhlas|An-Nas
+5|Quel oncle du Prophète l'a élevé et protégé à La Mecque ?|Abou Talib;Abu Talib|Abou Lahab|Hamza|Al-Abbas
+5|Quel troisième calife a fait réunir le texte du Coran en un seul volume ?|Othman;Uthman;Othman ibn Affan|Omar|Ali|Abou Bakr
+5|Quelle bataille, en 624, fut la première grande victoire des musulmans ?|La bataille de Badr;Badr|La bataille d'Uhud|La bataille du Fossé|La bataille de Hunayn
+5|Quel saint italien du VIe siècle a fondé l'ordre des bénédictins ?|Saint Benoît;Benoît de Nursie;Benoît|Saint François|Saint Dominique|Saint Augustin
+5|Quel prophète perse a fondé le zoroastrisme ?|Zarathoustra;Zoroastre;Zarathustra|Mani|Cyrus|Darius
+5|Quelle religion afro-brésilienne, née à Bahia, honore les orixás ?|Le candomblé;candomblé;candomble|Le vaudou|La santería|Le rastafarisme
+5|Quel docteur de l'Église, évêque d'Hippone, a écrit « Les Confessions » ?|Saint Augustin;Augustin|Saint Jérôme|Saint Ambroise|Saint Thomas d'Aquin
+5|Quel théologien a écrit la « Somme théologique » au XIIIe siècle ?|Thomas d'Aquin;saint Thomas d'Aquin|Saint Augustin|Bernard de Clairvaux|Albert le Grand
+5|Quel philosophe et médecin andalou du XIIe siècle a commenté Aristote ?|Averroès;Ibn Rushd;Averroes|Avicenne|Al-Ghazali|Ibn Khaldoun
+5|Quel savant persan du XIe siècle a écrit le « Canon de la médecine » ?|Avicenne;Ibn Sina|Averroès|Al-Khwarizmi|Al-Razi
+5|Quel concile de 325 a fixé le premier credo chrétien ?|Le concile de Nicée;Nicée;Nicee|Le concile de Trente|Le concile de Chalcédoine|Vatican I
+5|Quel concile du XVIe siècle a organisé la Contre-Réforme catholique ?|Le concile de Trente;Trente|Le concile de Nicée|Vatican II|Le concile de Latran
+5|Quel lieu de Bénarès, au bord du Gange, est célèbre pour ses marches de crémation ?|Les ghats;ghats|Les stupas|Les pagodes|Les mandalas
+5|Quel monument bouddhiste de Java est le plus grand du monde ?|Borobudur|Angkor Vat|Bagan|Prambanan
+5|Quel est le nom du roi des dieux dans la mythologie hindoue védique, maître de la foudre ?|Indra|Agni|Varuna|Vishnou
+
+1|Comment appelle-t-on le responsable d'une communauté protestante ?|Le pasteur;pasteur|Le curé|L'imam|Le rabbin
+1|Selon la tradition populaire, quel fruit défendu Adam et Ève ont-ils croqué ?|La pomme;pomme|La poire|La figue|Le raisin
+1|Quel oiseau est revenu vers l'arche de Noé avec un rameau d'olivier ?|La colombe;colombe|Le corbeau|L'aigle|Le moineau
+2|Comment s'appelle le jardin où vivaient Adam et Ève, selon la Bible ?|Le jardin d'Éden;Éden;Eden;paradis terrestre|Le jardin de Gethsémani|Le jardin de Babylone|Le mont des Oliviers
+2|Quelle tour devait, selon la Bible, atteindre le ciel ?|La tour de Babel;Babel;tour de Babel|La tour de David|La tour de Jéricho|La tour de Pise
+2|Quelle religion compte le plus de fidèles dans le monde ?|Le christianisme;christianisme|L'islam|L'hindouisme|Le bouddhisme
+2|Comment appelle-t-on le lieu de culte bouddhiste à plusieurs toits superposés, en Asie ?|La pagode;pagode|La synagogue|La basilique|La mosquée
+3|Combien de jours Jésus a-t-il jeûné dans le désert, selon les Évangiles ?|40;quarante|7|12|30
+3|Sur quelle colline de Jérusalem Jésus a-t-il été crucifié ?|Le Golgotha;Golgotha;Calvaire;le Calvaire|Le mont des Oliviers|Le mont Sion|Le mont Thabor
+3|~Quelles villes la Genèse dit-elle détruites par le feu du ciel ?|Sodome et Gomorrhe|Ninive et Babylone|Tyr et Sidon|Jéricho et Aï
+3|Comment s'appelle le premier mois du calendrier musulman ?|Mouharram;Muharram;Moharram|Ramadan|Chawwal|Safar
+4|Dans quel jardin Jésus a-t-il été arrêté ?|Le jardin de Gethsémani;Gethsémani;Gethsemani|Le jardin d'Éden|Les jardins suspendus de Babylone|Le jardin de Joseph d'Arimathie
+4|Comment s'appelle le mois du calendrier musulman durant lequel a lieu le hajj ?|Dhou al-hijja;Dhul hijja;Dhou al-Hijja|Ramadan|Mouharram|Chaabane
+4|Comment s'appelle la dernière des cinq prières de la journée, la nuit ?|L'icha;icha;isha|Le fajr|Le dohr|L'asr
+5|Comment appelle-t-on l'ablution sèche, faite avec de la terre en l'absence d'eau ?|Le tayammoum;tayammoum;tayammum|Le woudou|Le ghousl|Le tawaf
+5|Quelle sourate, la 112e, affirme l'unicité de Dieu ?|Al-Ikhlas;Ikhlas;Al Ikhlas|Al-Fatiha|Al-Kawthar|Al-Baqara

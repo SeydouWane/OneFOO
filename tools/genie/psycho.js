@@ -1,15 +1,16 @@
 'use strict';
 /**
  * Génère tools/genie/questions/ps.txt : questions psychotechniques (suites, codes, horloges, calendrier, raisonnement,
- * orientation, analogies, intrus…) pour compléter chaque niveau jusqu'à 400 questions, soit 2 000 au total.
+ * orientation, analogies, intrus…) pour compléter chaque niveau jusqu’à 800 questions, soit 4 000 au total.
  * Les réponses sont calculées par le programme : elles sont donc exactes.
  *   node tools/genie/psycho.js        (puis : node tools/genie/build.js)
  */
 const fs = require('fs');
 const path = require('path');
+const { normalize } = require('../../public/js/genie/engine.js');
 
 const DIR = path.join(__dirname, 'questions');
-const TARGET = 400; // questions par niveau, tous thèmes confondus
+const TARGET = 800; // questions par niveau, tous thèmes confondus
 const counts = { 1: 0, 2: 0, 3: 0, 4: 0, 5: 0 };
 for (const f of fs.readdirSync(DIR).filter((x) => x.endsWith('.txt') && x !== 'ps.txt')) {
   for (const line of fs.readFileSync(path.join(DIR, f), 'utf8').split(/\r?\n/)) {
@@ -674,7 +675,7 @@ for (const L of [1, 2, 3, 4, 5]) {
   for (const [lv, q, a, w] of HAND) {
     if (lv !== L || out.length >= need) continue;
     out.push(`${L}|${q}|${a}|${w.map(clean).join('|')}`);
-    seen.add(q);
+    seen.add(normalize(q));
   }
   let guard = 0;
   while (out.length < need && guard++ < 20000) {
@@ -683,11 +684,12 @@ for (const L of [1, 2, 3, 4, 5]) {
     if (r && r.w) r.w = r.w.filter((x) => x != null && x !== '' && String(x) !== 'undefined');
     if (!r || !r.a || !r.w || r.w.length < 3) continue;
     const q = clean(r.q);
-    if (seen.has(q)) continue;
+    if (seen.has(normalize(q))) continue;
     const answers = r.a.map(clean);
     const wrongs = r.w.map(clean);
-    if (wrongs.some((x) => answers.includes(x)) || new Set(wrongs).size < 3) continue;
-    seen.add(q);
+    const keys = [answers[0], ...wrongs.slice(0, 3)].map(normalize);
+    if (wrongs.some((x) => answers.includes(x)) || new Set(wrongs).size < 3 || new Set(keys).size < 4) continue;
+    seen.add(normalize(q));
     out.push(`${L}|${r.c ? '~' : ''}${q}|${answers.join(';')}|${wrongs.slice(0, 3).join('|')}`);
   }
   summary[L] = out.length;

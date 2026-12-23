@@ -114,3 +114,119 @@
 5|Combien de temps la Station spatiale internationale met-elle environ pour faire le tour de la Terre ?|90 minutes;90 min;1 h 30;une heure et demie|24 heures|12 heures|10 minutes
 5|Quel nom porte la fusée géante de SpaceX conçue pour aller vers Mars ?|Starship|Falcon 9|Saturn V|Ariane 6
 5|Quelle fusée européenne a effectué son premier vol en juillet 2024 ?|Ariane 6|Ariane 5|Vega|Soyouz
+
+# ---------------------------------------------------------------- ajouts (décembre 2026)
+1|Avec quel petit appareil déplace-t-on le curseur sur l'écran d'un ordinateur ?|La souris;souris|Le clavier|La manette|Le scanner
+1|Comment appelle-t-on un engin volant sans pilote à bord, commandé à distance ?|Un drone;drone|Un hélicoptère|Un planeur|Un ballon
+1|Comment appelle-t-on un message envoyé par Internet dans une boîte de réception ?|Un e-mail;e-mail;courriel;mail;email|Un fax|Un télégramme|Un SMS
+1|Comment appelle-t-on le mot secret qui protège l'accès à un compte ?|Le mot de passe;mot de passe|Le pseudo|L'identifiant|Le code-barres
+1|Quelle technologie sans fil permet de se connecter à Internet à la maison ?|Le Wi-Fi;wifi;wi-fi|Le Bluetooth|L'infrarouge|La fibre
+1|Comment appelle-t-on un programme que l'on installe sur un smartphone ?|Une application;application;appli;app|Un pilote|Un serveur|Un fichier
+1|Quel carré de petits points noirs se scanne avec un téléphone pour ouvrir un lien ?|Le QR code;QR code;code QR|Le code-barres|Le code PIN|Le pixel
+1|Quel personnage jaune et rond mange des pastilles en fuyant des fantômes ?|Pac-Man;Pacman|Mario|Sonic|Kirby
+1|Quel hérisson bleu est la mascotte de Sega ?|Sonic|Knuckles|Tails|Crash
+1|Quelle franchise de jeux vidéo fait capturer des créatures comme Pikachu ?|Pokémon;Pokemon|Digimon|Yo-kai Watch|Zelda
+1|Quelle encyclopédie en ligne gratuite et collaborative a été lancée en 2001 ?|Wikipédia;Wikipedia|Larousse|Britannica|Encarta
+1|Quelle plateforme de films et séries en streaming a un logo rouge ?|Netflix|Disney+|YouTube|Canal+
+1|Quel site de partage de vidéos, racheté par Google en 2006, est le plus visité au monde ?|YouTube|Dailymotion|Vimeo|Twitch
+1|Quel milliardaire dirige à la fois Tesla et SpaceX ?|Elon Musk;Musk|Jeff Bezos|Bill Gates|Mark Zuckerberg
+1|Quel combustible fossile noir alimentait les locomotives à vapeur ?|Le charbon;charbon|Le pétrole|Le gaz|Le bois
+1|Quel appareil de cuisine réchauffe les aliments grâce à des ondes ?|Le four à micro-ondes;micro-ondes;four micro-ondes|Le grille-pain|Le réfrigérateur|La plaque à induction
+1|Quel constructeur de voitures électriques porte le nom d'un célèbre inventeur ?|Tesla|Edison|Ampère|Volta
+2|Quelle console hybride de Nintendo, à la fois portable et de salon, est sortie en 2017 ?|La Nintendo Switch;Switch|La Wii|La Game Boy|La DS
+2|Quel jeu vidéo de « battle royale » d'Epic Games est sorti en 2017 ?|Fortnite|Minecraft|Roblox|Among Us
+2|Quel jeu vidéo de blocs qui tombent a été créé en URSS en 1984 ?|Tetris|Snake|Pong|Space Invaders
+2|Quelle entreprise fabrique la console Xbox ?|Microsoft|Sony|Nintendo|Sega
+2|Comment appelle-t-on l'ensemble des programmes de base qui font fonctionner un ordinateur ?|Le système d'exploitation;système d'exploitation;OS|Le navigateur|Le processeur|Le logiciel antivirus
+2|Comment appelle-t-on environ un million d'octets ?|Un mégaoctet;mégaoctet;Mo;megaoctet|Un kilooctet|Un gigaoctet|Un téraoctet
+2|Quel composant stocke durablement les fichiers d'un ordinateur ?|Le disque dur;disque dur;SSD|La mémoire vive|Le processeur|La carte graphique
+2|Comment appelle-t-on un courriel publicitaire non désiré ?|Un spam;spam;pourriel|Un cookie|Un virus|Un lien
+2|Comment appelle-t-on la copie de sécurité de ses fichiers ?|Une sauvegarde;sauvegarde;backup|Un formatage|Une mise à jour|Une compression
+2|Quel réseau social de photos a été racheté par Facebook en 2012 ?|Instagram|Snapchat|Pinterest|Flickr
+2|Quelle application de courtes vidéos appartient à l'entreprise chinoise ByteDance ?|TikTok|Instagram|Snapchat|YouTube
+2|Qui a fondé l'entreprise Amazon en 1994 ?|Jeff Bezos;Bezos|Elon Musk|Larry Page|Jack Ma
+2|Quel avion supersonique franco-britannique a volé de 1976 à 2003 ?|Le Concorde;Concorde|L'Airbus A380|Le Boeing 747|La Caravelle
+2|Quel constructeur européen d'avions a son siège à Toulouse ?|Airbus|Boeing|Dassault|Embraer
+2|Quel constructeur américain fabrique le célèbre 747 ?|Boeing|Airbus|Lockheed|Bombardier
+2|Comment appelle-t-on une technologie qui plonge dans un monde en 3D grâce à un casque ?|La réalité virtuelle;réalité virtuelle;VR|La réalité augmentée|L'hologramme|La 3D relief
+2|Quelle est la plus célèbre des cryptomonnaies, créée en 2009 ?|Le bitcoin;bitcoin|L'ether|Le dogecoin|Le franc numérique
+2|Quelle vallée californienne réunit de nombreuses entreprises de haute technologie ?|La Silicon Valley;Silicon Valley|La vallée de la Mort|Hollywood|La Napa Valley
+2|Comment appelle-t-on l'électricité produite grâce à l'eau des barrages ?|L'hydroélectricité;hydroélectricité;hydroelectricite;énergie hydraulique|L'énergie marémotrice|La géothermie|L'énergie éolienne
+2|Quel célèbre pont suspendu rouge enjambe l'entrée de la baie de San Francisco ?|Le Golden Gate;Golden Gate|Le pont de Brooklyn|Le Tower Bridge|Le pont de Normandie
+2|Quel logiciel de traitement de texte est édité par Microsoft ?|Word;Microsoft Word|Excel|PowerPoint|Photoshop
+2|Quel tableur est édité par Microsoft ?|Excel;Microsoft Excel|Word|Outlook|Access
+2|Quel assistant vocal équipe les enceintes connectées d'Amazon ?|Alexa|Siri|Cortana|Bixby
+2|Quel service de visioconférence est devenu célèbre pendant la pandémie de 2020 ?|Zoom|Skype|Teams|Meet
+2|Quel service suédois de musique en streaming a été lancé en 2008 ?|Spotify|Deezer|Apple Music|SoundCloud
+3|Quel système d'exploitation libre a pour mascotte le manchot Tux ?|Linux|Windows|macOS|Android
+3|Quel langage décrit la structure des pages web ?|HTML|CSS|Python|SQL
+3|Comment appelle-t-on un logiciel malveillant qui bloque les fichiers contre une rançon ?|Un rançongiciel;rançongiciel;ransomware|Un cheval de Troie|Un ver|Un logiciel espion
+3|Quel aviateur américain a traversé seul l'Atlantique sans escale en 1927 ?|Charles Lindbergh;Lindbergh|Amelia Earhart|Howard Hughes|Orville Wright
+3|Quel aviateur français a traversé la Manche en avion en 1909 ?|Louis Blériot;Blériot;Bleriot|Roland Garros|Clément Ader|Jean Mermoz
+3|Quel avion de ligne à deux ponts est le plus grand avion de passagers du monde ?|L'Airbus A380;A380;Airbus A380|Le Boeing 747|Le Concorde|L'Airbus A350
+3|Quel télescope spatial a été lancé en 1990 en orbite autour de la Terre ?|Hubble;télescope Hubble|James Webb|Kepler|Spitzer
+3|Quelle est l'agence spatiale européenne ?|L'ESA;ESA;Agence spatiale européenne|La NASA|Le CNES|Roscosmos
+3|Quel programme de la NASA prévoit de ramener des humains sur la Lune ?|Artemis|Apollo|Gemini|Mercury
+3|Quel matériau semi-conducteur est à la base des puces électroniques ?|Le silicium;silicium|Le cuivre|L'or|Le carbone
+3|Quel viaduc français, l'un des plus hauts du monde, enjambe le Tarn ?|Le viaduc de Millau;Millau;viaduc de Millau|Le pont de Normandie|Le viaduc de Garabit|Le pont du Gard
+3|Quelle machine allemande de chiffrement Alan Turing a-t-il aidé à décrypter ?|Enigma|Lorenz|Colossus|Purple
+3|Comment appelle-t-on un ordinateur extrêmement puissant utilisé pour de gros calculs ?|Un supercalculateur;supercalculateur;superordinateur|Un serveur|Un microcontrôleur|Une tablette
+3|Comment appelle-t-on la plus petite unité d'information en informatique, valant 0 ou 1 ?|Le bit;bit|L'octet|Le pixel|Le byte
+3|Quel format de fichier est le plus utilisé pour les photos compressées ?|Le JPEG;JPEG;JPG|Le MP3|Le PDF|Le TXT
+3|Quel moteur de recherche est édité par Microsoft ?|Bing|Google|Yahoo|Qwant
+3|Quel réseau social est destiné aux contacts professionnels ?|LinkedIn|Facebook|TikTok|Snapchat
+3|~Que signifie le sigle « www » au début des adresses web ?|World Wide Web|World Web Wide|Wide World Web|Web World Wide
+3|Comment appelle-t-on l'impression d'objets en volume, couche par couche ?|L'impression 3D;impression 3D;fabrication additive|La gravure laser|La photocopie|La sérigraphie
+4|Quel langage sert à mettre en forme et décorer les pages web ?|CSS|HTML|PHP|C++
+4|Quel langage de programmation porte le nom d'une île d'Indonésie ?|Java|Bali|Sumatra|Borneo
+4|Quel langage, créé en 1995, s'exécute dans les navigateurs web ?|JavaScript;Javascript;JS|Java|Pascal|Fortran
+4|~Que signifie « QR » dans « QR code » ?|Quick Response|Quality Record|Quantum Reader|Quick Reading
+4|Quelle technologie sans contact permet de payer avec son téléphone à quelques centimètres du terminal ?|Le NFC;NFC|Le Wi-Fi|La 4G|Le GPS
+4|Quel inventeur hongrois a donné son nom au stylo à bille ?|László Bíró;Biro;Laszlo Biro|Ernő Rubik|Conrad Gessner|Joseph Bramah
+4|Qui a cofondé Microsoft avec Bill Gates en 1975 ?|Paul Allen;Allen|Steve Ballmer|Steve Wozniak|Larry Ellison
+4|Quelle fusée européenne a précédé Ariane 6 ?|Ariane 5|Vega|Soyouz|Atlas V
+4|Quelle est l'agence spatiale française ?|Le CNES;CNES|L'ESA|L'ONERA|Le CNRS
+4|Quel pays a posé la première sonde sur la face cachée de la Lune, en 2019 ?|La Chine;Chine|Les États-Unis|La Russie|L'Inde
+4|Quel pays a posé la sonde Chandrayaan-3 près du pôle Sud de la Lune en 2023 ?|L'Inde;Inde|La Chine|Le Japon|Israël
+4|Quel système européen de navigation par satellite concurrence le GPS ?|Galileo|GLONASS|Beidou|Copernicus
+4|Quel test, imaginé par Alan Turing en 1950, cherche à distinguer une machine d'un humain ?|Le test de Turing;test de Turing|Le test de Rorschach|Le CAPTCHA|Le test de QI
+4|Quel programme d'intelligence artificielle a battu un champion de go en 2016 ?|AlphaGo|Deep Blue|Watson|ChatGPT
+4|Quel ordinateur d'IBM a battu Garry Kasparov aux échecs en 1997 ?|Deep Blue|AlphaGo|Watson|Stockfish
+4|Comment appelle-t-on le code secret à quatre chiffres d'une carte bancaire ?|Le code PIN;PIN;code confidentiel|Le CVV|L'IBAN|Le RIB
+4|Quel inventeur américain a créé le premier ordinateur personnel d'Apple avec Steve Jobs ?|Steve Wozniak;Wozniak|Paul Allen|Bill Gates|Steve Ballmer
+4|Quelle unité correspond à mille gigaoctets ?|Le téraoctet;téraoctet;To;teraoctet|Le pétaoctet|Le mégaoctet|Le kilooctet
+5|Quel ingénieur écossais a fait en 1926 la première démonstration publique de la télévision ?|John Logie Baird;Baird|Philo Farnsworth|Vladimir Zworykin|Guglielmo Marconi
+5|Quel système russe de navigation par satellite concurrence le GPS ?|GLONASS|Galileo|Beidou|Soyouz
+5|Quel tunnel ferroviaire suisse, ouvert en 2016, est le plus long du monde ?|Le tunnel de base du Saint-Gothard;Saint-Gothard;Gothard|Le tunnel sous la Manche|Le tunnel du Simplon|Le tunnel du Lötschberg
+5|Comment appelle-t-on les trains qui flottent au-dessus des rails grâce à des aimants ?|Le Maglev;Maglev;train à sustentation magnétique|Le TGV|Le Shinkansen|L'Hyperloop
+5|Quel fabricant chinois domine le marché mondial des drones civils ?|DJI|Huawei|Xiaomi|Lenovo
+5|Quelle entreprise néerlandaise fabrique les machines de lithographie indispensables aux puces les plus fines ?|ASML|Philips|TSMC|Intel
+5|Quel physicien américain a inventé en 1958 le premier circuit intégré chez Texas Instruments ?|Jack Kilby;Kilby|Robert Noyce|Gordon Moore|William Shockley
+5|Quel ingénieur britannique a inventé le moteur à réaction dans les années 1930 ?|Frank Whittle;Whittle|Hans von Ohain|Robert Goddard|Igor Sikorsky
+5|Quel ingénieur russo-américain a mis au point le premier hélicoptère moderne en 1939 ?|Igor Sikorsky;Sikorsky|Frank Whittle|Louis Breguet|Paul Cornu
+5|Quel pionnier américain a lancé la première fusée à carburant liquide en 1926 ?|Robert Goddard;Goddard|Wernher von Braun|Hermann Oberth|Constantin Tsiolkovski
+5|Quel ingénieur allemand a conçu la fusée V2, puis Saturn V pour la NASA ?|Wernher von Braun;von Braun|Robert Goddard|Hermann Oberth|Sergueï Korolev
+5|Quel ingénieur soviétique a dirigé le programme qui a lancé Spoutnik et Gagarine ?|Sergueï Korolev;Korolev|Wernher von Braun|Iouri Kondratiouk|Valentin Glouchko
+5|Quel langage de programmation, créé en 1972 aux laboratoires Bell, a inspiré de nombreux autres ?|Le C;C;langage C|Le Cobol|Le Basic|Le Lisp
+5|Quel système de codage des caractères permet d'écrire toutes les langues du monde sur ordinateur ?|L'Unicode;Unicode|L'ASCII|Le Morse|Le binaire
+
+1|Quelle touche du clavier sert à valider ou à passer à la ligne ?|Entrée;la touche Entrée;Entree|Échap|Maj|Tab
+1|Comment appelle-t-on l'appareil plat à écran tactile, plus grand qu'un téléphone ?|Une tablette;tablette|Une liseuse|Une console|Un ordinateur fixe
+1|Quel appareil sert à reproduire des documents sur du papier depuis un ordinateur ?|L'imprimante;imprimante|Le scanner|Le modem|L'écran
+2|Quel navigateur web est développé par Google ?|Chrome;Google Chrome|Firefox|Safari|Edge
+2|Quelle entreprise japonaise fabrique les consoles PlayStation ?|Sony|Nintendo|Sega|Microsoft
+2|Comment appelle-t-on la connexion à Internet très rapide qui passe par des fils de verre ?|La fibre optique;fibre optique;fibre|L'ADSL|Le satellite|Le câble coaxial
+2|Quel jeu vidéo de Nintendo met en scène Link et la princesse Zelda ?|The Legend of Zelda;Zelda;Legend of Zelda|Super Mario|Metroid|Kirby
+2|Comment appelle-t-on une voiture capable de rouler sans conducteur ?|Une voiture autonome;voiture autonome;autonome|Une voiture hybride|Une voiture électrique|Une voiture téléguidée
+2|Quel téléphone Steve Jobs a-t-il présenté en janvier 2007 ?|L'iPhone;iPhone|L'iPod|Le BlackBerry|Le Galaxy
+3|Comment appelle-t-on le petit fichier qu'un site web enregistre dans le navigateur ?|Un cookie;cookie|Un virus|Un pixel|Un widget
+3|Quel navigateur web est développé par la fondation Mozilla ?|Firefox;Mozilla Firefox|Chrome|Opera|Safari
+3|Quel système d'exploitation d'Apple équipe les ordinateurs Mac ?|macOS;Mac OS;OS X|iOS|Windows|Linux
+3|Quelle entreprise finlandaise dominait le marché des téléphones portables dans les années 2000 ?|Nokia|Ericsson|Motorola|Siemens
+3|Quel jeu vidéo d'arcade, sorti en 1972, imitait une partie de tennis de table ?|Pong|Tetris|Pac-Man|Space Invaders
+3|~Comment appelle-t-on la connexion qui demande un mot de passe et un code reçu par téléphone ?|L'authentification à deux facteurs|Le chiffrement de bout en bout|La navigation privée|Le pare-feu
+4|Quelle entreprise américaine, fondée en 1968, est célèbre pour ses processeurs Pentium et Core ?|Intel|AMD|IBM|Nvidia
+4|Comment appelle-t-on une attaque qui rend un site inaccessible en le saturant de requêtes ?|Un déni de service;déni de service;DDoS;DoS|Un hameçonnage|Un rançongiciel|Un cheval de Troie
+4|Quel créateur japonais a imaginé Mario et Zelda chez Nintendo ?|Shigeru Miyamoto;Miyamoto|Satoru Iwata|Hideo Kojima|Hironobu Sakaguchi
+5|Quel navigateur web graphique, sorti en 1993, a popularisé le Web ?|Mosaic;NCSA Mosaic|Netscape|Internet Explorer|Lynx
+5|Quelle actrice et inventrice a conçu un système de saut de fréquence, ancêtre du Wi-Fi ?|Hedy Lamarr;Lamarr|Marilyn Monroe|Grace Hopper|Ada Lovelace

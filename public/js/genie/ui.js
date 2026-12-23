@@ -86,7 +86,7 @@
     name: 'Génie en herbe',
     invite: 'Viens jouer au Génie en herbe avec moi sur OneFOO 🧠 Équipe contre équipe, micro privé pour se concerter !',
     rules: [
-      '<b>But :</b> marquer le plus de points en répondant aux questions. 2 000 questions, 5 niveaux, 13 thèmes (dont 200 sur le Sénégal et 100 sur l’Afrique), avec des cartes et des drapeaux.',
+      '<b>But :</b> marquer le plus de points en répondant aux questions. 4 000 questions, 5 niveaux, 13 thèmes (dont plus de 450 sur le Sénégal et 300 sur l’Afrique), avec des cartes et des drapeaux.',
       '<b>Les questions</b> s’affichent et sont lues à voix haute (🔊 pour couper). La bonne réponse s’affiche par écrit.',
       '<b>Manche 1 — Échauffement :</b> tout le monde répond en même temps (4 propositions). 10 points, +3 pour l’équipe la plus rapide.',
       '<b>Manche 2 — Questions d’équipe :</b> chaque équipe choisit un thème. Concertez-vous au micro (l’autre équipe ne vous entend pas), puis <b>écrivez</b> la réponse : 20 points. Vous pouvez demander les 4 propositions (10 points). Mauvaise réponse : la question <b>rebondit</b> chez l’adversaire.',

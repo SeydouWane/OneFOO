@@ -208,3 +208,251 @@
 5|Quel guide religieux tidjane s'est installé à Tivaouane au début du XXe siècle ?|El Hadji Malick Sy;Malick Sy;Maodo|Cheikh Ahmadou Bamba|Cheikh Ibrahima Niass|Seydina Limamou Laye
 5|Quel ancien Premier ministre a été le premier chef de gouvernement de Macky Sall en 2012 ?|Abdoul Mbaye|Aminata Touré|Mahammed Boun Abdallah Dionne|Amadou Ba
 5|Comment s'appelle la longue île du fleuve Sénégal située près de Podor ?|L'île à Morphil;Morphil;île à Morphil|L'île de Gorée|L'île de Carabane|L'île de Ngor
+
+# ---------------------------------------------------------------- ajouts (décembre 2026)
+1|Quelle est la langue officielle du Sénégal ?|Le français;français|Le wolof|L'anglais|L'arabe
+1|Comment appelle-t-on la saison des pluies au Sénégal ?|L'hivernage;hivernage|L'harmattan|La contre-saison|La saison froide
+1|Comment dit-on « oui » en wolof ?|Waaw;waw;wau|Déedéet|Ndeysaan|Baax na
+1|Quel tambour accompagne le mbalax et les grandes fêtes ?|Le sabar;sabar|La kora|Le xalam|Le balafon
+1|Quel bateau en bois peint les pêcheurs sénégalais utilisent-ils ?|La pirogue;pirogue;gaal|Le boutre|La felouque|Le catamaran
+1|Comment s'appelle le lièvre rusé des contes wolofs ?|Leuk;Leuk-le-Lièvre;Leuk le lièvre|Bouki|Golo|Gaïndé
+1|Quel animal est Bouki dans les contes sénégalais ?|L'hyène;hyène;hyene|Le lièvre|Le lion|Le singe
+1|~Quel monument inauguré en 2010 domine Dakar depuis la colline des Mamelles ?|Le monument de la Renaissance africaine|La porte du Troisième Millénaire|Le monument aux Morts|La statue de Demba et Dupont
+1|Quel ferry reliant Dakar à Ziguinchor a fait naufrage en septembre 2002 ?|Le Joola;Joola|L'Aline Sitoé Diatta|Le Bou El Mogdad|Le Willis
+1|Quel tissu damassé et brillant est très porté lors des fêtes au Sénégal ?|Le bazin;bazin;basin|Le wax|Le kente|Le bogolan
+1|Comment appelle-t-on au Sénégal les motos-taxis ?|Les Jakarta;Jakarta|Les clandos|Les cars rapides|Les Ndiaga Ndiaye
+1|Quelle plante est souvent bue en tisane au petit-déjeuner au Sénégal ?|Le kinkéliba;kinkeliba;kenkeliba|Le bissap|Le tamarin|La citronnelle
+1|Quelle boisson piquante prépare-t-on avec une racine pressée et sucrée ?|Le jus de gingembre;gingembre;jinjer|Le bissap|Le bouye|Le ditakh
+1|Quelle viande grillée, souvent du mouton, se mange dans les dibiteries ?|Le dibi;dibi|Le yassa|Le thiou|Le mafé
+1|Quel est le principal port du Sénégal ?|Dakar;port de Dakar|Kaolack|Ziguinchor|Saint-Louis
+1|Comment appelle-t-on les amulettes que portent les lutteurs ?|Les gris-gris;gris-gris;grigri;gri-gri|Les bakks|Les cauris|Les chapelets
+1|De quelle couleur est l'étoile au centre du drapeau sénégalais ?|Verte;vert|Jaune|Rouge|Noire
+1|Combien de bandes verticales compte le drapeau du Sénégal ?|3;trois|2|4|5
+1|Quel grand oiseau à poche sous le bec est l'emblème du parc du Djoudj ?|Le pélican;pélican;pelican|Le flamant rose|L'autruche|Le marabout
+1|Quel président a fait construire le monument de la Renaissance africaine ?|Abdoulaye Wade;Wade|Léopold Sédar Senghor|Abdou Diouf|Macky Sall
+1|Quelle ville sénégalaise est surnommée la « Venise africaine » ?|Saint-Louis;Saint Louis;Ndar|Ziguinchor|Kaolack|Rufisque
+1|Comment appelle-t-on l'épargne collective tournante très pratiquée par les femmes ?|La tontine;tontine;natt|La mutuelle|Le dahira|Le daara
+1|Comment appelle-t-on les écoles coraniques traditionnelles au Sénégal ?|Les daaras;daara;dara|Les dahiras|Les kurels|Les zawiyas
+1|Quel est le surnom de l'équipe nationale féminine de basket-ball du Sénégal ?|Les Lionnes;Lionnes|Les Gazelles|Les Panthères|Les Aigles
+1|Comment dit-on « au revoir » ou « à la prochaine » en wolof ?|Ba beneen yoon;ba beneen;ba benen yon|Nanga def|Jërëjëf|Waaw
+1|Quelle ville est indiquée par le point rouge ?|Dakar|Thiès|Rufisque|Mbour|@ville:Dakar
+1|Quelle ville est indiquée par le point rouge ?|Thiès;Thies|Diourbel|Tivaouane|Mbour|@ville:Thiès
+1|Quelle ville est indiquée par le point rouge ?|Saint-Louis;Saint Louis;Ndar|Louga|Podor|Richard-Toll|@ville:Saint-Louis
+1|Quelle ville est indiquée par le point rouge ?|Ziguinchor|Kolda|Sédhiou|Cap Skirring|@ville:Ziguinchor
+1|Dans quel quartier de Dakar se trouve l'aéroport historique Léopold-Sédar-Senghor ?|Yoff|Ouakam|Plateau|Médina
+1|Quelle ville sainte des tidjanes accueille le Gamou chaque année ?|Tivaouane|Touba|Ndiassane|Yoff
+1|Comment appelle-t-on la cérémonie de baptême d'un nouveau-né au Sénégal ?|Le ngénte;ngente;ngénté|Le xooy|Le magal|Le simb
+1|Comment dit-on « non » en wolof ?|Déedéet;deedeet;dédét|Waaw|Jërëjëf|Ndax
+1|Le Sénégal domine le beach soccer africain : combien de joueurs, gardien compris, une équipe aligne-t-elle ?|5;cinq|7|6|11
+1|Que signifie le mot wolof « jàmm » ?|La paix;paix|La guerre|La famille|La maison
+2|Comment appelle-t-on le vent chaud et sec venu du Sahara en saison sèche ?|L'harmattan;harmattan|La mousson|L'alizé|Le sirocco
+2|Sur quelle presqu'île se trouve Dakar ?|La presqu'île du Cap-Vert;Cap-Vert;Cap Vert|La presqu'île de Sangomar|La Langue de Barbarie|La presqu'île de Ndayane
+2|Quels beignets de farine de niébé se mangent avec une sauce pimentée ?|Les accras;accras;accara;akara|Les fataya|Les nems|Les beignets de mil
+2|Comment s'appellent les chaussons frits farcis de viande hachée ?|Les fataya;fataya;fatayas|Les accras|Les nems|Les beignets de mil
+2|Comment s'appelle le riz à la viande, cousin du thiéboudienne ?|Le thiébou yapp;thiebou yapp;ceebu yapp;thieb yapp|Le thiébou guinar|Le yassa|Le mafé
+2|Quel poisson, une sorte de mérou, est très recherché au Sénégal ?|Le thiof;thiof;cof|Le yaboye|Le capitaine|Le kong
+2|Comment appelle-t-on au Sénégal la fête de l'Achoura ?|La Tamkharit;tamkharit;tamxarit|La Korité|La Tabaski|Le Gamou
+2|Quelle célébration de la naissance du Prophète rassemble des foules à Tivaouane ?|Le Gamou;gamou;Mawlid;Maouloud|Le Magal|L'Appel|Le Daaka
+2|Comment appelle-t-on le champion de la lutte sénégalaise ?|Le roi des arènes;roi des arènes|Le Damel des arènes|Le Gaïndé d'or|Le Bour des arènes
+2|Quel défenseur était le capitaine du Sénégal vainqueur de la CAN 2021 ?|Kalidou Koulibaly;Koulibaly|Idrissa Gana Gueye|Cheikhou Kouyaté|Édouard Mendy
+2|Quelle entreprise publique produit et distribue l'électricité au Sénégal ?|La Senelec;Senelec|La Sonatel|La Sones|Sen'Eau
+2|Quelle entreprise de télécommunications, filiale d'Orange, est la plus grande du pays ?|La Sonatel;Sonatel|La Senelec|Free Sénégal|Expresso
+2|Quel mouvement littéraire Senghor a-t-il fondé avec Aimé Césaire et Léon-Gontran Damas ?|La Négritude;negritude|Le surréalisme|Le romantisme|Le panafricanisme
+2|Dans quelle ville côtière Léopold Sédar Senghor est-il né ?|Joal;Joal-Fadiouth|Mbour|Rufisque|Saint-Louis
+2|Quel stade de Dakar porte le nom du premier président du Sénégal ?|Le stade Léopold-Sédar-Senghor;stade Léopold Sédar Senghor;stade Senghor|Le stade Abdoulaye-Wade|Le stade Demba-Diop|Le stade Iba-Mar-Diop
+2|Quelle ethnie est majoritaire en Basse-Casamance ?|Les Diola;Diola;Joola;Jola|Les Sérères|Les Toucouleurs|Les Lébous
+2|Quelle langue parlent les Peuls du Sénégal ?|Le pulaar;pulaar;peul;fulfulde|Le sérère|Le mandinka|Le soninké
+2|Quelle zone du centre-ouest est la grande région de culture de l'arachide ?|Le bassin arachidier;bassin arachidier|Le Ferlo|Les Niayes|Le Boundou
+2|Que signifie l'expression wolof « Dalal ak jamm » ?|Bienvenue;soyez le bienvenu;soyez les bienvenus|Au revoir|Bonne nuit|Merci beaucoup
+2|Combien de pays ont une frontière terrestre avec le Sénégal ?|5;cinq|3|4|6
+2|Quel est l'indicatif téléphonique international du Sénégal ?|+221;221|+223|+225|+233
+2|Quelle station balnéaire de la Petite-Côte est la plus fréquentée par les touristes ?|Saly;Saly Portudal|Kayar|Rufisque|Popenguine
+2|Près de quelle ville le fleuve Sénégal se jette-t-il dans l'océan ?|Saint-Louis;Saint Louis|Dakar|Podor|Kayar
+2|Quel phare domine Dakar depuis l'une des deux collines volcaniques de la ville ?|Le phare des Mamelles;Mamelles;phare des Mamelles|Le phare de Gorée|Le phare du cap Manuel|Le phare de Ngor
+2|Quel musicien a été ministre de la Culture et du Tourisme du Sénégal en 2012 ?|Youssou Ndour;Youssou N'Dour|Baaba Maal|Ismaël Lô|Omar Pène
+2|Comment s'appelle l'orchestre de Youssou Ndour ?|Le Super Étoile de Dakar;Super Étoile;Super Etoile de Dakar|Le Super Diamono|L'Orchestra Baobab|Le Xalam
+2|Quelle chanteuse sénégalaise a connu un grand succès avec sa reprise de « Pata Pata » en 1998 ?|Coumba Gawlo;Coumba Gawlo Seck|Viviane Chidid|Kiné Lam|Aïda Samb
+2|Quel chanteur de mbalax est le fils de Thione Seck ?|Wally Seck;Wally Ballago Seck|Pape Diouf|Waly Diouf|Sidy Diop
+2|Quelle grande ville de l'est du Sénégal est le carrefour des routes vers le Mali ?|Tambacounda|Kaolack|Louga|Matam
+2|Quelle capitale le chemin de fer Dakar–Niger relie-t-il à Dakar ?|Bamako|Niamey|Ouagadougou|Conakry
+2|Quelle ville est indiquée par le point rouge ?|Kaolack|Fatick|Kaffrine|Diourbel|@ville:Kaolack
+2|Quelle ville est indiquée par le point rouge ?|Rufisque|Dakar|Thiès|Mbour|@ville:Rufisque
+2|Quelle ville est indiquée par le point rouge ?|Diourbel|Touba|Thiès|Kaolack|@ville:Diourbel
+2|Quelle ville est indiquée par le point rouge ?|Louga|Saint-Louis|Linguère|Thiès|@ville:Louga
+2|~Qu'est-ce que le « mbuum » que l'on prépare au Sénégal ?|Une sauce aux feuilles|Un poisson séché|Une bouillie de mil|Un ragoût de viande
+2|En quelle année une grave crise a-t-elle opposé le Sénégal et la Mauritanie ?|1989|1979|1999|1966
+3|Quel est le titre de l'hymne national du Sénégal ?|Le Lion rouge;Lion rouge|Debout Sénégal|L'Africaine|Terre de Téranga
+3|Dans quelle ville Macky Sall est-il né ?|Fatick|Kaolack|Louga|Thiès
+3|Dans quelle ville Abdou Diouf est-il né ?|Louga|Diourbel|Saint-Louis|Fatick
+3|Qui fut le premier Africain élu à l'Académie française ?|Léopold Sédar Senghor;Senghor|Aimé Césaire|Birago Diop|Cheikh Anta Diop
+3|~Quel livre de lecture scolaire Senghor a-t-il écrit avec Abdoulaye Sadji ?|La Belle Histoire de Leuk-le-Lièvre|Les Contes d'Amadou Koumba|Mamadou et Bineta|Le Pagne noir
+3|Quel percussionniste célèbre a donné son nom au Grand Théâtre national de Dakar ?|Doudou Ndiaye Rose;Doudou Ndiaye Coumba Rose;Ndiaye Rose|Youssou Ndour|Mbaye Dièye Faye|Omar Pène
+3|Quel musée, inauguré à Dakar en décembre 2018, est consacré aux cultures africaines ?|Le musée des Civilisations noires;Civilisations noires;MCN|Le musée Théodore-Monod|La Maison des esclaves|Le musée de la Femme
+3|Quelle cascade de la région de Kédougou attire de nombreux visiteurs ?|Dindéfelo;Dindefelo;cascade de Dindéfelo|Les chutes du Félou|Les chutes de Gouina|Les chutes de Kinkon
+3|Quel petit désert de dunes ocre se trouve entre Dakar et Saint-Louis ?|Le désert de Lompoul;Lompoul|Le Ferlo|Le désert de Bandia|Le Djolof
+3|Quelle réserve animalière près de Mbour accueille girafes, rhinocéros et antilopes ?|La réserve de Bandia;Bandia|Le parc du Djoudj|Le Niokolo-Koba|La lagune de la Somone
+3|Quel petit poisson, la sardinelle, est le plus pêché au Sénégal ?|Le yaboye;yaboye;yaboy|Le thiof|Le capitaine|Le kong
+3|Quel fruit à coque est une grande culture de la Casamance ?|La noix de cajou;cajou;anacarde;noix d'anacarde|La noix de coco|La noix de karité|La noix de kola
+3|Dans quelle ville se trouve la Compagnie sucrière sénégalaise ?|Richard-Toll;Richard Toll|Kaolack|Podor|Saint-Louis
+3|Contre quel pays le Sénégal a-t-il perdu la finale de la CAN 2002, aux tirs au but ?|Le Cameroun;Cameroun|Le Nigeria|L'Égypte|Le Mali
+3|Jusqu'à quel tour le Sénégal est-il allé à la Coupe du monde 2022 ?|Les huitièmes de finale;huitièmes de finale;huitièmes|Le premier tour|Les quarts de finale|Les demi-finales
+3|Quelle équipe a éliminé le Sénégal en huitièmes de finale du Mondial 2022 ?|L'Angleterre;Angleterre|La France|Les Pays-Bas|L'Équateur
+3|Quel réseau de bus en site propre a été mis en service à Dakar en 2024 ?|Le BRT;BRT;Sunu BRT|Le TER|Dakar Dem Dikk|Le tramway de Dakar
+3|Comment s'appelle la société publique de bus de Dakar ?|Dakar Dem Dikk;DDD;Dem Dikk|Sunu BRT|AFTU|Senbus
+3|Comment appelle-t-on les cars blancs de transport en commun, du nom de leur promoteur ?|Les Ndiaga Ndiaye;Ndiaga Ndiaye|Les cars rapides|Les Tata|Les Jakarta
+3|Comment appelle-t-on le spectacle de rue du « faux lion » ?|Le simb;simb;faux lion|Le kankourang|Le zangbeto|Le ndëpp
+3|Comment appelle-t-on la danse et les paroles de défi des lutteurs avant le combat ?|Le bàkk;bakk;bak|Le sabar|Le mbalax|Le ndawrabine
+3|Quel peuple de pêcheurs est originaire de la presqu'île du Cap-Vert ?|Les Lébous;Lébou;Lebou;Lébu|Les Diola|Les Peuls|Les Bassari
+3|Quel jour de la semaine se dit « Àjjuma » en wolof ?|Vendredi;le vendredi|Lundi|Mercredi|Dimanche
+3|Comment dit-on « deux » en wolof ?|Ñaar;naar;gnaar;niaar|Benn|Ñett|Juróom
+3|Que signifie le mot wolof « ndox » ?|L'eau;eau|Le feu|Le riz|La maison
+3|Que signifie le mot wolof « xaalis » ?|L'argent;argent|Le travail|Le marché|La famille
+3|Que répond-on traditionnellement à « Nanga def ? » en wolof ?|Maa ngi fi;mangi fi;maa ngi fi rekk|Jërëjëf|Waaw|Ba beneen yoon
+3|Quel encens sénégalais parfume les maisons et les boubous ?|Le thiouraye;thiouraye;churai;cuuraay|Le copal|La myrrhe|Le santal
+3|Quelle bouillie de mil se mange avec du lait caillé sucré ?|Le lakh;lakh;lax|Le thiéré|Le domoda|Le ngalakh
+3|Comment appelle-t-on le riz cassé utilisé pour le thiéboudienne ?|Le riz brisé;riz brisé;riz cassé|Le riz parfumé|Le riz complet|Le riz paddy
+3|Quelle ville, l'une des Quatre communes coloniales, se trouve à l'est de Dakar ?|Rufisque|Thiès|Mbour|Kaolack
+3|Lequel de ces départements n'appartient PAS à la région de Dakar ?|Mbour|Pikine|Guédiawaye|Rufisque
+3|Dans quelle région se trouve la ville de Mbour ?|Thiès;Thies|Dakar|Fatick|Kaolack
+3|Dans quel pays le fleuve Sénégal prend-il sa source ?|La Guinée;Guinée;Guinee|Le Mali|La Mauritanie|Le Sénégal
+3|~Quel est le fuseau horaire du Sénégal ?|GMT (temps universel)|GMT+1|GMT+2|GMT+3
+3|Quel quotidien sénégalais, fondé en 1970, est le journal du service public ?|Le Soleil;Soleil|Sud Quotidien|L'Observateur|Walf Quotidien
+3|Que signifie le sigle RTS ?|Radiodiffusion Télévision Sénégalaise;Radiodiffusion Television Senegalaise|Réseau des Télécoms du Sénégal|Radio Télé Saint-Louis|Régie des Transports du Sénégal
+3|Quel groupe de rap sénégalais compte Faada Freddy et Ndongo D ?|Daara J;Daara J Family|Positive Black Soul|Wa BMG 44|Pee Froiss
+3|Comment appelle-t-on la poésie chantée et déclamée par les femmes lors des fêtes ?|Le taasu;taasu;tassou|Le bàkk|Le xaxar|Le mbalax
+3|Quelle ville est indiquée par le point rouge ?|Tambacounda|Kédougou|Bakel|Kolda|@ville:Tambacounda
+3|Quelle ville est indiquée par le point rouge ?|Kolda|Sédhiou|Ziguinchor|Tambacounda|@ville:Kolda
+3|Quelle ville est indiquée par le point rouge ?|Fatick|Kaolack|Mbour|Diourbel|@ville:Fatick
+3|Comment appelle-t-on le riz croustillant attaché au fond de la marmite de thiéboudienne ?|Le xoon;xoon;khogne;konn|Le guedj|Le yet|Le soow
+4|Quel est le premier recueil de poèmes de Senghor, paru en 1945 ?|Chants d'ombre;chants d ombre|Hosties noires|Éthiopiques|Nocturnes
+4|Quel poème de Birago Diop affirme que « les morts ne sont pas morts » ?|Souffles|Femme noire|Joal|Le Prix
+4|Quel film d'Ousmane Sembène (2004) dénonce l'excision ?|Moolaadé;moolaade|Xala|Ceddo|Guelwaar
+4|~Quel roman a valu le prix Goncourt 2021 à Mohamed Mbougar Sarr ?|La plus secrète mémoire des hommes|Frère d'âme|Terre ceinte|De purs hommes
+4|Quel sculpteur sénégalais a exposé ses géants sur le pont des Arts, à Paris, en 1999 ?|Ousmane Sow;Sow|Ousmane Sembène|Soly Cissé|Iba Ndiaye
+4|Quel théâtre national de Dakar, ouvert en 1965, porte le nom d'un comédien ?|Le théâtre Daniel-Sorano;Daniel Sorano;Sorano|Le Grand Théâtre|Le théâtre Lamine-Guèye|Le théâtre de Verdure
+4|En quelle année l'île de Gorée a-t-elle été inscrite au patrimoine mondial de l'UNESCO ?|1978|1960|1985|2000
+4|Quels monuments de pierre, à Wanar et Sine Ngayène, sont classés au patrimoine mondial ?|Les cercles mégalithiques;cercles mégalithiques;mégalithes|Les stèles d'Aksoum|Les obélisques de Gorée|Les tours de Saint-Louis
+4|Quelle région du Sénégal oriental abrite les paysages culturels bassari, peul et bédik ?|Kédougou;Kedougou|Tambacounda|Kolda|Matam
+4|Comment appelle-t-on la bande côtière de maraîchage entre Dakar et Saint-Louis ?|Les Niayes;Niayes|Le Ferlo|Le Walo|Le Fouta
+4|Quel parc national, le plus petit du pays, se trouve au large de Dakar ?|Les îles de la Madeleine;îles de la Madeleine;Madeleine|L'île de Gorée|L'île de Ngor|Les îles du Saloum
+4|Quel mammifère marin herbivore vit dans le delta du Saloum et le fleuve Sénégal ?|Le lamantin;lamantin|Le dauphin|Le phoque moine|L'otarie
+4|Quelle grande tortue terrestre est protégée au village des tortues de Noflaye ?|La tortue sulcata;sulcata;tortue sillonnée|La tortue luth|La tortue verte|La tortue caouanne
+4|Avec quel pays le Sénégal partage-t-il le gisement de gaz Grand Tortue Ahmeyim ?|La Mauritanie;Mauritanie|Le Mali|La Gambie|La Guinée-Bissau
+4|Contre quelle maladie l'Institut Pasteur de Dakar produit-il un vaccin réputé dans le monde ?|La fièvre jaune;fièvre jaune;fievre jaune|Le paludisme|La rougeole|La poliomyélite
+4|Quel Sénégalais a présidé la Fédération internationale d'athlétisme de 1999 à 2015 ?|Lamine Diack;Diack|Kéba Mbaye|Fatma Samoura|Abdoulaye Seye
+4|Quelle Sénégalaise a été secrétaire générale de la FIFA de 2016 à 2023 ?|Fatma Samoura;Samoura|Aminata Touré|Amy Mbacké Thiam|Fatou Diome
+4|Quel président sénégalais a présidé l'Union africaine en 2022 ?|Macky Sall;Sall|Abdoulaye Wade|Abdou Diouf|Bassirou Diomaye Faye
+4|Quel centre de formation de Dakar a révélé Sadio Mané ?|Génération Foot;Generation Foot|Diambars|Aldo Gentina|Darou Salam
+4|Quel attaquant a marqué le but en or contre la Suède en huitièmes de finale du Mondial 2002 ?|Henri Camara;Camara|El Hadji Diouf|Papa Bouba Diop|Khalilou Fadiga
+4|~Comment le Sénégal a-t-il été éliminé au premier tour du Mondial 2018 ?|Au fair-play : il avait reçu plus de cartons que le Japon|À la différence de buts|Aux tirs au but|Par tirage au sort
+4|Quel lutteur est surnommé le « B52 de Mbour » ?|Bombardier|Balla Gaye 2|Modou Lô|Eumeu Sène
+4|Comment s'appelle l'autoroute à péage qui relie Thiès à Touba ?|Ila Touba;Ila-Touba|L'autoroute de l'Avenir|L'autoroute du Sine|L'autoroute du Baol
+4|Quel village artisanal de la corniche de Dakar est connu pour son marché aux poissons ?|Soumbédioune;Soumbedioune|Yoff|Hann|Ouakam
+4|Quelle grande mosquée a été inaugurée à Dakar en 2019 par la communauté mouride ?|Massalikoul Djinane;Massalikul Jinaan;Massalikoul Djinaane|La mosquée de la Divinité|La grande mosquée de Dakar|La mosquée omarienne
+4|Quelle célébration layène se tient chaque année à Yoff et à Cambérène ?|L'Appel;appel;appel de Seydina Limamou Laye|Le Magal|Le Gamou|La Tamkharit
+4|~Que signifie le proverbe wolof « Nit nitay garabam » ?|L'homme est le remède de l'homme|Le temps guérit tout|Chaque arbre a ses racines|La patience mène loin
+4|Comment appelle-t-on les associations religieuses de disciples, très présentes en ville ?|Les dahiras;dahira|Les daaras|Les kurels|Les tontines
+4|Comment appelle-t-on les ceintures de perles que portent les femmes autour de la taille ?|Les bine-bine;bine bine;bin bin;binbin|Les gris-gris|Les cauris|Les jaraaf
+4|Comment dit-on « lait caillé » en wolof ?|Soow;sow|Lakh|Thiakry|Mbuum
+4|Quel coquillage fermenté, au goût puissant, parfume le thiéboudienne ?|Le yet;yet;yeet|Le guedj|Le nététou|Le soumbala
+4|Quel condiment est fait de graines de néré fermentées ?|Le nététou;nététou;netetou;soumbala|Le yet|Le guedj|Le cube de bouillon
+4|Qui Senghor a-t-il nommé Premier ministre en 1970 ?|Abdou Diouf;Diouf|Mamadou Dia|Habib Thiam|Moustapha Niasse
+4|Quel mouvement réclame l'indépendance de la Casamance depuis 1982 ?|Le MFDC;MFDC;Mouvement des forces démocratiques de Casamance|Le PAIGC|Le M23|Le Front Polisario
+4|En quelle année la Constitution actuelle du Sénégal a-t-elle été adoptée par référendum ?|2001|1963|1960|1991
+4|Quelle formation politique a remporté les élections législatives anticipées de novembre 2024 ?|Pastef;PASTEF;Les Patriotes|L'APR|Le PDS|Takku Wallu
+4|Quel département de la région de Dakar a été créé en 2021 ?|Keur Massar|Guédiawaye|Pikine|Rufisque
+4|Dans quelle région se trouve Richard-Toll ?|Saint-Louis;Saint Louis|Louga|Matam|Dakar
+4|Quelle région correspond à la Haute-Casamance ?|Kolda|Ziguinchor|Sédhiou|Kédougou
+4|Quel fleuve traverse le parc national du Niokolo-Koba ?|La Gambie;Gambie;fleuve Gambie|Le Sénégal|La Casamance|La Falémé
+4|Quel barrage sur le Bafing, au Mali, fournit de l'électricité au Sénégal via l'OMVS ?|Manantali|Diama|Kandadji|Akosombo
+4|Quel institut de recherche de Dakar, fondé en 1936, porte aujourd'hui le nom de Cheikh Anta Diop ?|L'IFAN;IFAN;Institut fondamental d'Afrique noire|L'ISRA|L'IRD|L'ORSTOM
+4|Quelle est la plus haute distinction honorifique du Sénégal ?|L'ordre national du Lion;ordre du Lion;ordre national du Lion|L'ordre du Mérite|La Légion d'honneur|L'ordre du Baobab
+4|À quelle date du calendrier musulman se tient le Grand Magal de Touba ?|Le 18 Safar;18 Safar|Le 12 Rabi al-Awwal|Le 10 Muharram|Le 27 Ramadan
+4|Quelle mère de Cheikh Ahmadou Bamba est vénérée à Porokhane ?|Mame Diarra Bousso;Mame Diarra|Sokhna Mariama Niass|Aline Sitoé Diatta|Ndatté Yalla
+4|Quel chanteur sénégalais harmoniciste est surnommé le « Bob Dylan africain » ?|Ismaël Lô;Ismael Lo|Youssou Ndour|Baaba Maal|Cheikh Lô
+4|Quel quartier de pêcheurs de Saint-Louis se trouve sur la Langue de Barbarie ?|Guet Ndar;Guet-Ndar|Sor|Pikine|Ndiolofène
+4|~Où enterrait-on autrefois les griots dans le pays sérère ?|Dans le creux d'un baobab|Dans la mer|Sous un fromager|Dans un puits
+4|Quel port de la Petite-Côte est le premier port de pêche artisanale du pays ?|Joal;Joal-Fadiouth|Saly|Popenguine|Toubab Dialaw
+4|Quelle ville est indiquée par le point rouge ?|Matam|Podor|Bakel|Linguère|@ville:Matam
+4|Quelle ville est indiquée par le point rouge ?|Kédougou;Kedougou|Tambacounda|Bakel|Kolda|@ville:Kédougou
+4|Quelle ville est indiquée par le point rouge ?|Kaffrine|Kaolack|Diourbel|Fatick|@ville:Kaffrine
+5|Quel film de Sembène raconte l'impuissance d'un homme d'affaires le soir de son mariage ?|Xala|Moolaadé|Le Mandat|Borom Sarret
+5|Quelle Sénégalaise est considérée comme la première cinéaste d'Afrique subsaharienne à réaliser un long métrage ?|Safi Faye;Faye|Mati Diop|Khady Sylla|Angèle Diabang
+5|Quel réalisateur a remporté deux Étalons d'or au Fespaco, avec « Tey » et « Félicité » ?|Alain Gomis;Gomis|Moussa Touré|Ousmane Sembène|Djibril Diop Mambéty
+5|Quel musée de Dakar, rattaché à l'IFAN, porte le nom d'un naturaliste français ?|Le musée Théodore-Monod;Théodore Monod;Monod|Le musée Faidherbe|Le musée Senghor|Le musée Dapper
+5|Quel conservateur a longtemps fait visiter la Maison des esclaves de Gorée ?|Boubacar Joseph Ndiaye;Joseph Ndiaye|Cheikh Anta Diop|Amadou Hampâté Bâ|Abdoulaye Sadji
+5|Combien de sites sénégalais étaient inscrits au patrimoine mondial de l'UNESCO en 2024 ?|7;sept|3|5|9
+5|Quel biologiste sénégalais a participé à la découverte du VIH-2 en 1985 ?|Souleymane Mboup;Mboup|Cheikh Anta Diop|Abdoulaye Bathily|Lamine Diack
+5|Quel juriste sénégalais fut vice-président de la Cour internationale de justice et du CIO ?|Kéba Mbaye;Keba Mbaye|Lamine Diack|Doudou Thiam|Abdoulaye Bathily
+5|Quel joueur sénégalais a été pivot des Minnesota Timberwolves en NBA ?|Gorgui Dieng;Gorgui Sy Dieng|Tacko Fall|DeSagana Diop|Mamadou Ndiaye
+5|~Quel génie protecteur est associé au fleuve, à Saint-Louis ?|Mame Coumba Bang|Leuk-Daour Mbengue|Mame Coumba Lambaye|Coumba Castel
+5|Comment appelle-t-on les devins sérères qui prédisent l'hivernage lors du Xooy ?|Les saltigués;saltigué;saltigui;saltigue|Les griots|Les marabouts|Les kankourangs
+5|Comment s'appelle le plus haut minaret de la Grande Mosquée de Touba ?|Lamp Fall;Lamp-Fall|Mame Diarra|Serigne Fallou|Khadimou Rassoul
+5|Dans quelle localité se tient chaque année la retraite spirituelle du Daaka ?|Médina Gounass;Medina Gounass;Gounass|Ndiassane|Tivaouane|Médina Baye
+5|Quel archevêque de Dakar a été créé cardinal en 1976 ?|Hyacinthe Thiandoum;Thiandoum|Théodore Adrien Sarr|Benjamin Ndiaye|Marcel Lefebvre
+5|Qui fut le fondateur légendaire de l'empire du Djolof ?|Ndiadiane Ndiaye;Njaajaan Njaay;Ndiadiane|Lat Dior|Alboury Ndiaye|Soundiata Keïta
+5|Quel titre portait le souverain du Sine ?|Le Bour;Bour;Bour Sine;Maad a Sinig|Le Damel|Le Brak|Le Teigne
+5|Quel était le titre du souverain du Baol ?|Le Teigne;Teigne;Teeñ|Le Damel|Le Brak|Le Bour
+5|Quel conquérant toucouleur du XIXe siècle est né à Halwar, dans le Fouta-Toro ?|El Hadj Omar Tall;El Hadji Omar;Omar Tall;Oumar Tall|Samory Touré|Maba Diakhou Bâ|Lat Dior
+5|Quel marabout du Rip a combattu les Français avant de mourir à la bataille de Somb en 1867 ?|Maba Diakhou Bâ;Maba Diakhou Ba;Maba|El Hadj Omar Tall|Lat Dior|Mamadou Lamine Dramé
+5|Quel jour de 1960 le Sénégal a-t-il proclamé son indépendance en quittant la Fédération du Mali ?|Le 20 août;20 août;20 aout|Le 4 avril|Le 1er décembre|Le 28 septembre
+5|En quelle année Dakar a-t-il remplacé Saint-Louis comme capitale du Sénégal ?|1958|1902|1960|1946
+5|Quelle loi de 1946 a accordé la citoyenneté française aux habitants des colonies ?|La loi Lamine Guèye;Lamine Guèye;loi Lamine Gueye|La loi Diagne|La loi-cadre Defferre|Le Code de l'indigénat
+5|Qui a succédé à Blaise Diagne comme député du Sénégal en 1934 ?|Galandou Diouf;Galandou|Lamine Guèye|Léopold Sédar Senghor|Amadou Duguay-Clédor
+5|Quel parti, créé par Senghor en 1958, est devenu le Parti socialiste en 1976 ?|L'Union progressiste sénégalaise;UPS;Union progressiste sénégalaise|Le Rassemblement national démocratique|Le PDS|Le Parti africain de l'indépendance
+5|Quelle région a été créée en 2008 à partir de la région de Kaolack ?|Kaffrine|Fatick|Diourbel|Sédhiou
+5|Dans quel quartier de Dakar l'Assemblée nationale se trouve-t-elle, place Soweto ?|Le Plateau;Plateau|La Médina|Fann|Grand-Dakar
+5|Quel premier khalife des mourides a succédé à Cheikh Ahmadou Bamba en 1927 ?|Serigne Mouhamadou Moustapha Mbacké;Serigne Moustapha;Moustapha Mbacké|Serigne Fallou Mbacké|Serigne Abdoul Ahad Mbacké|Cheikh Ibra Fall
+5|Quel guide religieux a fondé Ndiassane, haut lieu de la Qadiriyya ?|Cheikh Bou Kounta;Bou Kounta|El Hadji Malick Sy|Cheikh Ibrahima Niass|Seydina Limamou Laye
+5|Quelle école normale fédérale a formé une grande partie de l'élite de l'AOF ?|L'école William-Ponty;William Ponty;école normale William-Ponty|Le lycée Faidherbe|Le lycée Van Vollenhoven|L'école des otages
+5|Quel chanteur a fondé le groupe Raam Daan ?|Thione Seck;Thione Ballago Seck|Wally Seck|Omar Pène|Ismaël Lô
+5|Quel essai de Felwine Sarr, paru en 2016, appelle l'Afrique à inventer son propre avenir ?|Afrotopia|L'Aventure ambiguë|Nations nègres et culture|Le Ventre de l'Atlantique
+5|Quel poète sénégalais, mort en 1960, a écrit « Coups de pilon » ?|David Diop;David Mandessi Diop|Birago Diop|Lamine Diakhaté|Malick Fall
+5|Quel est le deuxième roman de Mariama Bâ, paru après sa mort en 1981 ?|Un chant écarlate;chant écarlate|Une si longue lettre|La Grève des bàttu|Le Revenant
+5|~Quel ouvrage de Senghor, publié en 1948, contient la préface « Orphée noir » de Sartre ?|L'Anthologie de la nouvelle poésie nègre et malgache|Chants d'ombre|Hosties noires|Éthiopiques
+5|Quelle ville est indiquée par le point rouge ?|Sédhiou;Sedhiou|Kolda|Ziguinchor|Bignona|@ville:Sédhiou
+5|~Quels peuples du Sénégal oriental vivent dans les villages perchés d'Iwol et d'Ethiolo ?|Les Bédik et les Bassari|Les Lébous et les Sérères|Les Diola et les Mandingues|Les Wolofs et les Maures
+5|Quel affluent du fleuve Gambie traverse le parc du Niokolo-Koba et lui donne son nom ?|Le Niokolo;Niokolo|La Koulountou|La Falémé|Le Sandougou
+5|Quelle commune de la région de Thiès est le siège du khalife général des tidjanes ?|Tivaouane|Ndiassane|Pire|Thiénaba
+1|Comment s'appelle le grand marché du centre de Dakar, célèbre pour ses tissus et ses vendeurs ambulants ?|Sandaga;marché Sandaga|Kermel|Tilène|Colobane
+1|Quel café épicé, vendu partout dans la rue, porte le nom d'une ville sainte ?|Le café Touba;café Touba|Le café Tivaouane|Le café Ndiassane|Le café Médina
+1|Quelle île, accessible en quelques minutes de pirogue, fait face à la plage de Ngor ?|L'île de Ngor;île de Ngor;Ngor|L'île de Gorée|Les îles de la Madeleine|L'île à Morphil
+1|Comment appelle-t-on le foulard que les femmes nouent sur la tête ?|Le mousor;mousor;musoor;moussor|Le boubou|Le pagne|Le bazin
+1|Comment appelle-t-on l'élève d'une école coranique, souvent confié à un marabout ?|Le talibé;talibé;talibe|Le dahira|Le griot|Le serigne
+1|Que signifie le mot wolof « yaay » ?|La mère;mère;maman|Le père|La sœur|La grand-mère
+1|Quelle est la plus petite région du Sénégal par la superficie ?|Dakar|Thiès|Diourbel|Ziguinchor
+2|Comment dit-on « je t'aime » en wolof ?|Dama la bëgg;dama la begg;sopp naa la|Jërëjëf|Maa ngi fi|Ba beneen yoon
+2|Comment dit-on « un » en wolof ?|Benn;ben|Ñaar|Ñett|Juróom
+2|Que signifie le mot wolof « baay » ?|Le père;père;papa|La mère|Le frère|L'oncle
+2|Quelle autoroute à péage relie Dakar à Diamniadio et à l'aéroport de Diass ?|L'autoroute de l'Avenir;autoroute de l'Avenir|Ila Touba|L'autoroute du Nord|L'autoroute du Fleuve
+2|Quel grand lac du nord du Sénégal alimente Dakar en eau douce ?|Le lac de Guiers;lac de Guiers;Guiers|Le lac Rose|Le lac Tanma|Le lac Mbeubeuss
+2|Sur quel fleuve, qui donne son nom à un delta classé, la ville de Kaolack est-elle bâtie ?|Le Saloum;Saloum|La Casamance|Le Sine|La Gambie
+2|Quel lutteur est surnommé le « Lion de Guédiawaye » ?|Balla Gaye 2;Balla Gaye|Modou Lô|Eumeu Sène|Bombardier
+2|Quelle grande barrière d'arbres panafricaine doit traverser le nord du Sénégal ?|La Grande Muraille verte;Grande Muraille verte;muraille verte|La ceinture du Sahel|La forêt du Ferlo|Le rideau de filaos
+3|Quelle est la plus grande région du Sénégal par la superficie ?|Tambacounda|Matam|Kédougou|Louga
+3|Comment dit-on « trois » en wolof ?|Ñett;nett;gnett;niett|Ñaar|Ñeent|Juróom
+3|Comment dit-on « manger » en wolof ?|Lekk;lek|Naan|Nelaw|Dem
+3|Que signifie le mot wolof « xale » ?|L'enfant;enfant|Le vieillard|La femme|Le maître
+3|Que signifie le mot wolof « jigéen » ?|La femme;femme;fille|L'homme|L'enfant|La mère
+3|Comment appelle-t-on le pain artisanal cuit au feu de bois, vendu dans les quartiers ?|Le tapalapa;tapalapa|Le fondé|Le lakh|Le ngalakh
+3|Quelle ville sainte de la confrérie niassène se trouve près de Kaolack ?|Médina Baye;Medina Baye|Ndiassane|Médina Gounass|Tivaouane
+3|Dans quel camp des tirailleurs rapatriés ont-ils été massacrés le 1er décembre 1944 ?|Thiaroye;camp de Thiaroye|Ouakam|Bel-Air|Rufisque
+4|Que signifie le proverbe wolof « Ndank ndank mooy jàpp golo ci ñaay » ?|Doucement, on attrape le singe dans la forêt;doucement on attrape le singe|Le singe ne voit pas sa queue|Qui court vite tombe vite|La forêt cache le singe
+4|Comment dit-on « bonne nuit » en wolof ?|Fanaanal ak jàmm;fanaanal ak jamm;fanaanal|Dalal ak jàmm|Ba beneen yoon|Jàmm rekk
+4|Que signifie le mot wolof « dëgg » ?|La vérité;vérité|Le mensonge|La force|La patience
+4|Comment dit-on « pagne » en wolof ?|Sër;ser;seur|Mousor|Mbubb|Dàll
+4|Comment appelle-t-on les poèmes religieux écrits par Cheikh Ahmadou Bamba ?|Les khassaïdes;khassaïdes;khassaides;xasida;qasida|Les wirds|Les hadiths|Les zikrs
+4|Quelles femmes du Waalo ont préféré mourir dans les flammes plutôt que d'être capturées, en 1820 ?|Les femmes de Nder;femmes de Nder;Nder|Les femmes de Gorée|Les signares|Les linguères du Cayor
+4|Quel candidat a terminé deuxième de l'élection présidentielle de mars 2024 ?|Amadou Ba|Idrissa Seck|Khalifa Sall|Aliou Mamadou Dia
+4|Quel bateau assure depuis 2008 la liaison Dakar–Ziguinchor, après le naufrage du Joola ?|L'Aline Sitoé Diatta;Aline Sitoé Diatta;Aline Sitoe Diatta|Le Joola 2|Le Bou El Mogdad|L'Aguène
+4|Quelle case traditionnelle de Basse-Casamance recueille l'eau de pluie au centre du toit ?|La case à impluvium;case à impluvium;impluvium|La case à étage|La case obus|Le tata
+4|Quelle chaîne de télévision privée appartient au groupe de Youssou Ndour ?|La TFM;TFM;Télé Futurs Médias|La RTS|La 2STV|Walf TV
+4|Quel groupe de presse a été fondé par Sidy Lamine Niasse ?|Walfadjri;Walf|Le Soleil|Sud Communication|Futurs Médias
+5|Quelle réserve naturelle, près de Saly, protège une lagune riche en oiseaux et en mangroves ?|La lagune de la Somone;Somone;réserve de la Somone|Le Djoudj|La Langue de Barbarie|Le lac Rose
+5|Dans quel village, près de Mbour, est né le président Bassirou Diomaye Faye ?|Ndiaganiao|Fatick|Joal|Sindia
+5|Quel laboratoire Cheikh Anta Diop a-t-il créé à l'IFAN en 1966 ?|Un laboratoire de datation au carbone 14;carbone 14;radiocarbone;laboratoire de radiocarbone|Un laboratoire de génétique|Un observatoire astronomique|Un laboratoire de linguistique
+5|Quel journal satirique sénégalais a été fondé en 1987 ?|Le Cafard libéré;Cafard libéré;Cafard libere|Le Canard enchaîné|Le Politicien|Sopi
+5|Quelle était la capitale du royaume du Saloum ?|Kahone|Diakhao|Mboul|Yang-Yang
+5|Quelle était la capitale du royaume du Sine ?|Diakhao|Kahone|Mboul|Lambaye
+5|Quel royaume mandingue, tombé en 1867 à Kansala, dominait la Haute-Casamance et la Guinée-Bissau ?|Le Kaabu;Kaabu;Gabou;Gabu|Le Djolof|Le Fouta-Toro|Le Boundou
+5|Quel village de Casamance est connu pour ses cases à étage en banco ?|Mlomp|Oussouye|Bignona|Cap Skirring

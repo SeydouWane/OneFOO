@@ -529,7 +529,7 @@
       h(
         'section',
         { class: 'qz-sec' },
-        h('div', { class: 'qz-sec-head' }, h('h2', { text: 'Quiz prêts à jouer' }), h('span', { text: '2 000 questions du Génie en herbe' })),
+        h('div', { class: 'qz-sec-head' }, h('h2', { text: 'Quiz prêts à jouer' }), h('span', { text: '4 000 questions du Génie en herbe' })),
         lib
       ),
       howTo()

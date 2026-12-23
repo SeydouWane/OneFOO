@@ -119,3 +119,113 @@
 5|Quel pays a remporté la Coupe d'Afrique des nations de football 2019 ?|L'Algérie;Algerie|Le Sénégal|Le Nigeria|La Tunisie
 5|En quelle année l'Égypte a-t-elle remporté la toute première CAN ?|1957|1959|1962|1970
 5|Quel joueur sénégalais a été élu meilleur joueur de la CAN 2021 ?|Sadio Mané;Mané;Sadio Mane|Édouard Mendy|Kalidou Koulibaly|Idrissa Gana Gueye
+
+# ---------------------------------------------------------------- ajouts (décembre 2026)
+1|Quel sport de combat se pratique sur un ring avec des gants ?|La boxe;boxe|Le judo|L'escrime|La lutte
+1|Quel sport se joue sur la glace avec une crosse et un palet ?|Le hockey sur glace;hockey sur glace;hockey|Le curling|Le patinage|Le bandy
+1|Dans quel sport fait-on des smashs par-dessus un filet avec un ballon, à la main ?|Le volley-ball;volley-ball;volley|Le handball|Le basket-ball|Le water-polo
+1|Quel sport de lutte japonais oppose des lutteurs très lourds sur un cercle de terre ?|Le sumo;sumo|Le judo|Le karaté|L'aïkido
+1|Quelle couleur de maillot porte le premier du classement général du Tour de France ?|Jaune;le maillot jaune;maillot jaune|Vert|Blanc|Rose
+1|Comment appelle-t-on les Jeux réservés aux athlètes en situation de handicap ?|Les Jeux paralympiques;Jeux paralympiques;paralympiques|Les Jeux du Commonwealth|Les Jeux universitaires|Les Jeux de la Francophonie
+1|Quel attaquant brésilien, passé par Barcelone et le PSG, porte souvent le n° 10 de la Seleção ?|Neymar;Neymar Jr|Ronaldinho|Vinícius Júnior|Kaká
+1|Quel sport de glisse se pratique debout sur une planche, sur les vagues ?|Le surf;surf|Le ski nautique|L'aviron|Le kayak
+1|Quel jeu consiste à lancer des boules métalliques au plus près du cochonnet ?|La pétanque;pétanque;petanque;boules|Le bowling|Le croquet|Le curling
+1|Quel club de football espagnol joue au Camp Nou ?|Le FC Barcelone;Barcelone;Barça;FC Barcelona|Le Real Madrid|L'Atlético de Madrid|Le FC Séville
+1|Quel boxeur américain était surnommé « Iron Mike » ?|Mike Tyson;Tyson|Mohamed Ali|George Foreman|Evander Holyfield
+1|Quelle épreuve d'athlétisme consiste à franchir une barre à l'aide d'une longue perche ?|Le saut à la perche;saut à la perche;perche|Le saut en hauteur|Le saut en longueur|Le triple saut
+1|Quel sport se joue sur une table avec des raquettes et une petite balle blanche ?|Le tennis de table;tennis de table;ping-pong|Le badminton|Le squash|Le padel
+1|Combien de minutes dure une mi-temps de football ?|45;quarante-cinq|30|40|60
+1|Quel sport se joue avec un ballon ovale et des casques aux États-Unis ?|Le football américain;football américain|Le rugby à XV|Le baseball|Le hockey
+1|Quel sport consiste à tirer des flèches sur une cible ?|Le tir à l'arc;tir à l'arc;tir a l'arc|Le tir à la carabine|Le javelot|Les fléchettes
+1|Quelle est la plus courte course de sprint aux Jeux olympiques ?|Le 100 m;100 m;100 mètres;100|Le 60 m|Le 200 m|Le 50 m
+1|Quel art martial brésilien mêle danse, musique et combat ?|La capoeira;capoeira|Le jiu-jitsu|Le kung-fu|La savate
+1|Quel sport d'hiver consiste à faire glisser des pierres de granit vers une cible sur la glace ?|Le curling;curling|Le biathlon|Le bobsleigh|Le hockey
+1|Quel judoka français a remporté l'or olympique en individuel en 2012, 2016 et 2024 ?|Teddy Riner;Riner|David Douillet|Clarisse Agbégnénou|Djamel Bouras
+2|Comment appelle-t-on le disque de caoutchouc que l'on frappe au hockey sur glace ?|Le palet;palet;puck|La rondelle de feutre|Le volant|La boule
+2|Quelle joueuse américaine a remporté 23 titres du Grand Chelem en simple ?|Serena Williams;Serena|Venus Williams|Steffi Graf|Martina Navrátilová
+2|Quel golfeur américain a remporté 15 tournois majeurs ?|Tiger Woods;Woods|Jack Nicklaus|Phil Mickelson|Rory McIlroy
+2|Quel sport d'hiver combine ski de fond et tir à la carabine ?|Le biathlon;biathlon|Le combiné nordique|Le pentathlon|Le skicross
+2|Quel club anglais est surnommé les « Red Devils » ?|Manchester United;Man United;Manchester Utd|Liverpool|Arsenal|Manchester City
+2|Quel club italien joue en maillot rayé noir et blanc à Turin ?|La Juventus;Juventus;Juve|L'AC Milan|L'Inter Milan|Le Torino
+2|Quel club allemand de Munich domine la Bundesliga ?|Le Bayern Munich;Bayern;Bayern Munich|Le Borussia Dortmund|Le Bayer Leverkusen|Le Schalke 04
+2|Quelle course automobile d'endurance se dispute chaque année dans la Sarthe ?|Les 24 Heures du Mans;24 Heures du Mans;24 heures du Mans|Le rallye Dakar|Le Grand Prix de France|Le rallye Monte-Carlo
+2|Quel Grand Prix de Formule 1 se court dans les rues d'une principauté ?|Le Grand Prix de Monaco;Monaco;Grand Prix de Monaco|Le Grand Prix de Belgique|Le Grand Prix de Singapour|Le Grand Prix d'Italie
+2|Quel pilote néerlandais a été champion du monde de F1 de 2021 à 2024 ?|Max Verstappen;Verstappen|Lewis Hamilton|Charles Leclerc|Lando Norris
+2|Quel jeune Espagnol a remporté Wimbledon en 2023 et en 2024 ?|Carlos Alcaraz;Alcaraz|Rafael Nadal|Jannik Sinner|Novak Djokovic
+2|Quel tournoi du Grand Chelem se joue chaque janvier à Melbourne ?|L'Open d'Australie;Open d'Australie;Australian Open|Roland-Garros|L'US Open|Wimbledon
+2|Quelle gymnaste américaine est la plus titrée de l'histoire de son sport ?|Simone Biles;Biles|Nadia Comăneci|Gabby Douglas|Sunisa Lee
+2|Quel basketteur français a été choisi en n° 1 de la draft NBA en 2023 ?|Victor Wembanyama;Wembanyama;Wemby|Tony Parker|Rudy Gobert|Evan Fournier
+2|Dans quelle équipe NBA Kobe Bryant a-t-il joué toute sa carrière ?|Les Los Angeles Lakers;Lakers;Los Angeles Lakers|Les Chicago Bulls|Les Boston Celtics|Les Miami Heat
+2|Comment appelle-t-on trois buts marqués par le même joueur dans un match ?|Un coup du chapeau;coup du chapeau;triplé;hat-trick|Un doublé|Un grand chelem|Un carton plein
+2|Quel attaquant norvégien de Manchester City est connu pour ses records de buts ?|Erling Haaland;Haaland|Martin Ødegaard|Alexander Sørloth|Ole Gunnar Solskjær
+2|Quel attaquant français a remporté le Ballon d'or en 2022 ?|Karim Benzema;Benzema|Kylian Mbappé|Antoine Griezmann|Olivier Giroud
+2|~Quels pays organisent ensemble la Coupe du monde de football 2026 ?|Les États-Unis, le Canada et le Mexique|Les États-Unis et le Canada|L'Espagne, le Portugal et le Maroc|Le Mexique et la Colombie
+2|Quelle ville a accueilli les Jeux olympiques d'été de 2008 ?|Pékin;Beijing|Tokyo|Séoul|Shanghai
+2|Quelle ville a accueilli les Jeux olympiques d'été de 2016 ?|Rio de Janeiro;Rio|São Paulo|Buenos Aires|Londres
+2|Comment s'appelle la finale du championnat de football américain ?|Le Super Bowl;Super Bowl|Le World Series|Le Final Four|Le Pro Bowl
+2|Quel sport se pratique avec une planche munie d'une voile ?|La planche à voile;planche à voile;windsurf|Le kitesurf|Le surf|Le paddle
+2|Quelle épreuve d'athlétisme masculine regroupe dix disciplines ?|Le décathlon;décathlon;decathlon|L'heptathlon|Le pentathlon|Le triathlon
+2|Combien de pays disputent le Tournoi des Six Nations de rugby ?|6;six|5|7|8
+2|Dans quel stade la France a-t-elle remporté la finale de la Coupe du monde 1998 ?|Le Stade de France;Stade de France|Le Parc des Princes|Le Vélodrome|Le stade de Gerland
+2|Quel sélectionneur a mené la France au titre mondial en 2018 ?|Didier Deschamps;Deschamps|Aimé Jacquet|Laurent Blanc|Zinédine Zidane
+2|Quelle épreuve d'équitation consiste à franchir une série d'obstacles ?|Le saut d'obstacles;saut d'obstacles;CSO|Le dressage|Le polo|L'endurance
+3|Dans quelle ville se trouve le célèbre stade Maracanã ?|Rio de Janeiro;Rio|São Paulo|Brasília|Buenos Aires
+3|Quel pilote brésilien de F1, triple champion du monde, est mort en 1994 à Imola ?|Ayrton Senna;Senna|Nelson Piquet|Rubens Barrichello|Emerson Fittipaldi
+3|Quel cycliste slovène a remporté le Tour de France en 2020 et en 2024 ?|Tadej Pogačar;Pogacar;Pogačar|Primož Roglič|Jonas Vingegaard|Remco Evenepoel
+3|Quel tennisman italien a remporté l'Open d'Australie en 2024 ?|Jannik Sinner;Sinner|Matteo Berrettini|Lorenzo Musetti|Daniil Medvedev
+3|Quel perchiste suédois bat régulièrement le record du monde depuis 2020 ?|Armand Duplantis;Duplantis;Mondo Duplantis|Renaud Lavillenie|Sam Kendricks|Sergueï Bubka
+3|Quel basketteur grec est surnommé « The Greek Freak » ?|Giannis Antetokounmpo;Antetokounmpo;Giannis|Nikola Jokić|Luka Dončić|Kostas Antetokounmpo
+3|Quel meneur français a remporté quatre titres NBA avec les San Antonio Spurs ?|Tony Parker;Parker|Boris Diaw|Nicolas Batum|Rudy Gobert
+3|Quel pivot d'origine camerounaise a été élu meilleur joueur de la NBA en 2023 ?|Joel Embiid;Embiid|Pascal Siakam|Luc Mbah a Moute|Hakeem Olajuwon
+3|Quel sport collectif se joue à cheval avec un maillet ?|Le polo;polo|Le horse-ball|Le croquet|Le cricket
+3|~Que signifie le sigle VAR au football ?|L'assistance vidéo à l'arbitrage|Le vote des arbitres réunis|La vérification automatique des règles|Le vestiaire des arbitres
+3|À quelle distance du but se tire un penalty au football ?|11 mètres;11 m;11|9 mètres|16,5 mètres|5,5 mètres
+3|Quel milieu croate a remporté le Ballon d'or en 2018 ?|Luka Modrić;Modric;Luka Modric|Ivan Rakitić|Mario Mandžukić|Ivan Perišić
+3|Quel milieu espagnol de Manchester City a remporté le Ballon d'or en 2024 ?|Rodri;Rodrigo Hernández|Pedri|Gavi|Dani Olmo
+3|Quel pays a remporté l'Euro 2020, disputé en 2021 ?|L'Italie;Italie|L'Angleterre|L'Espagne|Le Portugal
+3|Quelle ville australienne accueillera les Jeux olympiques d'été de 2032 ?|Brisbane|Sydney|Melbourne|Perth
+3|~Quelles villes ont accueilli les Jeux olympiques d'hiver de 2026 ?|Milan et Cortina d'Ampezzo|Turin et Sestrières|Albertville et Courchevel|Innsbruck et Kitzbühel
+3|Quel quarterback américain a remporté sept Super Bowls ?|Tom Brady;Brady|Peyton Manning|Joe Montana|Patrick Mahomes
+3|Quel demi de mêlée français a été élu meilleur rugbyman du monde en 2021 ?|Antoine Dupont;Dupont|Romain Ntamack|Thomas Ramos|Grégory Alldritt
+3|Combien d'épreuves compte l'heptathlon ?|7;sept|5|8|10
+3|Quelle course cycliste par étapes attribue un maillot rose à son leader ?|Le Tour d'Italie;Tour d'Italie;Giro;Giro d'Italia|Le Tour d'Espagne|Le Tour de France|Le Tour de Suisse
+3|Quel maillot porte le meilleur grimpeur du Tour de France ?|Le maillot à pois;maillot à pois;blanc à pois rouges;à pois|Le maillot vert|Le maillot blanc|Le maillot jaune
+3|Quelle joueuse polonaise a remporté Roland-Garros en 2020, 2022, 2023 et 2024 ?|Iga Świątek;Swiatek;Iga Swiatek|Aryna Sabalenka|Coco Gauff|Ons Jabeur
+3|Quel Norvégien a été champion du monde d'échecs de 2013 à 2023 ?|Magnus Carlsen;Carlsen|Viswanathan Anand|Garry Kasparov|Fabiano Caruana
+3|Quel sport se joue sur un terrain appelé « diamant » ?|Le baseball;baseball|Le cricket|Le softball de plage|Le football américain
+3|~Quelles sont les trois armes de l'escrime olympique ?|Le fleuret, l'épée et le sabre|Le fleuret, la dague et le sabre|L'épée, la lance et le sabre|Le glaive, l'épée et le fleuret
+3|Quel pays a remporté la Coupe du monde féminine de football 2023 ?|L'Espagne;Espagne|L'Angleterre|Les États-Unis|La Suède
+4|Quel cycliste belge, surnommé « le Cannibale », a gagné cinq Tours de France ?|Eddy Merckx;Merckx|Bernard Hinault|Jacques Anquetil|Miguel Indurain
+4|Quel boxeur philippin a été champion du monde dans huit catégories de poids ?|Manny Pacquiao;Pacquiao|Floyd Mayweather|Oscar De La Hoya|Juan Manuel Márquez
+4|Quelle nageuse américaine domine les courses de 800 m et 1 500 m nage libre ?|Katie Ledecky;Ledecky|Missy Franklin|Summer McIntosh|Ariarne Titmus
+4|Quel gardien italien a été sélectionné pour cinq Coupes du monde ?|Gianluigi Buffon;Buffon|Dino Zoff|Walter Zenga|Gianluigi Donnarumma
+4|Quel sport d'hiver consiste à descendre une piste glacée sur une luge, à plat ventre et tête la première ?|Le skeleton;skeleton|Le bobsleigh|La luge|Le skicross
+4|Quelle skieuse américaine détient le record de victoires en Coupe du monde de ski alpin ?|Mikaela Shiffrin;Shiffrin|Lindsey Vonn|Lara Gut-Behrami|Petra Vlhová
+4|Quel ailier néo-zélandais géant a impressionné le monde à la Coupe du monde de rugby 1995 ?|Jonah Lomu;Lomu|Dan Carter|Richie McCaw|Sonny Bill Williams
+4|Quelle athlète kényane a été championne olympique du 1 500 m en 2016, 2021 et 2024 ?|Faith Kipyegon;Kipyegon|Vivian Cheruiyot|Hellen Obiri|Beatrice Chebet
+4|Quel sauteur cubain détient le record du monde du saut en hauteur, 2,45 m ?|Javier Sotomayor;Sotomayor|Mutaz Essa Barshim|Gianmarco Tamberi|Iván Pedroso
+4|Quelle course cycliste est surnommée « l'enfer du Nord » ?|Paris-Roubaix;Paris Roubaix|Milan-San Remo|Liège-Bastogne-Liège|Le Tour des Flandres
+4|Quelle joueuse japonaise a remporté l'US Open en 2018 et en 2020 ?|Naomi Osaka;Osaka|Ai Sugiyama|Kimiko Date|Kurumi Nara
+4|Quel jeune Indien est devenu champion du monde d'échecs en décembre 2024 ?|Gukesh Dommaraju;Gukesh;Dommaraju Gukesh|Viswanathan Anand|Praggnanandhaa|Arjun Erigaisi
+4|Quel nageur australien était surnommé « Thorpedo » ?|Ian Thorpe;Thorpe|Grant Hackett|Kieren Perkins|Cameron McEvoy
+4|Quelle Norvégienne a reçu en 2018 le premier Ballon d'or féminin ?|Ada Hegerberg;Hegerberg|Alexia Putellas|Megan Rapinoe|Marta
+4|Quelle footballeuse espagnole a remporté le Ballon d'or en 2021 et en 2022 ?|Alexia Putellas;Putellas|Aitana Bonmatí|Jennifer Hermoso|Ada Hegerberg
+4|Quel attaquant brésilien, surnommé « O Fenômeno », a été deux fois champion du monde ?|Ronaldo;Ronaldo Nazário;Ronaldo Nazario|Romário|Rivaldo|Ronaldinho
+4|Quel sport collectif de raquette se joue en double sur un court entouré de vitres ?|Le padel;padel|Le squash|Le badminton|Le pickleball
+4|Quel pays a remporté la Coupe du monde de basket-ball masculine en 2023 ?|L'Allemagne;Allemagne|La Serbie|Les États-Unis|Le Canada
+5|Quelle sprinteuse jamaïcaine, surnommée « Pocket Rocket », a été cinq fois championne du monde du 100 m ?|Shelly-Ann Fraser-Pryce;Fraser-Pryce|Elaine Thompson|Veronica Campbell-Brown|Merlene Ottey
+5|Quel Norvégien a été champion olympique du 400 m haies en 2021 avec un record du monde ?|Karsten Warholm;Warholm|Rai Benjamin|Abderrahman Samba|Kevin Young
+5|Quel Américain détient depuis 1991 le record du monde du saut en longueur ?|Mike Powell;Powell|Carl Lewis|Bob Beamon|Jesse Owens
+5|Quel Ukrainien a dominé le saut à la perche dans les années 1980 et 1990 ?|Sergueï Bubka;Bubka;Serhiy Bubka|Renaud Lavillenie|Jean Galfione|Maxim Tarasov
+5|Quel joueur a marqué le but de la victoire de l'Espagne en finale de la Coupe du monde 2010 ?|Andrés Iniesta;Iniesta|David Villa|Xavi|Fernando Torres
+5|Quel pays a remporté la Coupe du monde de football 1966, chez lui ?|L'Angleterre;Angleterre|L'Allemagne de l'Ouest|Le Brésil|L'Italie
+5|Quel joueur allemand détient le record de buts en Coupe du monde, avec 16 réalisations ?|Miroslav Klose;Klose|Gerd Müller|Thomas Müller|Jürgen Klinsmann
+5|Quelle joueuse allemande a réalisé le « Grand Chelem doré » en 1988 ?|Steffi Graf;Graf|Martina Navrátilová|Monica Seles|Gabriela Sabatini
+5|Quel pilote allemand a été champion du monde de F1 quatre fois de suite, de 2010 à 2013 ?|Sebastian Vettel;Vettel|Michael Schumacher|Nico Rosberg|Ralf Schumacher
+5|Quel Français a remporté cinq fois le Tour de France, le dernier en 1985 ?|Bernard Hinault;Hinault|Jacques Anquetil|Laurent Fignon|Louison Bobet
+5|Combien de joueurs composent une équipe de water-polo dans l'eau, gardien compris ?|7;sept|6|9|11
+5|Quel joueur de cricket indien est surnommé le « Petit Maître » ?|Sachin Tendulkar;Tendulkar|Virat Kohli|Kapil Dev|Sunil Gavaskar
+5|~Quel est le nom du trophée remis au vainqueur de la Coupe du monde de football depuis 1974 ?|Le trophée de la Coupe du monde de la FIFA;trophée de la FIFA;Coupe du monde de la FIFA|Le trophée Jules-Rimet|La coupe Henri-Delaunay|Le Ballon d'or
+5|Quel coureur marocain a été champion olympique du 5 000 m en 1984 ?|Saïd Aouita;Aouita;Said Aouita|Hicham El Guerrouj|Brahim Boutayeb|Khalid Skah
+5|Quelle Marocaine est devenue en 1984 la première championne olympique arabe et africaine ?|Nawal El Moutawakel;El Moutawakel|Hassiba Boulmerka|Nezha Bidouane|Maria Mutola
+5|Quel club de football égyptien est le plus titré de la Ligue des champions africaine ?|Al Ahly;Al-Ahly|Zamalek|Espérance de Tunis|TP Mazembe

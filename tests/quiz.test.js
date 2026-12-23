@@ -187,7 +187,7 @@ const QUIZ = {
 
     // ---------------------------------------------------------------- quiz prêt à jouer (Génie en herbe), l'animateur joue aussi
     const cfg = await get('?cfg=1');
-    assert.ok(cfg.lib.length >= 15 && cfg.lib.find((t) => t.id === 'ps').count === 413, 'bibliothèque');
+    assert.ok(cfg.lib.length >= 15 && cfg.lib.find((t) => t.id === 'ps').count === 807 && cfg.lib.find((t) => t.id === 'all').count === 4000, 'bibliothèque');
     assert.match(cfg.cache, /s-maxage=60/);
     const hb = await post(host, { action: 'host', bank: { theme: 'ps', level: 2, n: 5 }, kind: 'live', name: 'Ibou', opts: { hostPlays: true, auto: true } });
     assert.ok(hb.ok && hb.state.total === 5 && hb.state.count === 1, 'l’animateur est aussi joueur');

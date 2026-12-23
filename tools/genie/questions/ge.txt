@@ -129,3 +129,161 @@
 5|Quel pays est en surbrillance sur la carte ?|La Corée du Nord;Corée du Nord|La Corée du Sud|La Mongolie|Le Japon|@carte:monde:KP
 5|Quel pays est en surbrillance sur la carte ?|La Birmanie;Birmanie;Myanmar|La Thaïlande|Le Bangladesh|Le Laos|@carte:monde:MM
 5|Quel pays est en surbrillance sur la carte ?|Le Bangladesh;Bangladesh|Le Népal|La Birmanie|Le Sri Lanka|@carte:monde:BD
+
+# ---------------------------------------------------------------- ajouts (décembre 2026)
+1|Quelle est la capitale de la Grèce ?|Athènes;Athenes|Thessalonique|Sparte|Corinthe
+1|Quelle est la capitale du Mexique ?|Mexico|Guadalajara|Monterrey|Cancún
+1|Quel océan sépare l'Europe de l'Amérique ?|L'océan Atlantique;Atlantique|L'océan Pacifique|L'océan Indien|L'océan Arctique
+1|Quel pays d'Europe est célèbre pour ses tulipes et ses moulins à vent ?|Les Pays-Bas;Pays-Bas;Hollande|La Belgique|Le Danemark|La Suisse
+1|Quel pays réunit l'Angleterre, l'Écosse, le pays de Galles et l'Irlande du Nord ?|Le Royaume-Uni;Royaume-Uni|L'Irlande|L'Islande|Le Danemark
+1|Quel est le plus grand pays d'Amérique du Sud ?|Le Brésil;Brésil;Bresil|L'Argentine|Le Pérou|La Colombie
+1|Quelle chaîne de montagnes longe tout l'ouest de l'Amérique du Sud ?|La cordillère des Andes;Andes;cordillère des Andes|Les Rocheuses|L'Himalaya|Les Alpes
+1|Quelle forêt tropicale est la plus grande du monde ?|L'Amazonie;Amazonie;forêt amazonienne|La forêt du Congo|La forêt de Bornéo|La taïga
+1|Dans quelle province du Canada parle-t-on surtout français ?|Le Québec;Québec;Quebec|L'Ontario|La Colombie-Britannique|L'Alberta
+1|Quel pays est souvent surnommé « l'Hexagone » ?|La France;France|La Belgique|La Suisse|L'Espagne
+1|Quel pays est en surbrillance sur la carte ?|Les États-Unis;États-Unis;Etats-Unis;USA|Le Canada|Le Mexique|Cuba|@carte:monde:US
+1|Quel pays est en surbrillance sur la carte ?|La Russie;Russie|Le Kazakhstan|La Chine|La Mongolie|@carte:monde:RU
+1|Quel pays est en surbrillance sur la carte ?|La France;France|L'Espagne|L'Allemagne|L'Italie|@carte:monde:FR
+1|Quel pays est en surbrillance sur la carte ?|L'Italie;Italie|La Grèce|L'Espagne|La France|@carte:monde:IT
+1|À quel pays appartient ce drapeau ?|Les États-Unis;États-Unis;Etats-Unis;USA|Le Royaume-Uni|Le Liberia|L'Australie|@drapeau:US
+1|À quel pays appartient ce drapeau ?|Le Royaume-Uni;Royaume-Uni;Grande-Bretagne|L'Australie|Les États-Unis|La Nouvelle-Zélande|@drapeau:GB
+1|À quel pays appartient ce drapeau ?|L'Italie;Italie|L'Irlande|Le Mexique|La Hongrie|@drapeau:IT
+1|À quel pays appartient ce drapeau ?|L'Espagne;Espagne|Le Portugal|La Colombie|L'Allemagne|@drapeau:ES
+1|À quel pays appartient ce drapeau ?|La Chine;Chine|Le Viêt Nam|La Turquie|Le Kirghizistan|@drapeau:CN
+2|Quelle est la capitale de la Norvège ?|Oslo|Bergen|Stockholm|Copenhague
+2|Quelle est la capitale de la Suède ?|Stockholm|Göteborg|Oslo|Helsinki
+2|Quelle est la capitale des Pays-Bas ?|Amsterdam|Rotterdam|La Haye|Bruxelles
+2|Quelle est la capitale de l'Irlande ?|Dublin|Cork|Belfast|Galway
+2|Quelle est la capitale de l'Autriche ?|Vienne|Salzbourg|Innsbruck|Graz
+2|Quelle est la capitale de Cuba ?|La Havane;Havane|Santiago de Cuba|Varadero|Kingston
+2|Quelle est la capitale du Chili ?|Santiago|Valparaíso|Lima|Concepción
+2|Quelle est la capitale de la Thaïlande ?|Bangkok|Phuket|Chiang Mai|Hanoï
+2|Quel fleuve traverse Londres ?|La Tamise;Tamise|La Seine|Le Rhin|La Severn
+2|Quel est le plus long fleuve de France ?|La Loire;Loire|La Seine|Le Rhône|La Garonne
+2|Quel est le plus petit des océans ?|L'océan Arctique;Arctique|L'océan Indien|L'océan Atlantique|L'océan Austral
+2|Quel pays d'Europe du Nord est célèbre pour ses nombreux fjords ?|La Norvège;Norvège;Norvege|La Pologne|Les Pays-Bas|La Belgique
+2|Quel archipel du Pacifique est devenu en 1959 le 50e État des États-Unis ?|Hawaï;Hawaii|L'Alaska|Porto Rico|Guam
+2|Quel est le plus grand État des États-Unis par la superficie ?|L'Alaska;Alaska|Le Texas|La Californie|Le Montana
+2|Quelle est la plus grande île de la France métropolitaine ?|La Corse;Corse|Belle-Île|L'île d'Oléron|L'île de Ré
+2|Quelle chaîne de montagnes traverse l'ouest du Canada et des États-Unis ?|Les Rocheuses;Rocheuses;montagnes Rocheuses|Les Appalaches|Les Andes|L'Oural
+2|Quel immense récif corallien longe la côte nord-est de l'Australie ?|La Grande Barrière de corail;Grande Barrière;Grande Barrière de corail|Le récif de Ningaloo|L'atoll de Bikini|Le lagon de Nouvelle-Calédonie
+2|Quel volcan est le plus haut sommet du Japon ?|Le mont Fuji;Fuji;Fujiyama;Fuji-san|Le mont Aso|Le Sakurajima|L'Etna
+2|Quel canyon des États-Unis a été creusé par le fleuve Colorado ?|Le Grand Canyon;Grand Canyon|Le canyon d'Antelope|Le Bryce Canyon|La Vallée de la Mort
+2|Quelle ville est surnommée la « Ville éternelle » ?|Rome|Athènes|Jérusalem|Paris
+2|Quel pays d'Amérique du Sud porte le nom d'une ligne imaginaire de la Terre ?|L'Équateur;Equateur|Le Tropique|La Colombie|Le Paraguay
+2|Quel pays, très long et très étroit, longe la côte pacifique de l'Amérique du Sud ?|Le Chili;Chili|Le Pérou|L'Argentine|L'Uruguay
+2|Quelle est la plus grande ville d'Australie ?|Sydney|Melbourne|Canberra|Brisbane
+2|Quel pays est surnommé « l'Empire du Milieu » ?|La Chine;Chine|Le Japon|La Corée|L'Inde
+2|Quel pays est en surbrillance sur la carte ?|L'Espagne;Espagne|Le Portugal|La France|Le Maroc|@carte:monde:ES
+2|Quel pays est en surbrillance sur la carte ?|Le Royaume-Uni;Royaume-Uni;Grande-Bretagne|L'Irlande|L'Islande|La Norvège|@carte:monde:GB
+2|Quel pays est en surbrillance sur la carte ?|L'Allemagne;Allemagne|La Pologne|La France|L'Autriche|@carte:monde:DE
+2|Quel pays est en surbrillance sur la carte ?|L'Indonésie;Indonésie;Indonesie|Les Philippines|La Malaisie|La Papouasie-Nouvelle-Guinée|@carte:monde:ID
+2|Quel pays est en surbrillance sur la carte ?|La Turquie;Turquie|L'Iran|La Grèce|La Syrie|@carte:monde:TR
+2|Quelle grande île est en surbrillance sur la carte ?|Le Groenland;Groenland|L'Islande|Le Svalbard|L'île de Baffin|@carte:monde:GL
+2|À quel pays appartient ce drapeau ?|L'Inde;Inde|Le Niger|L'Irlande|Le Pakistan|@drapeau:IN
+2|À quel pays appartient ce drapeau ?|Le Mexique;Mexique|L'Italie|L'Irlande|Le Portugal|@drapeau:MX
+2|À quel pays appartient ce drapeau ?|L'Argentine;Argentine|L'Uruguay|Le Guatemala|Le Nicaragua|@drapeau:AR
+2|À quel pays appartient ce drapeau ?|La Russie;Russie|La Slovaquie|La Serbie|Les Pays-Bas|@drapeau:RU
+2|À quel pays appartient ce drapeau ?|L'Australie;Australie|La Nouvelle-Zélande|Le Royaume-Uni|Les Fidji|@drapeau:AU
+2|À quel pays appartient ce drapeau ?|La Belgique;Belgique|L'Allemagne|La Roumanie|Le Tchad|@drapeau:BE
+2|À quel pays appartient ce drapeau ?|L'Ukraine;Ukraine|La Suède|Le Kazakhstan|La Roumanie|@drapeau:UA
+3|Quelle est la capitale de l'Iran ?|Téhéran;Teheran|Ispahan|Bagdad|Chiraz
+3|Quelle est la capitale des Philippines ?|Manille;Manila|Cebu|Davao|Quezon City
+3|Quelle est la capitale de la Hongrie ?|Budapest|Debrecen|Bucarest|Vienne
+3|Quelle est la capitale de la Tchéquie ?|Prague|Brno|Bratislava|Varsovie
+3|Quelle est la capitale du Danemark ?|Copenhague|Aarhus|Oslo|Stockholm
+3|Quelle est la capitale de la Finlande ?|Helsinki|Tampere|Turku|Tallinn
+3|Quelle est la capitale d'Haïti ?|Port-au-Prince|Cap-Haïtien|Saint-Domingue|Gonaïves
+3|Quelle est la capitale de l'Écosse ?|Édimbourg;Edimbourg;Edinburgh|Glasgow|Aberdeen|Inverness
+3|Quel fleuve traverse Rome ?|Le Tibre;Tibre|L'Arno|Le Pô|L'Adige
+3|Quel fleuve traverse Lyon avec la Saône ?|Le Rhône;Rhône;Rhone|La Loire|La Garonne|La Durance
+3|Quel grand fleuve se jette dans le golfe du Mexique près de La Nouvelle-Orléans ?|Le Mississippi;Mississippi|Le Missouri|Le Rio Grande|L'Ohio
+3|Quel micro-État se trouve dans les Pyrénées, entre la France et l'Espagne ?|L'Andorre;Andorre|Monaco|Saint-Marin|Le Liechtenstein
+3|Quelle principauté de la Côte d'Azur est le deuxième plus petit État du monde ?|Monaco|Andorre|Saint-Marin|Malte
+3|Quelle mer sépare l'Italie des Balkans ?|La mer Adriatique;Adriatique|La mer Égée|La mer Tyrrhénienne|La mer Ionienne
+3|Quelle mer borde la Suède, la Finlande et les pays baltes ?|La mer Baltique;Baltique|La mer du Nord|La mer de Norvège|La mer Blanche
+3|Quelle est la plus grande ville du Canada ?|Toronto|Montréal|Vancouver|Ottawa
+3|Quelle est la ville la plus peuplée du Brésil ?|São Paulo;Sao Paulo|Rio de Janeiro|Brasília|Salvador
+3|Quel désert s'étend au sud de la Mongolie et au nord de la Chine ?|Le désert de Gobi;Gobi|Le Taklamakan|Le Karakoum|Le Thar
+3|Quel grand rocher rouge, sacré pour les Aborigènes, se dresse au centre de l'Australie ?|Uluru;Ayers Rock|Le mont Kosciuszko|Kata Tjuta|Le Pain de Sucre
+3|Quel parc américain est célèbre pour ses geysers, dont Old Faithful ?|Yellowstone;parc de Yellowstone|Yosemite|Le Grand Canyon|Les Everglades
+3|Par quel quartier de Londres passe le méridien de référence 0° ?|Greenwich|Westminster|Soho|Camden
+3|Quel pays doit son nom au libérateur Simón Bolívar ?|La Bolivie;Bolivie|Le Venezuela|La Colombie|L'Équateur
+3|Quelle est la plus grande île des Antilles ?|Cuba|Hispaniola|La Jamaïque|Porto Rico
+3|Quel pays est formé de deux grandes îles appelées « île du Nord » et « île du Sud » ?|La Nouvelle-Zélande;Nouvelle-Zélande;Nouvelle Zelande|Le Japon|Les Philippines|L'Islande
+3|Quel pays est en surbrillance sur la carte ?|Le Kazakhstan;Kazakhstan|La Mongolie|L'Ouzbékistan|La Russie|@carte:monde:KZ
+3|Quel pays est en surbrillance sur la carte ?|Le Pérou;Pérou;Perou|La Bolivie|L'Équateur|La Colombie|@carte:monde:PE
+3|Quel pays est en surbrillance sur la carte ?|La Colombie;Colombie|Le Venezuela|Le Pérou|L'Équateur|@carte:monde:CO
+3|Quel pays est en surbrillance sur la carte ?|L'Iran;Iran|L'Irak|L'Afghanistan|La Turquie|@carte:monde:IR
+3|Quel pays est en surbrillance sur la carte ?|La Thaïlande;Thaïlande;Thailande|La Birmanie|Le Cambodge|Le Viêt Nam|@carte:monde:TH
+3|Quel pays est en surbrillance sur la carte ?|La Norvège;Norvège;Norvege|La Suède|La Finlande|Le Danemark|@carte:monde:NO
+3|Quel pays est en surbrillance sur la carte ?|La Suède;Suède;Suede|La Norvège|La Finlande|L'Estonie|@carte:monde:SE
+3|Quel pays est en surbrillance sur la carte ?|La Pologne;Pologne|L'Allemagne|L'Ukraine|La Tchéquie|@carte:monde:PL
+3|Quel pays est en surbrillance sur la carte ?|La Grèce;Grèce;Grece|La Turquie|L'Italie|La Bulgarie|@carte:monde:GR
+3|Quel pays est en surbrillance sur la carte ?|Le Portugal;Portugal|L'Espagne|Le Maroc|L'Irlande|@carte:monde:PT
+3|Quel pays est en surbrillance sur la carte ?|La Nouvelle-Zélande;Nouvelle-Zélande;Nouvelle Zelande|L'Australie|Les Fidji|La Papouasie-Nouvelle-Guinée|@carte:monde:NZ
+3|À quel pays appartient ce drapeau ?|Les Pays-Bas;Pays-Bas;Hollande|La France|La Croatie|La Russie|@drapeau:NL
+3|À quel pays appartient ce drapeau ?|L'Irlande;Irlande|La Côte d'Ivoire|L'Italie|L'Inde|@drapeau:IE
+3|À quel pays appartient ce drapeau ?|La Norvège;Norvège;Norvege|Le Danemark|L'Islande|La Finlande|@drapeau:NO
+3|À quel pays appartient ce drapeau ?|Le Danemark;Danemark|La Suisse|La Norvège|L'Angleterre|@drapeau:DK
+3|À quel pays appartient ce drapeau ?|La Finlande;Finlande|La Suède|L'Islande|La Grèce|@drapeau:FI
+3|À quel pays appartient ce drapeau ?|La Pologne;Pologne|L'Indonésie|Monaco|L'Autriche|@drapeau:PL
+3|À quel pays appartient ce drapeau ?|La Jamaïque;Jamaïque;Jamaique|La Tanzanie|Le Brésil|L'Afrique du Sud|@drapeau:JM
+3|À quel pays appartient ce drapeau ?|Le Viêt Nam;Viêt Nam;Vietnam|La Chine|La Somalie|La Turquie|@drapeau:VN
+4|Quelle est la capitale de la Roumanie ?|Bucarest|Budapest|Cluj-Napoca|Sofia
+4|Quelle est la capitale de la Malaisie ?|Kuala Lumpur|Singapour|Penang|Johor Bahru
+4|Quelle est la capitale de l'Afghanistan ?|Kaboul;Kabul|Kandahar|Hérat|Islamabad
+4|Quelle est la capitale du Venezuela ?|Caracas|Maracaibo|Bogota|Valencia
+4|Quelle est la capitale de la Jamaïque ?|Kingston|Montego Bay|Spanish Town|Nassau
+4|Quelle est la capitale du Népal ?|Katmandou;Kathmandu|Pokhara|Thimphou|Lhassa
+4|Quelle est la capitale de la Syrie ?|Damas|Alep|Homs|Beyrouth
+4|Quelle est la capitale du Liban ?|Beyrouth|Tripoli|Saïda|Damas
+4|Quelle est la capitale du Qatar ?|Doha|Dubaï|Manama|Koweït
+4|Quelle est la capitale des Émirats arabes unis ?|Abou Dabi;Abu Dhabi;Abou Dhabi|Dubaï|Charjah|Doha
+4|Quelle est la capitale du Cambodge ?|Phnom Penh|Siem Reap|Vientiane|Battambang
+4|Quelle est la capitale du pays de Galles ?|Cardiff|Swansea|Édimbourg|Belfast
+4|Quel micro-État est entièrement enclavé dans l'Italie, avec le Vatican ?|Saint-Marin;Saint Marin|Monaco|Malte|Le Liechtenstein
+4|Quelle île est partagée entre Haïti et la République dominicaine ?|Hispaniola;Española|Cuba|La Jamaïque|Porto Rico
+4|Quelle grande île est partagée entre la Malaisie, l'Indonésie et Brunei ?|Bornéo;Borneo|Sumatra|Java|Célèbes
+4|Quel est le plus vaste pays situé entièrement en Europe ?|L'Ukraine;Ukraine|La France|L'Espagne|La Pologne
+4|Combien de fuseaux horaires officiels la Chine utilise-t-elle ?|1;un;une;un seul|3|5|7
+4|Quel cercle imaginaire passe vers 23° de latitude nord ?|Le tropique du Cancer;tropique du Cancer|Le tropique du Capricorne|Le cercle polaire arctique|L'équateur
+4|Quelle ville américaine est surnommée la « ville des vents » ?|Chicago|Boston|Seattle|San Francisco
+4|Quel pays est surnommé le « pays du Matin calme » ?|La Corée;Corée;Corée du Sud|Le Japon|La Mongolie|Le Viêt Nam
+4|~Quels sont les trois pays baltes ?|L'Estonie, la Lettonie et la Lituanie|La Finlande, l'Estonie et la Lettonie|La Pologne, la Lituanie et la Biélorussie|Le Danemark, la Suède et la Norvège
+4|Quel pays est en surbrillance sur la carte ?|L'Irlande;Irlande|Le Royaume-Uni|La Belgique|Le Danemark|@carte:monde:IE
+4|Quel pays est en surbrillance sur la carte ?|L'Islande;Islande|Le Groenland|Les îles Féroé|La Norvège|@carte:monde:IS
+4|Quel pays est en surbrillance sur la carte ?|Les Philippines;Philippines|L'Indonésie|Taïwan|La Malaisie|@carte:monde:PH
+4|Quel pays est en surbrillance sur la carte ?|Le Viêt Nam;Viêt Nam;Vietnam|Le Laos|Le Cambodge|La Thaïlande|@carte:monde:VN
+4|Quel pays est en surbrillance sur la carte ?|La Corée du Sud;Corée du Sud|La Corée du Nord|Le Japon|Taïwan|@carte:monde:KR
+4|Quel pays est en surbrillance sur la carte ?|L'Afghanistan;Afghanistan|Le Pakistan|L'Iran|Le Tadjikistan|@carte:monde:AF
+4|Quel pays est en surbrillance sur la carte ?|L'Irak;Irak;Iraq|La Syrie|L'Iran|La Jordanie|@carte:monde:IQ
+4|Quel pays est en surbrillance sur la carte ?|La Finlande;Finlande|La Suède|La Norvège|L'Estonie|@carte:monde:FI
+4|À quel pays appartient ce drapeau ?|L'Autriche;Autriche|La Lettonie|Le Pérou|Le Danemark|@drapeau:AT
+4|À quel pays appartient ce drapeau ?|La Colombie;Colombie|L'Équateur|Le Venezuela|La Roumanie|@drapeau:CO
+4|À quel pays appartient ce drapeau ?|Le Népal;Népal;Nepal|Le Bhoutan|Le Sri Lanka|Le Bangladesh|@drapeau:NP
+4|À quel pays appartient ce drapeau ?|La Nouvelle-Zélande;Nouvelle-Zélande;Nouvelle Zelande|L'Australie|Le Royaume-Uni|Les Fidji|@drapeau:NZ
+4|À quel pays appartient ce drapeau ?|Cuba|Porto Rico|Le Chili|Le Panama|@drapeau:CU
+4|À quel pays appartient ce drapeau ?|L'Arabie saoudite;Arabie saoudite|Le Pakistan|L'Iran|Le Maroc|@drapeau:SA
+4|À quel pays appartient ce drapeau ?|La Thaïlande;Thaïlande;Thailande|Le Costa Rica|La Corée du Nord|Le Laos|@drapeau:TH
+5|Quelle est la capitale de la Jordanie ?|Amman|Aqaba|Damas|Pétra
+5|Quelle est la capitale de la Bulgarie ?|Sofia|Varna|Plovdiv|Bucarest
+5|Quelle est la capitale de la Croatie ?|Zagreb|Split|Dubrovnik|Ljubljana
+5|Quelle est la capitale de la Géorgie, dans le Caucase ?|Tbilissi;Tbilisi|Batoumi|Erevan|Bakou
+5|Quelle est la capitale de l'Arménie ?|Erevan;Yerevan|Tbilissi|Bakou|Gyumri
+5|Quelle est la capitale du Paraguay ?|Asuncion;Asunción|Montevideo|Ciudad del Este|La Paz
+5|Quelle est la capitale de l'État de New York ?|Albany|New York|Buffalo|Syracuse
+5|Quelle grande île est partagée entre l'Indonésie et la Papouasie-Nouvelle-Guinée ?|La Nouvelle-Guinée;Nouvelle-Guinée;Nouvelle Guinee|Bornéo|Timor|Sumatra
+5|Quelle est la plus grande île du Japon ?|Honshu;Honshū|Hokkaido|Kyushu|Shikoku
+5|Quel est le plus grand lac d'Europe ?|Le lac Ladoga;Ladoga|Le lac Léman|Le lac Onega|Le lac Balaton
+5|Quel pays est souvent cité comme celui qui compte le plus d'îles au monde ?|La Suède;Suède;Suede|L'Indonésie|Les Philippines|La Norvège
+5|Quel immense désert de sable couvre le sud de la péninsule Arabique ?|Le Rub al-Khali;Rub al-Khali;Rub al Khali;quart vide|Le Néguev|Le Sinaï|Le Thar
+5|Quel pays est en surbrillance sur la carte ?|La Bolivie;Bolivie|Le Paraguay|Le Pérou|Le Brésil|@carte:monde:BO
+5|Quel pays est en surbrillance sur la carte ?|Le Venezuela;Venezuela|La Colombie|Le Guyana|Le Brésil|@carte:monde:VE
+5|Quel pays est en surbrillance sur la carte ?|Cuba|La Jamaïque|Haïti|Les Bahamas|@carte:monde:CU
+5|À quel pays appartient ce drapeau ?|Le Venezuela;Venezuela|La Colombie|L'Équateur|L'Arménie|@drapeau:VE
+5|À quel pays appartient ce drapeau ?|L'Iran;Iran|L'Irak|Le Tadjikistan|L'Inde|@drapeau:IR
+5|À quel pays appartient ce drapeau ?|La Malaisie;Malaisie|Les États-Unis|Le Liberia|Singapour|@drapeau:MY
+5|À quel pays appartient ce drapeau ?|Les Philippines;Philippines|La Thaïlande|Cuba|La Tchéquie|@drapeau:PH
+5|À quel pays appartient ce drapeau ?|L'Islande;Islande|La Norvège|La Finlande|Le Danemark|@drapeau:IS
+5|À quel pays appartient ce drapeau ?|Le Sri Lanka;Sri Lanka|Le Bhoutan|Le Népal|Les Maldives|@drapeau:LK

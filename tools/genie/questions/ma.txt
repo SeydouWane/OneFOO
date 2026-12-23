@@ -138,3 +138,107 @@
 5|Quel solide de Platon a 12 faces pentagonales ?|Le dodécaèdre;dodécaèdre;dodecaedre|L'icosaèdre|L'octaèdre|Le tétraèdre
 5|Combien vaut 111 111 111 × 9, plus 10 ?|1 000 000 009;1000000009|999 999 999|1 111 111 111|1 000 000 000
 5|Combien de cubes de 1 cm de côté faut-il pour remplir un cube de 3 cm de côté ?|27;vingt-sept|9|18|36
+
+# ---------------------------------------------------------------- ajouts (décembre 2026)
+1|Combien font 7 plus 8 ?|15;quinze|14|16|13
+1|Combien font 9 × 3 ?|27;vingt-sept|24|21|36
+1|Combien font 50 − 18 ?|32;trente-deux|38|28|42
+1|Combien font 36 ÷ 4 ?|9;neuf|8|6|12
+1|Combien de côtés a un pentagone ?|5;cinq|6|4|8
+1|Quel est le double de 125 ?|250|225|200|150
+1|Quelle est la moitié de 86 ?|43|42|46|33
+1|Combien font 8 × 9 ?|72|81|63|64
+1|Combien font 200 − 75 ?|125|135|115|175
+1|Combien de jours compte le mois de février lors d'une année bissextile ?|29;vingt-neuf|28|30|31
+1|Quelle figure a quatre côtés égaux et quatre angles droits ?|Le carré;carré|Le rectangle|Le losange|Le trapèze
+1|Comment appelle-t-on le résultat d'une addition ?|La somme;somme|Le produit|La différence|Le quotient
+1|Combien font 25 + 25 + 25 ?|75|65|50|100
+1|Combien font 13 × 3 ?|39|36|33|43
+1|Combien de minutes dure un quart d'heure ?|15;quinze|25|10|30
+1|Combien de jours y a-t-il dans trois semaines ?|21;vingt et un|14|18|28
+1|Combien de côtés a un triangle ?|3;trois|4|2|5
+1|Combien font 1 000 − 1 ?|999|899|990|909
+1|Combien de dizaines y a-t-il dans 80 ?|8;huit|80|10|18
+1|Combien de roues ont trois vélos en tout ?|6;six|3|8|9
+1|Combien font 45 + 55 ?|100;cent|90|110|95
+1|Combien de francs CFA valent cinq pièces de 100 francs ?|500;cinq cents|100|50|1000
+2|Combien font 13 × 13 ?|169|139|196|156
+2|Combien vaut 2 puissance 5 ?|32;trente-deux|10|25|64
+2|Combien font 10 % de 450 ?|45;quarante-cinq|4,5|40|450
+2|Quelle est la moitié de 270 ?|135|125|145|175
+2|Combien de mois de l'année comptent 31 jours ?|7;sept|6|5|8
+2|Comment appelle-t-on le résultat d'une multiplication ?|Le produit;produit|La somme|Le quotient|Le reste
+2|Comment appelle-t-on le résultat d'une division ?|Le quotient;quotient|Le produit|La différence|Le dividende
+2|Comment appelle-t-on le résultat d'une soustraction ?|La différence;différence;difference|La somme|Le produit|Le quotient
+2|Quel nombre représente le chiffre romain C ?|100;cent|50|500|1000
+2|Quel nombre s'écrit XIV en chiffres romains ?|14;quatorze|16|9|11
+2|Comment appelle-t-on un triangle qui a deux côtés de même longueur ?|Isocèle;un triangle isocèle;triangle isocèle|Équilatéral|Rectangle|Scalène
+2|Comment appelle-t-on un triangle qui possède un angle droit ?|Rectangle;un triangle rectangle;triangle rectangle|Isocèle|Équilatéral|Obtus
+2|Comment appelle-t-on un angle qui mesure moins de 90 degrés ?|Un angle aigu;aigu|Un angle obtus|Un angle droit|Un angle plat
+2|Comment appelle-t-on la distance entre le centre d'un cercle et son bord ?|Le rayon;rayon|Le diamètre|La corde|L'arc
+2|Comment appelle-t-on un segment qui traverse un cercle en passant par son centre ?|Le diamètre;diamètre;diametre|Le rayon|La tangente|La corde
+2|Un cahier coûte 350 francs. Combien coûtent 4 cahiers ?|1400;1 400|1200|1350|1750
+2|Awa a 2 000 francs. Elle achète un pain à 150 francs et du lait à 600 francs. Combien lui reste-t-il ?|1250;1 250|1350|1150|750
+2|Combien d'heures y a-t-il dans trois jours ?|72;soixante-douze|36|48|96
+2|Combien d'angles droits compte un rectangle ?|4;quatre|2|3|0
+3|Quelle est la racine carrée de 196 ?|14;quatorze|13|16|18
+3|Combien vaut 5 au cube ?|125|15|25|75
+3|Combien font 0,5 × 0,5 ?|0,25;0.25|0,5|1|2,5
+3|Combien font 3/4 + 1/4 ?|1;un|4/8|3/16|1/2
+3|Quelle fraction est égale à 0,2 ?|1/5|1/2|2/5|1/4
+3|Quel est le plus grand diviseur commun de 12 et 18 ?|6;six|3|2|9
+3|Quel est le plus petit multiple commun de 4 et 6 ?|12;douze|24|10|8
+3|Quel nombre s'écrit MMXXVI en chiffres romains ?|2026|2016|2024|1526
+3|Quelle est l'aire d'un rectangle de 8 m sur 5 m ?|40 m²;40;40 m2|26 m²|13 m²|80 m²
+3|Quel est le périmètre d'un carré de 7 cm de côté ?|28 cm;28|49 cm|14 cm|21 cm
+3|Quelle est l'aire d'un triangle de base 10 cm et de hauteur 6 cm ?|30 cm²;30;30 cm2|60 cm²|16 cm²|36 cm²
+3|Combien de degrés mesure chaque angle d'un triangle équilatéral ?|60;60°;soixante|90|45|30
+3|Combien de diagonales a un carré ?|2;deux|4|1|0
+3|Comment appelle-t-on un polygone à six côtés ?|Un hexagone;hexagone|Un pentagone|Un heptagone|Un octogone
+3|Un article à 5 000 francs baisse de 20 %. Quel est son nouveau prix ?|4000;4 000;4 000 francs|4500|1000|4800
+3|Combien vaut la moitié d'une moitié ?|1/4;un quart;0,25|1/2|1/8|1
+3|Quelle est la moyenne de 8, 12 et 16 ?|12;douze|36|10|14
+3|~Combien font (−3) × (−4) ?|12|moins 12|moins 7|7
+3|~Combien font −5 + 8 ?|3|moins 3|13|moins 13
+3|Quel mathématicien italien a donné son nom à la suite 1, 1, 2, 3, 5, 8, 13… ?|Fibonacci;Leonardo Fibonacci|Pythagore|Euclide|Galilée
+4|Combien de faces a un tétraèdre ?|4;quatre|3|6|8
+4|Combien de faces a un octaèdre régulier ?|8;huit|6|10|12
+4|Comment appelle-t-on un polygone à dix côtés ?|Un décagone;décagone;decagone|Un dodécagone|Un ennéagone|Un octogone
+4|Quelle est la médiane de la série 3, 7, 9, 12, 20 ?|9;neuf|10,2|12|7
+4|Combien vaut 7 factorielle (7!) ?|5040;5 040|49|720|40320
+4|Combien vaut 2 puissance 8 ?|256|128|512|64
+4|Quel est le nombre π arrondi au millième ?|3,142;3.142|3,141|3,14|3,143
+4|Dans un tournoi, 6 équipes se rencontrent toutes une seule fois. Combien y a-t-il de matchs ?|15;quinze|30|12|36
+4|Combien font 0,1 × 0,01 ?|0,001;0.001|0,01|0,0001|0,11
+4|Quel est le volume d'un pavé de 2 m sur 3 m sur 4 m ?|24 m³;24;24 m3|9 m³|12 m³|26 m³
+4|100 000 francs sont placés à 10 % d'intérêts composés par an. Combien a-t-on au bout de 2 ans ?|121000;121 000|120000|110000|200000
+4|Quelle est la probabilité d'obtenir deux fois « pile » en lançant deux pièces ?|1/4;un quart;0,25;25 %|1/2|1/3|3/4
+4|Quel savant grec a estimé la circonférence de la Terre vers 240 av. J.-C. ?|Ératosthène;Eratosthene|Archimède|Thalès|Ptolémée
+4|Quel est le terme suivant de la suite de Fibonacci : 1, 1, 2, 3, 5, 8, 13… ?|21;vingt et un|18|20|26
+4|Comment appelle-t-on un entier qui est le carré d'un autre entier, comme 49 ?|Un carré parfait;carré parfait|Un nombre premier|Un nombre parfait|Un cube
+4|Comment appelle-t-on la droite qui coupe un segment en son milieu, perpendiculairement ?|La médiatrice;médiatrice;mediatrice|La médiane|La bissectrice|La hauteur
+4|Comment appelle-t-on la droite qui partage un angle en deux angles égaux ?|La bissectrice;bissectrice|La médiatrice|La médiane|La tangente
+4|Quelle récompense est souvent surnommée le « Nobel des mathématiques » ?|La médaille Fields;médaille Fields;Fields|Le prix Nobel de physique|Le prix Turing|Le prix Pulitzer
+4|Combien de secondes y a-t-il dans une journée ?|86400;86 400|3600|36000|1440
+4|Comment appelle-t-on la valeur la plus fréquente dans une série statistique ?|Le mode;mode|La médiane|La moyenne|L'étendue
+5|Quelle est la somme des angles intérieurs d'un hexagone ?|720;720°|540|360|1080
+5|Combien vaut la somme de tous les entiers de 1 à 50 ?|1275;1 275|1250|2550|1225
+5|Combien de diviseurs le nombre 48 possède-t-il ?|10;dix|8|12|6
+5|Combien vaut 12² − 11² ?|23;vingt-trois|1|21|121
+5|Quel est le deuxième nombre parfait, après 6 ?|28;vingt-huit|12|24|496
+5|Comment appelle-t-on un entier égal à la somme de ses diviseurs autres que lui-même, comme 6 ?|Un nombre parfait;nombre parfait|Un nombre premier|Un carré parfait|Un nombre d'or
+5|Quel mathématicien britannique a démontré en 1994 le grand théorème de Fermat ?|Andrew Wiles;Wiles|Alan Turing|Grigori Perelman|John Nash
+5|Quel mathématicien suisse du XVIIIe siècle a popularisé les notations e, i et f(x) ?|Leonhard Euler;Euler|Daniel Bernoulli|Carl Friedrich Gauss|Joseph-Louis Lagrange
+5|Quel mathématicien allemand a laissé une célèbre hypothèse sur les nombres premiers, toujours non démontrée ?|Bernhard Riemann;Riemann|David Hilbert|Georg Cantor|Felix Klein
+5|Quel mathématicien écossais a inventé les logarithmes au début du XVIIe siècle ?|John Napier;Napier;Neper|Isaac Newton|Henry Briggs|John Wallis
+5|Quelle mathématicienne et philosophe d'Alexandrie a été assassinée en 415 ?|Hypatie;Hypatia|Sophie Germain|Émilie du Châtelet|Ada Lovelace
+5|Quelle mathématicienne iranienne a été la première femme à recevoir la médaille Fields, en 2014 ?|Maryam Mirzakhani;Mirzakhani|Emmy Noether|Karen Uhlenbeck|Maryna Viazovska
+5|~Combien vaut i², où i est l'unité imaginaire ?|moins 1|1|0|i
+5|Combien vaut cos(60°) ?|0,5;1/2;0.5|√3/2|1|0
+5|De combien de façons peut-on choisir 2 objets parmi 5 ?|10;dix|20|25|5
+5|~Quelle est la dérivée de x² ?|2x|x|2|x³/3
+5|Vers quelle valeur tend la somme 1 + 1/2 + 1/4 + 1/8 + … ?|2;deux|1|l'infini|1,5
+5|Comment s'écrit le nombre 10 en base 2 ?|1010|1100|1001|10
+5|Que vaut en décimal le nombre binaire 1111 ?|15;quinze|1111|7|16
+5|Par combien de zéros se termine 10 factorielle (10!) ?|2;deux|1|3|10
+5|Combien de diagonales a un dodécagone ?|54;cinquante-quatre|48|66|60

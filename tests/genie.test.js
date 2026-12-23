@@ -7,15 +7,15 @@ const Rooms = require('../public/js/genie/rooms.js');
 
 // ---------------------------------------------------------------- banque
 const all = Bank.LEVELS.flatMap((l) => Bank.byLevel[l]);
-assert.strictEqual(all.length, 2000, '2 000 questions');
-for (const l of Bank.LEVELS) assert.strictEqual(Bank.byLevel[l].length, 400, `400 questions au niveau ${l}`);
+assert.strictEqual(all.length, 4000, '4 000 questions');
+for (const l of Bank.LEVELS) assert.strictEqual(Bank.byLevel[l].length, 800, `800 questions au niveau ${l}`);
 const per = (t) => all.filter((q) => q.t === t).length;
-assert.ok(per('sn') >= 200, 'au moins 200 questions sur le Sénégal');
-assert.ok(per('af') >= 100, 'au moins 100 questions sur l’Afrique');
+assert.ok(per('sn') >= 400, 'au moins 400 questions sur le Sénégal');
+assert.ok(per('af') >= 300, 'au moins 300 questions sur l’Afrique');
 assert.ok(per('ps') >= 400, 'questions psychotechniques');
-for (const t of E.THEMES) assert.ok(per(t.id) >= 100, `thème ${t.id} fourni`);
-assert.ok(all.filter((q) => q.m).length >= 80, 'questions sur image');
-assert.strictEqual(new Set(all.map((q) => q.i)).size, 2000, 'identifiants uniques');
+for (const t of E.THEMES) assert.ok(per(t.id) >= 200, `thème ${t.id} fourni`);
+assert.ok(all.filter((q) => q.m).length >= 200, 'questions sur image');
+assert.strictEqual(new Set(all.map((q) => q.i)).size, 4000, 'identifiants uniques');
 for (const q of all) {
   assert.ok(q.q && q.a.length && q.f.length === 3, 'question complète ' + q.i);
   if (!q.c) for (const w of q.f) assert.ok(!E.matchAnswer(w, q.a), `mauvaise réponse acceptée : ${q.q} / ${w}`);

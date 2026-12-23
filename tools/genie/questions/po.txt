@@ -116,3 +116,118 @@
 5|Quelle ville a accueilli le Sommet de la Terre de 1992 ?|Rio de Janeiro;Rio|Kyoto|Paris|Johannesburg
 5|Quel président a fondé le Mouvement des non-alignés avec Nehru, Nasser et Sukarno ?|Josip Broz Tito;Tito|Fidel Castro|Kwame Nkrumah|Hô Chi Minh
 5|Quel président égyptien a nationalisé le canal de Suez en 1956 ?|Gamal Abdel Nasser;Nasser|Anouar el-Sadate|Hosni Moubarak|Mohammed Naguib
+
+# ---------------------------------------------------------------- ajouts (décembre 2026)
+1|Comment appelle-t-on le chef de l'État dans une monarchie ?|Le roi;roi;monarque;le monarque;la reine|Le président|Le maire|Le gouverneur
+1|Quelle femme coiffée d'un bonnet phrygien symbolise la République française ?|Marianne|Jeanne d'Arc|Liberté|Marie
+1|~Quelle est la devise de la République française ?|Liberté, Égalité, Fraternité|Travail, Famille, Patrie|Un peuple, un but, une foi|Unité, Travail, Progrès
+1|Quelle organisation a pour drapeau un cercle de douze étoiles dorées sur fond bleu ?|L'Union européenne;Union européenne;UE|L'ONU|L'OTAN|Le Conseil de l'Europe
+1|Comment appelle-t-on un régime où une seule personne détient tous les pouvoirs, sans contrôle ?|Une dictature;dictature|Une démocratie|Une république|Une fédération
+1|Quel document permet de voyager à l'étranger ?|Le passeport;passeport|Le permis de conduire|La carte d'électeur|Le livret de famille
+1|Comment appelle-t-on le représentant officiel d'un pays dans un autre pays ?|L'ambassadeur;ambassadeur|Le préfet|Le gouverneur|Le ministre
+1|Quel pays européen est célèbre pour sa neutralité et ses banques ?|La Suisse;Suisse|La Belgique|L'Autriche|La Suède
+1|Comment appelle-t-on une personne qui a fui son pays pour échapper à la guerre ou aux persécutions ?|Un réfugié;réfugié;refugie|Un touriste|Un diplomate|Un expatrié
+1|~Que signifie le sigle ONU ?|Organisation des Nations unies|Office national universel|Organisation des nations unifiées|Office des Nations unies
+1|Comment appelle-t-on la plus petite division administrative en France, dirigée par un maire ?|La commune;commune|Le département|La région|Le canton
+1|Quel président français a été élu en 2017, à 39 ans ?|Emmanuel Macron;Macron|François Hollande|Nicolas Sarkozy|Jacques Chirac
+1|Quel bâtiment de Washington abrite le Congrès des États-Unis ?|Le Capitole;Capitole|La Maison-Blanche|Le Pentagone|La Cour suprême
+1|Quelle est l'adresse de la résidence du Premier ministre britannique ?|10 Downing Street;Downing Street;10, Downing Street|Buckingham Palace|Westminster|Whitehall
+1|Comment appelle-t-on le fait de ne pas aller voter ?|L'abstention;abstention|Le vote blanc|Le boycott|La procuration
+2|Combien d'États sont membres de l'ONU ?|193|185|195|200
+2|Quel pouvoir vote les lois ?|Le pouvoir législatif;législatif;legislatif|Le pouvoir exécutif|Le pouvoir judiciaire|Le pouvoir médiatique
+2|Quel pouvoir applique les lois et dirige le pays ?|Le pouvoir exécutif;exécutif;executif|Le pouvoir législatif|Le pouvoir judiciaire|Le pouvoir constituant
+2|Quel pouvoir rend la justice ?|Le pouvoir judiciaire;judiciaire|Le pouvoir exécutif|Le pouvoir législatif|Le pouvoir militaire
+2|Comment appelle-t-on le chef du gouvernement en Allemagne ?|Le chancelier;chancelier;chancelière|Le président|Le Premier ministre|Le kaiser
+2|Combien d'années dure le mandat du président de la République française ?|5;cinq|4|6|7
+2|Quel pays est souvent appelé « la plus grande démocratie du monde » par le nombre d'électeurs ?|L'Inde;Inde|Les États-Unis|L'Indonésie|Le Brésil
+2|Quelle organisation a succédé à l'Organisation de l'unité africaine en 2002 ?|L'Union africaine;Union africaine;UA|La CEDEAO|La SADC|La Ligue arabe
+2|~Que signifie le sigle ONG ?|Organisation non gouvernementale|Office national de gestion|Organisation des nations groupées|Organe national du gouvernement
+2|Comment appelle-t-on un accord écrit signé entre plusieurs États ?|Un traité;traité;traite|Un décret|Un arrêté|Une ordonnance
+2|Comment appelle-t-on la position d'un pays qui ne prend parti dans aucun conflit ?|La neutralité;neutralité;neutralite;neutre|L'alliance|L'ingérence|L'impérialisme
+2|Comment appelle-t-on la liste officielle des citoyens qui ont le droit de voter ?|La liste électorale;liste électorale|Le registre d'état civil|Le cadastre|L'annuaire
+2|~Quel texte français de 1789 proclame que « les hommes naissent et demeurent libres et égaux en droits » ?|La Déclaration des droits de l'homme et du citoyen;Déclaration des droits de l'homme;DDHC|La Constitution de 1958|Le Code civil|La Charte de 1814
+2|Comment appelle-t-on la règle qui sépare les pouvoirs législatif, exécutif et judiciaire ?|La séparation des pouvoirs;séparation des pouvoirs|La laïcité|La décentralisation|Le fédéralisme
+2|Quelle Birmane a reçu le prix Nobel de la paix en 1991 pour sa lutte pacifique ?|Aung San Suu Kyi;Suu Kyi|Malala Yousafzai|Shirin Ebadi|Benazir Bhutto
+2|Quelle ville française accueille le Parlement européen ?|Strasbourg|Bruxelles|Luxembourg|Paris
+2|Quel morceau de Beethoven est l'hymne officiel de l'Union européenne ?|L'Ode à la joie;Ode à la joie|La Marseillaise|Le Boléro|La Lettre à Élise
+2|Quelle agence de l'ONU aide et protège les réfugiés ?|Le HCR;HCR;UNHCR;Haut-Commissariat pour les réfugiés|L'UNICEF|L'OMS|Le PNUD
+2|Comment appelle-t-on la personne élue pour représenter les citoyens au Sénat ?|Un sénateur;sénateur;senateur|Un député|Un conseiller|Un préfet
+3|Dans quelle ville se trouve le siège de l'OMS ?|Genève;Geneve|New York|Vienne|Paris
+3|Dans quelle ville se trouve le siège de l'UNESCO ?|Paris|Genève|Rome|New York
+3|Dans quelle ville se trouve le siège du FMI ?|Washington|New York|Genève|Londres
+3|Dans quelle ville se trouve le siège de la Commission de la CEDEAO ?|Abuja|Lagos|Accra|Dakar
+3|Quelle agence de l'ONU est chargée de l'aide alimentaire d'urgence ?|Le Programme alimentaire mondial;PAM;Programme alimentaire mondial|La FAO|Le FIDA|L'UNICEF
+3|Quelle agence de l'ONU s'occupe de l'alimentation et de l'agriculture ?|La FAO;FAO|Le PAM|L'OMC|L'OIT
+3|En quelle année la Ve République française a-t-elle été instaurée ?|1958|1946|1962|1968
+3|Comment s'appelle le mandat présidentiel de cinq ans en France ?|Le quinquennat;quinquennat|Le septennat|La législature|Le triennat
+3|Comment s'appelle la résidence officielle du Premier ministre français ?|L'hôtel de Matignon;Matignon|L'Élysée|Le palais Bourbon|Le palais du Luxembourg
+3|~Quelles sont les deux chambres du Congrès des États-Unis ?|Le Sénat et la Chambre des représentants|Le Sénat et la Chambre des communes|La Chambre des lords et le Sénat|Le Bundesrat et le Bundestag
+3|Combien de sénateurs chaque État américain élit-il ?|2;deux|1|3|5
+3|Combien de chambres compte un parlement bicaméral ?|2;deux|1|3|4
+3|Comment appelle-t-on un gouvernement formé de plusieurs partis alliés ?|Une coalition;coalition|Une cohabitation|Une opposition|Un parti unique
+3|Comment appelle-t-on le vote d'un électeur qui ne choisit aucun candidat en glissant un bulletin vide ?|Le vote blanc;vote blanc|L'abstention|Le vote nul|La procuration
+3|Comment appelle-t-on une majorité de plus de la moitié des voix ?|La majorité absolue;majorité absolue|La majorité relative|La majorité qualifiée|La minorité de blocage
+3|Comment appelle-t-on l'interdiction officielle de commercer avec un pays ?|Un embargo;embargo|Un protectionnisme|Un traité|Un quota
+3|Quel philosophe grec a écrit « La République » ?|Platon|Aristote|Socrate|Épicure
+3|Comment appelle-t-on le représentant de l'État dans un département français ?|Le préfet;préfet;prefet|Le maire|Le député|Le sous-préfet
+3|Comment appelle-t-on au Sénégal le représentant de l'État à la tête d'une région ?|Le gouverneur;gouverneur|Le préfet|Le sous-préfet|Le maire
+3|En quelle année l'Union africaine a-t-elle été lancée à Durban ?|2002|1963|1999|2010
+3|Quel régime politique ne permet l'existence que d'un seul parti ?|Le parti unique;parti unique;régime de parti unique|Le multipartisme|Le bipartisme|Le fédéralisme
+4|Quel penseur français a écrit « De la démocratie en Amérique » ?|Alexis de Tocqueville;Tocqueville|Montesquieu|Raymond Aron|Benjamin Constant
+4|Quel philosophe grec a écrit « La Politique » et défini l'homme comme un « animal politique » ?|Aristote|Platon|Socrate|Diogène
+4|Comment appelle-t-on en France la situation où le président et le Premier ministre sont de bords opposés ?|La cohabitation;cohabitation|La coalition|L'alternance|L'union nationale
+4|Comment appelle-t-on un mode de scrutin qui attribue les sièges selon le pourcentage de voix ?|La proportionnelle;proportionnelle;scrutin proportionnel|Le scrutin majoritaire|Le suffrage censitaire|Le tirage au sort
+4|Comment appelle-t-on la procédure de mise en accusation d'un président américain par le Congrès ?|L'impeachment;impeachment;destitution;mise en accusation|La motion de censure|Le veto|L'amnistie
+4|Quelle agence de l'ONU s'occupe du travail et des droits des travailleurs ?|L'OIT;OIT;Organisation internationale du travail|L'OMC|L'UNESCO|L'OCDE
+4|Quelle agence de l'ONU contrôle l'usage pacifique du nucléaire ?|L'AIEA;AIEA;Agence internationale de l'énergie atomique|L'OMS|L'OTAN|L'OPEP
+4|Dans quelle ville se trouve le siège de l'OTAN ?|Bruxelles|Washington|Genève|Londres
+4|Dans quelle ville se trouve le siège de la Banque africaine de développement ?|Abidjan|Addis-Abeba|Dakar|Tunis
+4|Combien de pays sont membres de l'UEMOA ?|8;huit|6|12|15
+4|Combien de départements compte la France, outre-mer compris ?|101;cent un|96|95|110
+4|Combien de régions compte la France métropolitaine depuis 2016 ?|13;treize|12|18|22
+4|Comment appelle-t-on le ministre des Affaires étrangères des États-Unis ?|Le secrétaire d'État;secrétaire d'État|Le chancelier|Le vice-président|Le procureur général
+4|Quelle femme a été présidente du Brésil de 2011 à 2016 ?|Dilma Rousseff;Rousseff|Michelle Bachelet|Cristina Kirchner|Marina Silva
+4|Quelle Tanzanienne est devenue en 2021 la première femme présidente de son pays ?|Samia Suluhu Hassan;Samia Suluhu;Suluhu Hassan|Joyce Banda|Ellen Johnson Sirleaf|Sahle-Work Zewde
+4|Quel électricien polonais, leader de Solidarność, a reçu le prix Nobel de la paix en 1983 ?|Lech Wałęsa;Walesa;Lech Walesa|Karol Wojtyła|Václav Havel|Andreï Sakharov
+4|Quel dramaturge dissident est devenu président de la Tchécoslovaquie en 1989 ?|Václav Havel;Havel;Vaclav Havel|Lech Wałęsa|Alexander Dubček|Milan Kundera
+4|Quelle est la chambre haute du Parlement britannique ?|La Chambre des lords;Chambre des lords|Le Sénat|La Douma|Le Bundesrat
+4|Comment appelle-t-on l'ensemble des ministres réunis autour du chef du gouvernement ?|Le Conseil des ministres;Conseil des ministres;gouvernement|Le Conseil d'État|Le Parlement|Le Conseil constitutionnel
+4|Comment appelle-t-on le texte voté par le Parlement avant sa promulgation ?|Une loi;loi;la loi|Un décret|Un arrêté|Une circulaire
+5|Dans quelle ville se trouve le siège de l'AIEA ?|Vienne|Genève|New York|La Haye
+5|Comment s'appelle le parlement du Japon ?|La Diète;Diète;Diete|La Knesset|La Douma|Le Majlis
+5|Comment s'appelle le parlement espagnol ?|Les Cortes;Cortes;Cortes Generales|La Diète|Le Storting|Le Sejm
+5|Comment s'appelle le parlement de la Norvège ?|Le Storting;Storting|Le Riksdag|Le Folketing|L'Althing
+5|Comment s'appelle le parlement de l'Islande, l'un des plus anciens du monde ?|L'Althing;Althing;Alþingi|Le Storting|Le Folketing|Le Riksdag
+5|Quel philosophe anglais a défendu les droits naturels dans les « Deux traités du gouvernement civil » ?|John Locke;Locke|Thomas Hobbes|John Stuart Mill|David Hume
+5|Quel ancien président américain a reçu le prix Nobel de la paix en 2002 ?|Jimmy Carter;Carter|Bill Clinton|Barack Obama|Al Gore
+5|Quel physicien soviétique dissident a reçu le prix Nobel de la paix en 1975 ?|Andreï Sakharov;Sakharov|Alexandre Soljenitsyne|Mikhaïl Gorbatchev|Boris Pasternak
+5|En quelle année l'Union européenne a-t-elle reçu le prix Nobel de la paix ?|2012|2002|1992|2020
+5|Quelle agence de l'ONU s'occupe de l'aviation civile internationale ?|L'OACI;OACI;Organisation de l'aviation civile internationale|L'OMI|L'UIT|L'IATA
+5|Dans quelle ville siège l'OACI ?|Montréal;Montreal|Genève|Paris|Toronto
+5|Quel traité, entré en vigueur en 2009, a réformé le fonctionnement de l'Union européenne ?|Le traité de Lisbonne;traité de Lisbonne;Lisbonne|Le traité de Nice|Le traité d'Amsterdam|Le traité de Maastricht
+5|Quelle conférence de 1945 a adopté la Charte des Nations unies ?|La conférence de San Francisco;San Francisco|La conférence de Yalta|La conférence de Potsdam|La conférence de Téhéran
+5|Combien de juges composent la Cour internationale de justice ?|15;quinze|9|12|21
+5|Combien de membres non permanents siègent au Conseil de sécurité de l'ONU ?|10;dix|5|6|15
+5|Pour combien d'années les membres non permanents du Conseil de sécurité sont-ils élus ?|2;deux|1|3|5
+5|Comment appelle-t-on le système électoral où seuls les plus riches pouvaient voter ?|Le suffrage censitaire;suffrage censitaire;censitaire|Le suffrage universel|Le scrutin proportionnel|Le vote plural
+
+1|Comment appelle-t-on la cabine où l'on vote en secret ?|L'isoloir;isoloir|L'urne|Le guichet|Le bureau
+1|Dans quelle boîte transparente glisse-t-on son bulletin de vote ?|L'urne;urne|L'isoloir|La tirelire|Le coffre
+1|Quelle est la date de la fête nationale française ?|Le 14 juillet;14 juillet|Le 1er mai|Le 11 novembre|Le 8 mai
+2|Quelle est la date de la fête nationale des États-Unis ?|Le 4 juillet;4 juillet|Le 14 juillet|Le 25 décembre|Le 1er janvier
+2|Comment appelle-t-on le vote qui départage les deux candidats arrivés en tête ?|Le second tour;second tour;deuxième tour|Le premier tour|La primaire|Le référendum
+2|~Quelle journée est célébrée chaque année le 8 mars ?|La Journée internationale des droits des femmes|La fête du Travail|La Journée de l'Afrique|La Journée mondiale de l'eau
+2|Combien de pays forment le G7 ?|7;sept|5|8|20
+3|Quelle date célèbre chaque année la Journée de l'Afrique ?|Le 25 mai;25 mai|Le 4 avril|Le 1er juillet|Le 16 juin
+3|Comment appelle-t-on le passage du pouvoir d'un camp politique à l'autre après une élection ?|L'alternance;alternance|La cohabitation|La coalition|La révolution
+3|Comment appelle-t-on le document qui permet de voter à la place d'un autre électeur ?|La procuration;procuration|La carte d'électeur|Le bulletin|La pétition
+3|Comment appelle-t-on un régime où le président, élu, gouverne sans pouvoir être renversé par le Parlement ?|Un régime présidentiel;régime présidentiel|Un régime parlementaire|Une monarchie absolue|Un régime d'assemblée
+3|Quel président américain a défini la démocratie comme « le gouvernement du peuple, par le peuple, pour le peuple » ?|Abraham Lincoln;Lincoln|George Washington|Thomas Jefferson|Franklin D. Roosevelt
+3|~Quels pays forment le Benelux ?|La Belgique, les Pays-Bas et le Luxembourg|La Belgique, la Suisse et le Luxembourg|Les Pays-Bas, le Danemark et la Belgique|Le Luxembourg, l'Autriche et la Belgique
+4|~Quelle journée mondiale l'ONU consacre-t-elle chaque 10 décembre ?|La Journée des droits de l'homme|La Journée de la paix|La Journée de l'enfance|La Journée de la Terre
+4|Quel article de la Constitution française permet de faire adopter un texte sans vote, sauf motion de censure ?|L'article 49.3;49.3;49-3;article 49 alinéa 3|L'article 16|L'article 89|L'article 11
+4|Quelle organisation régionale réunit dix pays d'Asie du Sud-Est ?|L'ASEAN;ASEAN;ANASE|L'APEC|L'OCS|Le Mercosur
+5|Quel marché commun réunit notamment le Brésil, l'Argentine, l'Uruguay et le Paraguay ?|Le Mercosur;Mercosur|L'ALENA|La CAN|L'ASEAN
+5|Quel accord commercial nord-américain a été remplacé en 2020 par l'ACEUM ?|L'ALENA;ALENA;NAFTA|Le Mercosur|L'APEC|Le TAFTA
+5|Dans quelle ville tanzanienne siège la Cour africaine des droits de l'homme et des peuples ?|Arusha|Dodoma|Dar es Salam|Zanzibar
+5|Comment appelle-t-on le ministre des Finances au Royaume-Uni ?|Le chancelier de l'Échiquier;chancelier de l'Échiquier;Chancellor of the Exchequer|Le lord du Sceau privé|Le Premier lord du Trésor|Le secrétaire au Commerce
