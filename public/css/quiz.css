@@ -191,6 +191,19 @@ body.qz-host .page.qz { max-width: 1040px; }
 }
 .qz-pinbox p { margin: 0; color: var(--muted); }
 .qz-pinbox p b { color: var(--text); }
+.qz-pinmain { display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 0; }
+.qz-pinbox.has-qr { gap: 14px; }
+.qz-pinqr { --qr: 156px; }
+@media (min-width: 700px) {
+  .qz-pinbox.has-qr { flex-direction: row; justify-content: center; gap: 36px; padding: 22px 30px; }
+  .qz-pinqr { --qr: 184px; }
+}
+@media (min-width: 1000px) { body.qz-host .qz-pinqr { --qr: 220px; } }
+.qz-codechip {
+  flex: none; display: inline-flex; align-items: center; gap: 5px; height: 30px; padding: 0 10px; border-radius: 99px;
+  border: 1px solid rgba(255,182,72,0.45); background: rgba(255,182,72,0.12); color: var(--text); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer;
+}
+@media (max-width: 520px) { .qz-codechip span { display: none; } .qz-codechip { padding: 0 8px; } }
 .qz-pin { font-family: var(--font-display); font-size: clamp(54px, 16vw, 110px); font-weight: 700; letter-spacing: 0.06em; line-height: 1; }
 .qz-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
 .qz-pchip {

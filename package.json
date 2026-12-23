@@ -7,7 +7,7 @@
     "start": "node local-server.js",
     "dev": "node --watch local-server.js",
     "genie": "node tools/genie/psycho.js && node tools/genie/build.js",
-    "test": "node tests/engine.test.js && node tests/rooms.test.js && node tests/morpion.test.js && node tests/duels.test.js && node tests/genie.test.js && node tests/api.test.js && node tests/account.test.js && node tests/ami.test.js && node tests/quiz.test.js"
+    "test": "node tests/engine.test.js && node tests/rooms.test.js && node tests/morpion.test.js && node tests/duels.test.js && node tests/genie.test.js && node tests/api.test.js && node tests/account.test.js && node tests/ami.test.js && node tests/quiz.test.js && node tests/qr.test.js"
   },
   "engines": {
     "node": ">=18"

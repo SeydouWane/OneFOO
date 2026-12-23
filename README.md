@@ -88,6 +88,7 @@ public/js/<jeu>/ui.js      affichage de chaque jeu à 2 (plateau, textes, règle
 public/js/genie/            Génie en herbe : moteur (manches, réponses écrites), banque, salons, affichage
 public/data/genie/          les 2 000 questions (5 fichiers JSON) et les cartes SVG
 tools/genie/                sources texte des questions, générateur psychotechnique, contrôle, cartes
+public/js/core/qr.js       QR codes d'invitation, générés sur le téléphone (aucun service extérieur)
 public/js/core/countries.js  pays, indicatifs et validation des numéros (partagé navigateur + serveur)
 public/admin.html, js/admin.js  espace admin
 api/room.js                fonction Vercel /api/room (mode entre amis)
@@ -112,6 +113,11 @@ tests/                     tests automatisés
 - Les écritures en base sont atomiques (compare-and-set) : deux joueurs qui agissent en même temps ne s'écrasent pas.
 - Chaque appareil garde une clé secrète ; l'identifiant visible des autres en est dérivé. Personne ne peut jouer à la place d'un autre.
 - Le serveur est l'unique arbitre en mode amis : les mains adverses ne sont jamais envoyées au navigateur.
+
+**QR code d'invitation** : dans le salon de chaque jeu entre amis et dans Quiz Éclair (salle d'attente, défi, et
+pendant la partie via le bouton 📷 du haut), un QR code mène directement à la partie ; touchez-le pour l'afficher en
+grand. Il est calculé dans le navigateur : le lien n'est envoyé à aucun service. En local (`localhost`), il vise
+l'adresse Wi-Fi de l'ordinateur pour que les téléphones du même réseau puissent l'ouvrir.
 
 ## Lancer en local
 

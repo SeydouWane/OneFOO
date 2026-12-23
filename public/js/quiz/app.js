@@ -1267,6 +1267,29 @@
     return `L|${st.role}|${st.joined}|${g.phase}|${g.qi}|${sub}|${ans}|${micAllowed(g)}`;
   }
 
+  // ================================================================ QR CODE D'INVITATION
+  // en local (localhost), les liens et QR codes visent l'adresse Wi-Fi de l'ordinateur, joignable par les téléphones
+  let shareOrigin = location.origin;
+  if (['localhost', '127.0.0.1', '[::1]'].includes(location.hostname)) {
+    fetch('/api/lan')
+      .then((r) => r.json())
+      .then((d) => {
+        const ip = d && Array.isArray(d.addresses) && d.addresses[0];
+        if (!ip) return;
+        shareOrigin = `${location.protocol}//${ip}:${location.port || d.port}`;
+        if (st.game) render(true);
+      })
+      .catch(() => {});
+  }
+  const joinLink = (g) => `${shareOrigin}/quiz/${g.pin}`;
+  const qrOpts = (g) => ({ title: g.kind === 'defi' ? `Relevez le défi « ${g.title} »` : `Rejoignez le quiz « ${g.title} »`, code: fmtPin(g.pin) });
+  function qrEl(g) {
+    return window.OneQR ? h('div', { class: 'qz-pinqr' }, OneQR.card(joinLink(g), Object.assign({ caption: '📷 Scannez pour rejoindre' }, qrOpts(g)))) : null;
+  }
+  function showQr(g) {
+    if (window.OneQR) OneQR.show(joinLink(g), qrOpts(g));
+  }
+
   // ================================================================ PARTIE EN DIRECT
   function gameTop(g) {
     const leave = async () => {
@@ -1280,7 +1303,9 @@
       location.href = '/quiz';
     };
     const prog = g.qi >= 0 && g.phase !== 'lobby' && g.phase !== 'end' ? h('span', { class: 'qz-prog', text: `${g.qi + 1}/${g.total}` }) : null;
-    return topBar(h('button', { class: 'icon-btn', 'aria-label': 'Quitter', text: '←', onclick: leave }), h('span', { class: 'qz-gtitle' }, h('span', { text: `${g.cover || '⚡'} ${g.title}` }), prog), audioBar());
+    // pendant la partie : le code et son QR code restent à portée (on peut rejoindre en cours de route)
+    const chip = g.status !== 'end' && !(st.role === 'host' && g.phase === 'lobby') && window.OneQR ? h('button', { class: 'qz-codechip', title: 'Code et QR code pour rejoindre', 'aria-label': `Code ${fmtPin(g.pin)} : afficher le QR code`, onclick: () => showQr(g) }, '📷', h('span', { text: fmtPin(g.pin) })) : null;
+    return topBar(h('button', { class: 'icon-btn', 'aria-label': 'Quitter', text: '←', onclick: leave }), h('span', { class: 'qz-gtitle' }, h('span', { text: `${g.cover || '⚡'} ${g.title}` }), prog, chip), audioBar());
   }
   function hostTalkEl(g) {
     return h('div', { class: 'qz-hosttalk hidden', id: 'qzHostTalk' }, `🎙️ ${g.hostName} vous parle`);
@@ -1378,7 +1403,7 @@
     return box;
   }
   function hostLobby(g) {
-    const link = `${location.origin}/quiz/${g.pin}`;
+    const link = joinLink(g);
     const count = h('b', { text: plural(g.count, 'joueur') });
     const cloud = playersCloud(g, true);
     const startBtn = h('button', {
@@ -1418,10 +1443,15 @@
       gameTop(g),
       h(
         'section',
-        { class: 'qz-pinbox' },
-        h('p', { text: 'Rejoignez sur ' }, h('b', { text: location.host + '/quiz' }), ' avec le code'),
-        h('div', { class: 'qz-pin', 'aria-label': 'Code ' + g.pin, text: fmtPin(g.pin) }),
-        h('div', { class: 'qz-row-btns' }, h('button', { class: 'btn secondary small', text: '📤 Partager', onclick: share }), h('button', { class: 'btn secondary small', text: '🔗 Copier le lien', onclick: copy }))
+        { class: 'qz-pinbox has-qr' },
+        h(
+          'div',
+          { class: 'qz-pinmain' },
+          h('p', { text: 'Rejoignez sur ' }, h('b', { text: shareOrigin.replace(/^https?:\/\//, '') + '/quiz' }), ' avec le code'),
+          h('div', { class: 'qz-pin', 'aria-label': 'Code ' + g.pin, text: fmtPin(g.pin) }),
+          h('div', { class: 'qz-row-btns' }, h('button', { class: 'btn secondary small', text: '📤 Partager', onclick: share }), h('button', { class: 'btn secondary small', text: '🔗 Copier le lien', onclick: copy }))
+        ),
+        qrEl(g)
       ),
       h('section', { class: 'panel' }, h('div', { class: 'qz-sec-head' }, h('h2', {}, '👥 ', count), h('span', { text: 'Touchez un joueur pour le retirer' })), cloud),
       hostOptions(g),
@@ -1932,7 +1962,7 @@
     const run = st.run;
     const mine = g.top.find((p) => p.id === st.me);
     const r = mine ? mine.r : st.rank;
-    const link = `${location.origin}/quiz/${g.pin}`;
+    const link = joinLink(g);
     const share = async () => {
       const text = `⚡ J’ai fait ${pts(run.s)} points au défi « ${g.title} » sur OneFOO. Tu fais mieux ? Code : ${fmtPin(g.pin)}`;
       if (navigator.share) {
@@ -1957,7 +1987,7 @@
       trophies({ total: g.total, ok: run.ok, bestStreak: streakOf(run.h), fast: (run.h || []).some((x) => x >= 950), r: g.closed ? r : null }),
       g.closed ? null : h('button', { class: 'btn primary big', text: '📤 Défier mes amis', onclick: share }),
       h('section', { class: 'panel' }, h('div', { class: 'qz-sec-head' }, h('h2', { text: g.closed ? 'Classement final' : 'Classement en direct' }), h('span', { text: plural(g.count, 'joueur') })), rankRows(g.top, 50, {})),
-      h('div', { class: 'qz-row-btns' }, h('a', { class: 'btn secondary', href: '/quiz', text: '⚡ Autres quiz' }))
+      h('div', { class: 'qz-row-btns' }, g.closed || !window.OneQR ? null : h('button', { class: 'btn secondary', text: '📷 QR code du défi', onclick: () => showQr(g) }), h('a', { class: 'btn secondary', href: '/quiz', text: '⚡ Autres quiz' }))
     );
     st.dyn = (gg) => {
       if (gg.top.length !== g.top.length || JSON.stringify(gg.top) !== JSON.stringify(g.top) || gg.closed !== g.closed) render(true);
@@ -1975,7 +2005,7 @@
     document.querySelectorAll('.qz-podium').forEach((el) => el.classList.add('shown'));
   }
   function defiHost(g) {
-    const link = `${location.origin}/quiz/${g.pin}`;
+    const link = joinLink(g);
     const share = async () => {
       const text = `🏁 Relève mon défi « ${g.title} » sur OneFOO ! Code : ${fmtPin(g.pin)}`;
       if (navigator.share) {
@@ -1994,11 +2024,16 @@
         ? null
         : h(
             'section',
-            { class: 'qz-pinbox' },
-            h('p', { text: 'Code du défi' }),
-            h('div', { class: 'qz-pin', text: fmtPin(g.pin) }),
-            h('p', { class: 'hint', text: 'Partagez le lien : chacun joue quand il veut, sur son téléphone.' }),
-            h('div', { class: 'qz-row-btns' }, h('button', { class: 'btn primary small', text: '📤 Partager', onclick: share }), h('button', { class: 'btn secondary small', text: '🔗 Copier le lien', onclick: () => navigator.clipboard.writeText(link).then(() => toast('Lien copié ✅', 'good'), () => prompt('Copiez ce lien :', link)) }))
+            { class: 'qz-pinbox has-qr' },
+            h(
+              'div',
+              { class: 'qz-pinmain' },
+              h('p', { text: 'Code du défi' }),
+              h('div', { class: 'qz-pin', text: fmtPin(g.pin) }),
+              h('p', { class: 'hint', text: 'Partagez le lien ou faites scanner le QR code : chacun joue quand il veut, sur son téléphone.' }),
+              h('div', { class: 'qz-row-btns' }, h('button', { class: 'btn primary small', text: '📤 Partager', onclick: share }), h('button', { class: 'btn secondary small', text: '🔗 Copier le lien', onclick: () => navigator.clipboard.writeText(link).then(() => toast('Lien copié ✅', 'good'), () => prompt('Copiez ce lien :', link)) }))
+            ),
+            qrEl(g)
           ),
       run ? h('section', { class: 'qz-mypos' }, h('span', { class: 'av', text: run.a }), h('div', {}, h('b', { text: `Votre score : ${pts(run.s)} points` }), h('small', { text: `${plural(run.ok, 'bonne réponse', 'bonnes réponses')} sur ${g.total}` }))) : null,
       g.closed ? podium(g.top) : null,

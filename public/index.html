@@ -235,10 +235,13 @@
           <button class="icon-btn" id="lobbyRulesBtn" aria-label="Règles">?</button>
         </header>
 
-        <div class="code-card panel">
-          <div class="code-label">Code de la partie</div>
-          <div class="code" id="lobbyCode">-----</div>
-          <div class="code-link" id="lobbyLink"></div>
+        <div class="code-card panel has-qr">
+          <div class="code-info">
+            <div class="code-label">Code de la partie</div>
+            <div class="code" id="lobbyCode">-----</div>
+            <div class="code-link" id="lobbyLink"></div>
+          </div>
+          <div class="code-qr" id="lobbyQr"></div>
           <div class="share-row">
             <button class="btn secondary" id="shareBtn">📤 Partager</button>
             <button class="btn secondary" id="copyBtn">🔗 Copier</button>
@@ -442,6 +445,7 @@
   <div class="conn hidden" id="connBanner">Connexion perdue… nouvelle tentative</div>
 
   <script src="/js/core/countries.js"></script>
+  <script src="/js/core/qr.js"></script>
   <script src="/js/core/rooms-core.js"></script>
   <script src="/js/core/duel-rooms.js"></script>
   <script src="/js/foo/engine.js"></script>

@@ -1679,6 +1679,13 @@
     const isHost = room.hostId === playerId;
     $('#lobbyCode').textContent = room.code;
     $('#lobbyLink').textContent = inviteLink(room.code).replace(/^https?:\/\//, '');
+    // QR code : les amis à côté scannent et rejoignent directement (redessiné seulement si le lien change)
+    const qrSlot = $('#lobbyQr');
+    const link = inviteLink(room.code);
+    if (window.OneQR && qrSlot.dataset.link !== link) {
+      qrSlot.dataset.link = link;
+      qrSlot.replaceChildren(OneQR.card(link, { caption: '📷 Scanner', title: `Rejoindre la partie · ${GAME_NAMES[room.kind] || 'FOO!'}`, code: room.code }));
+    }
     $('#lobbyCount').textContent = `(${room.players.length}/${room.maxPlayers})`;
     $('#lobbyPlayers').replaceChildren(
       ...room.players.map((p) =>

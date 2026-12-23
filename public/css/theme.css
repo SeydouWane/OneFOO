@@ -163,3 +163,47 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent2); box-sh
 .page.ami { max-width: 640px; }
 .adm-login .site-foot, .adm .site-foot { max-width: 1200px; margin-left: auto; margin-right: auto; }
 .page.ami-foot { padding-top: 0; }
+
+/* ================================================================ QR CODE D'INVITATION (salons, Quiz Éclair) */
+.qr-card {
+  display: inline-flex; flex-direction: column; align-items: center; gap: 6px; padding: 0; border: 0; background: none;
+  color: var(--muted); font: inherit; font-size: 12px; font-weight: 600; cursor: zoom-in; min-height: 0;
+}
+.qr-box {
+  display: block; width: var(--qr, 120px); aspect-ratio: 1; border-radius: 14px; overflow: hidden; background: #fff;
+  box-shadow: 0 8px 22px -6px rgba(0, 0, 0, 0.55); transition: transform 0.15s ease;
+}
+.qr-box svg, .qr-big svg { display: block; width: 100%; height: 100%; }
+@media (hover: hover) { .qr-card:hover .qr-box { transform: scale(1.04); } }
+.qr-card:active .qr-box { transform: scale(0.97); }
+.qr-card:focus-visible { outline: none; }
+.qr-card:focus-visible .qr-box { outline: 3px solid var(--accent2); outline-offset: 3px; }
+.qr-overlay {
+  position: fixed; inset: 0; z-index: 1000; display: grid; place-items: center; padding: 16px; overflow-y: auto;
+  background: rgba(8, 6, 24, 0.86); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); animation: fadeIn 0.2s ease;
+}
+.qr-sheet {
+  width: min(440px, 100%); background: #fff; color: #17142e; border-radius: 26px; padding: 20px 20px 16px;
+  display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; box-shadow: 0 26px 60px rgba(0, 0, 0, 0.55);
+}
+.qr-sheet h2 { margin: 0; font-size: 22px; color: #17142e; }
+.qr-big { width: min(340px, 76vw, 52vh); aspect-ratio: 1; }
+.qr-code { font-family: var(--font-display); font-size: 34px; font-weight: 700; letter-spacing: 0.12em; padding-left: 0.12em; line-height: 1.1; color: #17142e; }
+.qr-link { font-size: 13px; color: #5d5a7e; word-break: break-all; }
+.qr-hint { margin: 0; font-size: 13px; color: #5d5a7e; line-height: 1.4; }
+.qr-sheet .btn { width: 100%; margin-top: 4px; }
+
+/* salon des jeux : code à gauche, QR code à droite */
+.code-card.has-qr {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'info qr' 'share share';
+  align-items: center; column-gap: 12px;
+}
+.code-card.has-qr .code-info { grid-area: info; min-width: 0; }
+.code-card.has-qr .code-qr { grid-area: qr; --qr: 112px; margin-bottom: 12px; }
+.code-card.has-qr .share-row { grid-area: share; }
+.code-card.has-qr .code-link { margin-bottom: 0; }
+@media (max-width: 400px) {
+  .code-card.has-qr .code { font-size: 36px; letter-spacing: 0.14em; padding-left: 0.14em; }
+  .code-card.has-qr .code-qr { --qr: 100px; }
+}
+@media (min-width: 700px) { .code-card.has-qr .code-qr { --qr: 136px; } }
